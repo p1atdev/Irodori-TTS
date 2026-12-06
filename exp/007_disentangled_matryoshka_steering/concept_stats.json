@@ -1,0 +1,24 @@
+{
+  "f0_centroid_ols": {
+    "slope": 609.2972372613625,
+    "intercept": -2481.555468441509
+  },
+  "attributes": {
+    "log_f0": {
+      "mean": 7.7944,
+      "std": 0.5703
+    },
+    "residual_centroid": {
+      "mean": -0.0,
+      "std": 545.0718
+    },
+    "log_flatness": {
+      "mean": -2.2668,
+      "std": 0.4558
+    },
+    "f0_iqr_hz": {
+      "mean": 108.4575,
+      "std": 62.4299
+    }
+  }
+}

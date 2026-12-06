@@ -16,3 +16,4 @@
 - `004_feature_steering_benchmark`: `003` の 2 辞書（E2E 疎辞書 vs Post-hoc SAE + NN-OMP）の自動音響プロービングと因果ステアリング（単一特徴掃引）の定量・試聴比較。
 - `005_audio_to_code_encoder`: 任意参照音声（Refiner / ECAPA）からのゼロショット `C` 予測＋0.59秒/キャラの超高速 Test-Time Refinement の検証。
 - `006_matryoshka_e2e_sparse`: F0 均等 160 キャラへのスケール拡大＋Matryoshka E2E 疎辞書（64 マクロ特徴 `k=8`＋448 細部特徴 `k=24`）の検証。
+- `007_disentangled_matryoshka_steering`: 平均アンカー `μ_0`＋Soft RMS Calibration＋Stop-Gradient 残差階層＋部分空間直交化＋非負 Concept-Pair 誘導による Disentangled Matryoshka 疎辞書の厳密アブレーション（32 未知キャラ / 116 キャラ ECAPA ギャラリー＋2文×2seed 厳密加法ステアリング）。

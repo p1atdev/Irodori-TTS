@@ -7,8 +7,11 @@ import torch
 from exp.lib.sparse import (
     CodeTopKSAE,
     DenseWCBank,
+    DisentangledMatryoshkaBank,
     MatryoshkaSparseDictionaryBank,
     SparseDictionaryBank,
+    concept_pair_alignment_loss,
+    soft_rms_calibrate,
     sparse_encode_iht_nnls,
     sparse_encode_nnomp,
     topk_ste,
@@ -154,3 +157,49 @@ def test_matryoshka_sparse_bank_nested_sparsity_and_gradients():
     (0.35 * t_c.sum() + 0.65 * t_f.sum()).backward()
     assert bank.logits[0].grad is not None and bank.logits[1].grad is None
     assert bank.dictionary.grad is not None and bank.proj.grad is not None
+
+
+def test_disentangled_matryoshka_stopgrad_and_norm_calibration():
+    anchor = torch.randn(4, 16)
+    anchor = anchor / anchor.square().mean(dim=-1, keepdim=True).sqrt() * 0.65
+    bank = DisentangledMatryoshkaBank(
+        num_characters=4,
+        anchor_bias=anchor,
+        tokens=4,
+        features=40,
+        macro_features=12,
+        k_macro=3,
+        k_fine=5,
+        speaker_dim=16,
+        bottleneck_dim=8,
+        target_rms=0.708,
+        rms_headroom=0.25,
+        seed=9,
+    )
+    assert not bank.bias.requires_grad
+    with torch.no_grad():
+        for p in bank.logits:
+            p.uniform_(0.1, 1.0)
+
+    # Verify stopgrad_coarse=True blocks L_full gradients from reaching macro logits/atoms
+    t_c, t_f, z_f = bank.forward_nested([0, 2], stopgrad_coarse=True)
+    t_f.sum().backward()
+    macro_grad = bank.logits[0].grad[:12].abs().sum().item()
+    fine_grad = bank.logits[0].grad[12:].abs().sum().item()
+    assert macro_grad == 0.0 and fine_grad > 0.0
+
+    # Verify soft_rms_calibrate caps large inputs smoothly below target_rms + headroom
+    huge = torch.randn(2, 4, 16) * 10.0
+    cal = soft_rms_calibrate(huge, target_rms=0.708, headroom=0.25)
+    cal_rms = cal.square().mean(dim=-1).sqrt()
+    assert (cal_rms < 0.708 + 0.25 + 1e-4).all()
+
+    # Verify orthogonality & concept alignment losses are finite and differentiable
+    bank.zero_grad()
+    t_c2, t_f2, z_f2 = bank.forward_nested([0, 2], stopgrad_coarse=True)
+    loss = t_c2.square().mean() + t_f2.square().mean() + 0.1 * bank.orthogonality_loss() + 0.05 * concept_pair_alignment_loss(
+        z_f2[:, :12], torch.tensor([[1.5, -0.8], [-1.2, 0.9]])
+    )
+    loss.backward()
+    assert torch.isfinite(loss)
+    assert bank.logits[0].grad[:12].abs().sum() > 0.0

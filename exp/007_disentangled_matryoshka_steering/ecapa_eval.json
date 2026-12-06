@@ -1,0 +1,733 @@
+{
+  "evaluated_characters": 32,
+  "gallery_size": 116,
+  "dense_reference": null,
+  "mean_ecapa": {
+    "baseline_k8": {
+      "ecapa_to_real": 0.3996,
+      "top1_accuracy": 0.1562,
+      "top5_accuracy": 0.2812
+    },
+    "baseline_k32": {
+      "ecapa_to_real": 0.5021,
+      "top1_accuracy": 0.2188,
+      "top5_accuracy": 0.5
+    },
+    "proposed_k8": {
+      "ecapa_to_real": 0.4582,
+      "top1_accuracy": 0.125,
+      "top5_accuracy": 0.3438
+    },
+    "proposed_k32": {
+      "ecapa_to_real": 0.5233,
+      "top1_accuracy": 0.2812,
+      "top5_accuracy": 0.5625
+    }
+  },
+  "cases": [
+    {
+      "character": "arknights:arknights:agoat",
+      "slug": "00_high_female_arknights_arknights_agoat",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5078,
+          "retrieval_rank": 13
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.5259,
+          "retrieval_rank": 9
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.4903,
+          "retrieval_rank": 13
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.6809,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:ansel",
+      "slug": "01_mid_high_arknights_arknights_ansel",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.3351,
+          "retrieval_rank": 51
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.5092,
+          "retrieval_rank": 11
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5676,
+          "retrieval_rank": 1
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.6306,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:cuttle",
+      "slug": "02_mid_low_arknights_arknights_cuttle",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.6561,
+          "retrieval_rank": 1
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.6722,
+          "retrieval_rank": 1
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.4738,
+          "retrieval_rank": 25
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.5663,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:falco",
+      "slug": "03_mid_high_arknights_arknights_falco",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5419,
+          "retrieval_rank": 7
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4674,
+          "retrieval_rank": 20
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5498,
+          "retrieval_rank": 1
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.584,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:humus",
+      "slug": "04_low_male_arknights_arknights_humus",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.4567,
+          "retrieval_rank": 4
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4649,
+          "retrieval_rank": 3
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.2545,
+          "retrieval_rank": 41
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.6108,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:phatom",
+      "slug": "05_low_male_arknights_arknights_phatom",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.6082,
+          "retrieval_rank": 1
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.549,
+          "retrieval_rank": 2
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.494,
+          "retrieval_rank": 5
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.5965,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:platnm",
+      "slug": "06_mid_low_arknights_arknights_platnm",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.6569,
+          "retrieval_rank": 1
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.7026,
+          "retrieval_rank": 1
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5813,
+          "retrieval_rank": 3
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.7384,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:stward",
+      "slug": "07_mid_low_arknights_arknights_stward",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.1887,
+          "retrieval_rank": 73
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.155,
+          "retrieval_rank": 90
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.2866,
+          "retrieval_rank": 33
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.3544,
+          "retrieval_rank": 7
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:swire",
+      "slug": "08_high_female_arknights_arknights_swire",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.3915,
+          "retrieval_rank": 45
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.5039,
+          "retrieval_rank": 12
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.4661,
+          "retrieval_rank": 26
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.3694,
+          "retrieval_rank": 31
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:tiger",
+      "slug": "09_mid_low_arknights_arknights_tiger",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.3326,
+          "retrieval_rank": 33
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.2844,
+          "retrieval_rank": 48
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.2137,
+          "retrieval_rank": 80
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.2331,
+          "retrieval_rank": 72
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:totter",
+      "slug": "10_low_male_arknights_arknights_totter",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.3458,
+          "retrieval_rank": 9
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4048,
+          "retrieval_rank": 2
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.3917,
+          "retrieval_rank": 4
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.4096,
+          "retrieval_rank": 5
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:aa6d30c40fd84060",
+      "slug": "11_mid_high_eroge_v2_61c45157c67656de_aa6d30c40fd84060",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5051,
+          "retrieval_rank": 27
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.5705,
+          "retrieval_rank": 11
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.565,
+          "retrieval_rank": 6
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.5953,
+          "retrieval_rank": 10
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:97e403f712595abc",
+      "slug": "12_low_male_eroge_v2_9df947323460a648_97e403f712595abc",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.3163,
+          "retrieval_rank": 13
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4247,
+          "retrieval_rank": 3
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.457,
+          "retrieval_rank": 6
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.432,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:d55987e788fbf19e",
+      "slug": "13_mid_low_eroge_v2_ac6f1daa96b2871c_d55987e788fbf19e",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.2476,
+          "retrieval_rank": 76
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4689,
+          "retrieval_rank": 15
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.4634,
+          "retrieval_rank": 22
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.5261,
+          "retrieval_rank": 8
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:45dd284b52ea55c9",
+      "slug": "14_high_female_eroge_v2_bd37d986b3cc90dd_45dd284b52ea55c9",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.1209,
+          "retrieval_rank": 103
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4324,
+          "retrieval_rank": 24
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.0794,
+          "retrieval_rank": 105
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.2437,
+          "retrieval_rank": 72
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:8fb4a4509d19ef86",
+      "slug": "15_high_female_eroge_v2_e359c757b0a24e75_8fb4a4509d19ef86",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5525,
+          "retrieval_rank": 4
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.695,
+          "retrieval_rank": 1
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5226,
+          "retrieval_rank": 5
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.5691,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:527932636902995d",
+      "slug": "16_high_female_eroge_v2_fddac1cea440db46_527932636902995d",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.1105,
+          "retrieval_rank": 80
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4073,
+          "retrieval_rank": 19
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.418,
+          "retrieval_rank": 32
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.4518,
+          "retrieval_rank": 15
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アストルフォ",
+      "slug": "17_high_female_fgo_fgo_アストルフォ",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.2133,
+          "retrieval_rank": 75
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.5975,
+          "retrieval_rank": 6
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.6062,
+          "retrieval_rank": 4
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.6078,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アレキサンダー",
+      "slug": "18_mid_high_fgo_fgo_アレキサンダー",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5583,
+          "retrieval_rank": 2
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.474,
+          "retrieval_rank": 4
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5248,
+          "retrieval_rank": 13
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.5732,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ガウェイン",
+      "slug": "19_low_male_fgo_fgo_ガウェイン",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.1751,
+          "retrieval_rank": 99
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.3528,
+          "retrieval_rank": 13
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.3772,
+          "retrieval_rank": 12
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.3305,
+          "retrieval_rank": 37
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:スルーズ",
+      "slug": "20_mid_high_fgo_fgo_スルーズ",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5466,
+          "retrieval_rank": 12
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.5137,
+          "retrieval_rank": 19
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5134,
+          "retrieval_rank": 11
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.6575,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ダビデ",
+      "slug": "21_low_male_fgo_fgo_ダビデ",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.4511,
+          "retrieval_rank": 2
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.437,
+          "retrieval_rank": 3
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.3467,
+          "retrieval_rank": 11
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.555,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:織田信長",
+      "slug": "22_high_female_fgo_fgo_織田信長",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.1115,
+          "retrieval_rank": 97
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.2571,
+          "retrieval_rank": 24
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.3214,
+          "retrieval_rank": 47
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.3283,
+          "retrieval_rank": 52
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:耀星のハサン",
+      "slug": "23_low_male_fgo_fgo_耀星のハサン",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.3718,
+          "retrieval_rank": 10
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.6019,
+          "retrieval_rank": 1
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5513,
+          "retrieval_rank": 2
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.638,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:諸葛孔明〔エルメロイⅡ世〕",
+      "slug": "24_low_male_fgo_fgo_諸葛孔明_エルメロイ_世",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.1535,
+          "retrieval_rank": 91
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4759,
+          "retrieval_rank": 2
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.4065,
+          "retrieval_rank": 6
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.3988,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:謎のヒロインXX",
+      "slug": "25_mid_high_fgo_fgo_謎のヒロインXX",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5426,
+          "retrieval_rank": 18
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.6515,
+          "retrieval_rank": 1
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.4575,
+          "retrieval_rank": 13
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.5991,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:鬼一法眼",
+      "slug": "26_mid_high_fgo_fgo_鬼一法眼",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.6716,
+          "retrieval_rank": 1
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.7555,
+          "retrieval_rank": 1
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.7189,
+          "retrieval_rank": 1
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.7194,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Chevreuse",
+      "slug": "27_mid_low_genshin_genshin_Chevreuse",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.4067,
+          "retrieval_rank": 21
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.4514,
+          "retrieval_rank": 12
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.4613,
+          "retrieval_rank": 6
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.4959,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Cyrus",
+      "slug": "28_mid_low_genshin_genshin_Cyrus",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.3678,
+          "retrieval_rank": 10
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.3976,
+          "retrieval_rank": 5
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.328,
+          "retrieval_rank": 8
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.39,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Emilie",
+      "slug": "29_mid_high_genshin_genshin_Emilie",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.5066,
+          "retrieval_rank": 23
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.6324,
+          "retrieval_rank": 2
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.6015,
+          "retrieval_rank": 5
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.6206,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Kaedehara Kazuha",
+      "slug": "30_mid_low_genshin_genshin_Kaedehara_Kazuha",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.6266,
+          "retrieval_rank": 1
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.6363,
+          "retrieval_rank": 1
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.6206,
+          "retrieval_rank": 1
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.6699,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Kirara",
+      "slug": "31_high_female_genshin_genshin_Kirara",
+      "scores": {
+        "baseline_k8": {
+          "ecapa_to_real": 0.2085,
+          "retrieval_rank": 51
+        },
+        "baseline_k32": {
+          "ecapa_to_real": 0.596,
+          "retrieval_rank": 6
+        },
+        "proposed_k8": {
+          "ecapa_to_real": 0.5521,
+          "retrieval_rank": 7
+        },
+        "proposed_k32": {
+          "ecapa_to_real": 0.57,
+          "retrieval_rank": 7
+        }
+      }
+    }
+  ]
+}

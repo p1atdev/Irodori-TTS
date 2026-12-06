@@ -300,6 +300,163 @@ class MatryoshkaSparseDictionaryBank(SparseDictionaryBank):
         return self.decode_sparse(z_coarse), self.decode_sparse(z_full)
 
 
+def soft_rms_calibrate(tokens: torch.Tensor, target_rms: float = 0.708, headroom: float = 0.25) -> torch.Tensor:
+    """Keep speaker tokens on Irodori's native `speaker_norm` RMS manifold without harsh clipping.
+
+    For tokens with RMS <= target_rms, acts as exact identity. Above target_rms, smoothly
+    compresses excess norm via tanh toward `target_rms + headroom`, preventing norm drift
+    during training and off-manifold blowup during strong (+2x/+3x) feature steering.
+    """
+    rms = tokens.float().square().mean(dim=-1, keepdim=True).add(1e-8).sqrt()
+    capped = target_rms + headroom * torch.tanh((rms - target_rms) / max(headroom, 1e-6))
+    scale = torch.where(rms > target_rms, capped / rms, torch.ones_like(rms))
+    return (tokens.float() * scale).to(tokens.dtype)
+
+
+class DisentangledMatryoshkaBank(MatryoshkaSparseDictionaryBank):
+    """Mean-anchored, subspace-orthogonal, stopgrad-residual Matryoshka Sparse Dictionary.
+
+    Key architectural upgrades over `MatryoshkaSparseDictionaryBank`:
+      1. Anchors decoding at the frozen native `speaker_norm` mean vector `mu_0` so sparse
+         features model pure speaker deviations instead of wasting `k` slots on DC mean.
+      2. Softly calibrates output token RMS toward Irodori's native `speaker_norm` scale (~0.708).
+      3. Decouples Macro (`0..macro_features-1`) and Fine (`macro_features..F-1`) with:
+         - `stopgrad` on `delta_macro` when computing `tokens_full` during training, forcing
+           `tokens_coarse` (`k_macro`) to stand cleanly on its own (eliminating k=8 F0 flips).
+         - Subspace orthogonality penalty `||D_macro @ D_fine^T||_F^2` + mild macro incoherence.
+      4. Supports optional STE negative-slope annealing (`ste_slope_override`) and lightweight
+         concept alignment loss on reserved paired macro slots (`0..2*C-1`).
+    """
+
+    def __init__(
+        self,
+        num_characters: int,
+        *,
+        anchor_bias: torch.Tensor,
+        tokens: int = 8,
+        features: int = 512,
+        macro_features: int = 64,
+        k_macro: int = 8,
+        k_fine: int = 24,
+        speaker_dim: int = 768,
+        bottleneck_dim: int = 192,
+        target_rms: float = 0.708,
+        rms_headroom: float = 0.25,
+        seed: int = 20261206,
+        frozen_dict: torch.Tensor | None = None,
+        frozen_proj: torch.Tensor | None = None,
+    ):
+        if tuple(anchor_bias.shape) != (tokens, speaker_dim):
+            raise ValueError(f"Expected anchor_bias shape {(tokens, speaker_dim)}, got {tuple(anchor_bias.shape)}")
+        super().__init__(
+            num_characters,
+            tokens=tokens,
+            features=features,
+            macro_features=macro_features,
+            k_macro=k_macro,
+            k_fine=k_fine,
+            speaker_dim=speaker_dim,
+            bottleneck_dim=bottleneck_dim,
+            init_mode="zero",
+            use_bias=True,
+            ste_negative_slope=1.0,
+            seed=seed,
+            frozen_dict=frozen_dict,
+            frozen_proj=frozen_proj,
+            frozen_bias=anchor_bias,
+        )
+        self.target_rms = float(target_rms)
+        self.rms_headroom = float(rms_headroom)
+
+    def _decode_delta(self, z: torch.Tensor) -> torch.Tensor:
+        d = self.unit_dictionary()
+        code = z @ d
+        return torch.einsum("br,trd->btd", code, self.proj)
+
+    def decode_sparse(self, z: torch.Tensor) -> torch.Tensor:
+        raw = self.bias[None] + self._decode_delta(z)
+        return soft_rms_calibrate(raw, target_rms=self.target_rms, headroom=self.rms_headroom)
+
+    def forward_nested(
+        self,
+        indices: list[int] | range,
+        *,
+        k_macro_override: int | None = None,
+        k_fine_override: int | None = None,
+        ste_slope_override: float | None = None,
+        stopgrad_coarse: bool = True,
+    ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
+        """Return `(tokens_coarse, tokens_full, z_full)`.
+
+        When `stopgrad_coarse=True` (training), `tokens_full` detaches `delta_macro` so
+        Fine atoms only learn residual speaker identity and cannot corrupt Macro axes.
+        """
+        raw = torch.stack([self.logits[i] for i in indices])
+        km = self.k_macro if k_macro_override is None else int(k_macro_override)
+        kf = self.k_fine if k_fine_override is None else int(k_fine_override)
+        slope = self.ste_negative_slope if ste_slope_override is None else float(ste_slope_override)
+
+        raw_macro = raw[:, : self.macro_features]
+        raw_fine = raw[:, self.macro_features :]
+        if self.training:
+            z_macro = topk_ste(raw_macro, km, negative_slope=slope)
+            z_fine = topk_ste(raw_fine, kf, negative_slope=slope)
+        else:
+            z_macro = topk_mask(raw_macro, km)
+            z_fine = topk_mask(raw_fine, kf)
+
+        d = self.unit_dictionary()
+        d_macro = d[: self.macro_features]
+        d_fine = d[self.macro_features :]
+        delta_macro = torch.einsum("br,trd->btd", z_macro @ d_macro, self.proj)
+        delta_fine = torch.einsum("br,trd->btd", z_fine @ d_fine, self.proj)
+
+        raw_coarse = self.bias[None] + delta_macro
+        base_for_fine = raw_coarse.detach() if (stopgrad_coarse and self.training) else raw_coarse
+        raw_full = base_for_fine + delta_fine
+
+        tokens_coarse = soft_rms_calibrate(raw_coarse, target_rms=self.target_rms, headroom=self.rms_headroom)
+        tokens_full = soft_rms_calibrate(raw_full, target_rms=self.target_rms, headroom=self.rms_headroom)
+        z_full = torch.cat([z_macro, z_fine], dim=-1)
+        return tokens_coarse, tokens_full, z_full
+
+    def orthogonality_loss(self) -> torch.Tensor:
+        """Penalize Macro-Fine subspace overlap and duplicate Macro atoms."""
+        d = self.unit_dictionary()
+        d_macro = d[: self.macro_features]
+        d_fine = d[self.macro_features :]
+        cross = (d_macro @ d_fine.T).square().mean()
+        gram_m = d_macro @ d_macro.T
+        eye = torch.eye(self.macro_features, device=d.device, dtype=d.dtype)
+        intra = (gram_m - eye).square().mean()
+        return cross + 0.5 * intra
+
+
+def concept_pair_alignment_loss(
+    z_macro: torch.Tensor,
+    targets: torch.Tensor,
+    valid_mask: torch.Tensor | None = None,
+) -> torch.Tensor:
+    """Weakly guide paired non-negative macro slots `(2a, 2a+1)` to align with signed concept z-scores.
+
+    For each attribute `a` with standardized target `y_a` (zero mean, unit std):
+      - `pos_target = relu(y_a)`, `neg_target = relu(-y_a)` (strictly non-negative!)
+      - Aligns `z[:, 2a]` to `pos_target` and `z[:, 2a+1]` to `neg_target` via Huber loss
+        scaled to match natural sparse activation magnitudes (~0.5).
+    """
+    n_attrs = targets.shape[1]
+    pos_t = F.relu(targets) * 0.5
+    neg_t = F.relu(-targets) * 0.5
+    z_pos = z_macro[:, 0 : 2 * n_attrs : 2]
+    z_neg = z_macro[:, 1 : 2 * n_attrs : 2]
+    loss_pos = F.smooth_l1_loss(z_pos, pos_t, reduction="none", beta=0.25)
+    loss_neg = F.smooth_l1_loss(z_neg, neg_t, reduction="none", beta=0.25)
+    pair_loss = 0.5 * (loss_pos + loss_neg)
+    if valid_mask is not None:
+        return (pair_loss * valid_mask.float()).sum() / valid_mask.float().sum().clamp_min(1.0)
+    return pair_loss.mean()
+
+
 class CodeTopKSAE(nn.Module):
     """Clean TopK SAE for 1D character codes with optional AuxK dead-feature revival."""
 
