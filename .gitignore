@@ -219,3 +219,16 @@ gradio_outputs/
 gradio_outputs_voicedesign/
 outputs/
 data/
+
+# Clean experiment workspace (commit scripts/configs/reports, ignore heavy binaries & tmp)
+exp/tmp/
+exp/**/artifacts/
+exp/**/checkpoints/
+exp/**/tmp/
+exp/**/wandb/
+exp/**/*.wav
+exp/**/*.flac
+exp/**/*.pt
+exp/**/*.safetensors
+exp/**/*.npy
+exp/**/*.npz

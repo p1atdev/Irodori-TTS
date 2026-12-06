@@ -1,0 +1,128 @@
+{
+  "total_pairs": 8,
+  "correct": 6,
+  "accuracy": 0.75,
+  "by_difficulty": {
+    "different_character": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "hard_similar_pitch": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "same_character": {
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    }
+  },
+  "details": [
+    {
+      "pair_id": "pair_01",
+      "ground_truth_same": true,
+      "predicted_same": true,
+      "correct": true,
+      "confidence": "high",
+      "difficulty": "same_character",
+      "char_a": "fgo:fgo:ジャンヌ・ダルク",
+      "char_b": "fgo:fgo:ジャンヌ・ダルク",
+      "f0_a_hz": 360.7,
+      "f0_b_hz": 313.8,
+      "notes": "両方とも明るく張りのある丁寧な若い女性声。語尾の抜け方と声質・共鳴が一致。"
+    },
+    {
+      "pair_id": "pair_02",
+      "ground_truth_same": false,
+      "predicted_same": false,
+      "correct": true,
+      "confidence": "high",
+      "difficulty": "hard_similar_pitch",
+      "char_a": "fgo:fgo:超人オリオン",
+      "char_b": "fgo:fgo:妖精騎士ガウェイン",
+      "f0_a_hz": 195.2,
+      "f0_b_hz": 196.8,
+      "notes": "aはやや粗めの男性声、bは低くクールでハスキーな女性声（または別話者）。声質・性別感が全く異なる。"
+    },
+    {
+      "pair_id": "pair_03",
+      "ground_truth_same": true,
+      "predicted_same": true,
+      "correct": true,
+      "confidence": "high",
+      "difficulty": "same_character",
+      "char_a": "eroge_v2:e359c757b0a24e75:a193f6f07423e5e2",
+      "char_b": "eroge_v2:e359c757b0a24e75:a193f6f07423e5e2",
+      "f0_a_hz": 336.8,
+      "f0_b_hz": 288.9,
+      "notes": "両方とも高めで繊細・息成分を含む柔らかい少女声。発声の軽さと音色が一致。"
+    },
+    {
+      "pair_id": "pair_04",
+      "ground_truth_same": false,
+      "predicted_same": false,
+      "correct": true,
+      "confidence": "medium_high",
+      "difficulty": "hard_similar_pitch",
+      "char_a": "arknights:arknights:plosis",
+      "char_b": "arknights:arknights:toddi",
+      "f0_a_hz": 271.8,
+      "f0_b_hz": 270.8,
+      "notes": "aは静かで細め・落ち着いた女性声、bは太く力強い胸声寄りの女性声。発話強度だけでなく声道・声質が異なる。"
+    },
+    {
+      "pair_id": "pair_05",
+      "ground_truth_same": false,
+      "predicted_same": true,
+      "correct": false,
+      "confidence": "high",
+      "difficulty": "different_character",
+      "char_a": "genshin:genshin:Yun Jin",
+      "char_b": "genshin:genshin:Sucrose",
+      "f0_a_hz": 286.9,
+      "f0_b_hz": 367.8,
+      "notes": "両方とも控えめで少し幼い柔らかい少女声。息遣いと母音の音色が一致。"
+    },
+    {
+      "pair_id": "pair_06",
+      "ground_truth_same": true,
+      "predicted_same": false,
+      "correct": false,
+      "confidence": "high",
+      "difficulty": "same_character",
+      "char_a": "genshin:genshin:Marjorie",
+      "char_b": "genshin:genshin:Marjorie",
+      "f0_a_hz": 285.1,
+      "f0_b_hz": 317.5,
+      "notes": "aは落ち着いたお姉さん系の声、bは高めで元気な若い声。ピッチ域と声質の年齢感が明確に異なる。"
+    },
+    {
+      "pair_id": "pair_07",
+      "ground_truth_same": true,
+      "predicted_same": true,
+      "correct": true,
+      "confidence": "high",
+      "difficulty": "same_character",
+      "char_a": "arknights:arknights:orchid",
+      "char_b": "arknights:arknights:orchid",
+      "f0_a_hz": 327.3,
+      "f0_b_hz": 308.3,
+      "notes": "両方とも芯のある大人っぽい女性声。響き・口調の抑揚・声質が一致。"
+    },
+    {
+      "pair_id": "pair_08",
+      "ground_truth_same": false,
+      "predicted_same": false,
+      "correct": true,
+      "confidence": "high",
+      "difficulty": "different_character",
+      "char_a": "eroge_v2:9df947323460a648:8e70197bb6a6dceb",
+      "char_b": "arknights:arknights:ashlok",
+      "f0_a_hz": 186.5,
+      "f0_b_hz": 253.8,
+      "notes": "aは滑らかで得意げな中低音男性声、bはより高めで苦しげな別声質。基本声質が異なる。"
+    }
+  ]
+}

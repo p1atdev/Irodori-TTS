@@ -1,0 +1,50 @@
+[
+  {
+    "pair_id": "pair_01",
+    "predicted_same": true,
+    "confidence": "high",
+    "notes": "両方とも明るく張りのある丁寧な若い女性声。語尾の抜け方と声質・共鳴が一致。"
+  },
+  {
+    "pair_id": "pair_02",
+    "predicted_same": false,
+    "confidence": "high",
+    "notes": "aはやや粗めの男性声、bは低くクールでハスキーな女性声（または別話者）。声質・性別感が全く異なる。"
+  },
+  {
+    "pair_id": "pair_03",
+    "predicted_same": true,
+    "confidence": "high",
+    "notes": "両方とも高めで繊細・息成分を含む柔らかい少女声。発声の軽さと音色が一致。"
+  },
+  {
+    "pair_id": "pair_04",
+    "predicted_same": false,
+    "confidence": "medium_high",
+    "notes": "aは静かで細め・落ち着いた女性声、bは太く力強い胸声寄りの女性声。発話強度だけでなく声道・声質が異なる。"
+  },
+  {
+    "pair_id": "pair_05",
+    "predicted_same": true,
+    "confidence": "high",
+    "notes": "両方とも控えめで少し幼い柔らかい少女声。息遣いと母音の音色が一致。"
+  },
+  {
+    "pair_id": "pair_06",
+    "predicted_same": false,
+    "confidence": "high",
+    "notes": "aは落ち着いたお姉さん系の声、bは高めで元気な若い声。ピッチ域と声質の年齢感が明確に異なる。"
+  },
+  {
+    "pair_id": "pair_07",
+    "predicted_same": true,
+    "confidence": "high",
+    "notes": "両方とも芯のある大人っぽい女性声。響き・口調の抑揚・声質が一致。"
+  },
+  {
+    "pair_id": "pair_08",
+    "predicted_same": false,
+    "confidence": "high",
+    "notes": "aは滑らかで得意げな中低音男性声、bはより高めで苦しげな別声質。基本声質が異なる。"
+  }
+]
