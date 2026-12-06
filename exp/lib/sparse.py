@@ -1,0 +1,348 @@
+"""Sparse coding, TopK SAE, and end-to-end sparse speaker factorization modules."""
+
+from __future__ import annotations
+
+import math
+
+import numpy as np
+import torch
+from scipy.optimize import nnls
+from torch import nn
+from torch.nn import functional as F
+
+
+def topk_mask(x: torch.Tensor, k: int) -> torch.Tensor:
+    """Keep top-k non-negative entries along the last dimension."""
+    pos = F.relu(x)
+    if k >= pos.shape[-1]:
+        return pos
+    values, indices = pos.topk(k, dim=-1)
+    return torch.zeros_like(pos).scatter(-1, indices, values)
+
+
+def topk_ste(logits: torch.Tensor, k: int, negative_slope: float = 0.05) -> torch.Tensor:
+    """Non-negative TopK with straight-through gradient so support can adapt.
+
+    Forward: exact k-sparse non-negative activation `topk(relu(logits), k)`.
+    Backward: identity gradient for positive logits and gentle leaky slope for
+    non-positive logits so dormant features aligned with the residual can wake up.
+    """
+    sparse = topk_mask(logits, k)
+    ste_base = F.leaky_relu(logits, negative_slope=negative_slope)
+    return ste_base + (sparse - ste_base).detach()
+
+
+class DenseWCBank(nn.Module):
+    """Shared linear basis W (T, R, D) and per-character dense codes C (N, R)."""
+
+    def __init__(
+        self,
+        num_characters: int,
+        *,
+        tokens: int = 8,
+        code_dim: int = 128,
+        speaker_dim: int = 768,
+        init_std: float = 0.02,
+        seed: int = 20261206,
+        frozen_basis: torch.Tensor | None = None,
+        frozen_bias: torch.Tensor | None = None,
+        use_bias: bool = True,
+    ):
+        super().__init__()
+        self.tokens = tokens
+        self.code_dim = code_dim
+        self.speaker_dim = speaker_dim
+        self.use_bias = use_bias
+        rng = torch.Generator().manual_seed(seed)
+        shape = (tokens, code_dim, speaker_dim)
+        if frozen_basis is None:
+            w = torch.randn(shape, generator=rng) / math.sqrt(code_dim)
+            self.basis = nn.Parameter(w)
+        else:
+            if tuple(frozen_basis.shape) != shape:
+                raise ValueError(f"Expected frozen_basis shape {shape}, got {tuple(frozen_basis.shape)}")
+            self.register_buffer("basis", frozen_basis.clone().float())
+
+        if use_bias:
+            if frozen_bias is None:
+                self.bias = nn.Parameter(torch.zeros(tokens, speaker_dim))
+            else:
+                self.register_buffer("bias", frozen_bias.clone().float())
+        else:
+            self.register_buffer("bias", torch.zeros(tokens, speaker_dim))
+
+        # Separate Parameters so AdamW state only advances for sampled characters.
+        self.codes = nn.ParameterList(
+            [nn.Parameter(torch.randn(code_dim, generator=rng) * init_std) for _ in range(num_characters)]
+        )
+
+    def code_matrix(self, indices: list[int] | range | None = None) -> torch.Tensor:
+        if indices is None:
+            indices = range(len(self.codes))
+        return torch.stack([self.codes[i] for i in indices])
+
+    def decode_codes(self, codes: torch.Tensor) -> torch.Tensor:
+        return torch.einsum("br,trd->btd", codes, self.basis) + self.bias[None]
+
+    def forward(self, indices: list[int] | range) -> torch.Tensor:
+        return self.decode_codes(self.code_matrix(indices))
+
+
+class SparseDictionaryBank(nn.Module):
+    """End-to-end sparse non-negative speaker factorization directly on frozen DiT losses.
+
+    Each character has raw logits `u_i in R^F` mapped to a k-sparse non-negative
+    code `z_i = TopK(ReLU(u_i), k)` (with STE during optimization so support can adapt),
+    decoded through unit-norm dictionary atoms into `(T, D)` speaker tokens:
+
+        tokens = (z_i @ D_unit) @ W_proj + bias   (if bottleneck_dim is set)
+        or
+        tokens = einsum('bf,tfd->btd', z_i, D_unit) + bias
+
+    Normalizing dictionary atoms in forward prevents scale-ambiguity collapse while
+    keeping every feature's magnitude directly comparable for editing.
+    """
+
+    def __init__(
+        self,
+        num_characters: int,
+        *,
+        tokens: int = 8,
+        features: int = 512,
+        k: int = 16,
+        speaker_dim: int = 768,
+        bottleneck_dim: int | None = 128,
+        init_std: float = 0.05,
+        seed: int = 20261206,
+        frozen_dict: torch.Tensor | None = None,
+        frozen_proj: torch.Tensor | None = None,
+        frozen_bias: torch.Tensor | None = None,
+    ):
+        super().__init__()
+        self.tokens = tokens
+        self.features = features
+        self.k = k
+        self.speaker_dim = speaker_dim
+        self.bottleneck_dim = bottleneck_dim
+        rng = torch.Generator().manual_seed(seed)
+
+        if bottleneck_dim is not None:
+            dict_shape = (features, bottleneck_dim)
+            proj_shape = (tokens, bottleneck_dim, speaker_dim)
+            if frozen_dict is None:
+                d = torch.randn(dict_shape, generator=rng)
+                self.dictionary = nn.Parameter(F.normalize(d, dim=1))
+            else:
+                if tuple(frozen_dict.shape) != dict_shape:
+                    raise ValueError(f"Expected frozen_dict {dict_shape}, got {tuple(frozen_dict.shape)}")
+                self.register_buffer("dictionary", frozen_dict.clone().float())
+
+            if frozen_proj is None:
+                p = torch.randn(proj_shape, generator=rng) / math.sqrt(bottleneck_dim)
+                self.proj = nn.Parameter(p)
+            else:
+                if tuple(frozen_proj.shape) != proj_shape:
+                    raise ValueError(f"Expected frozen_proj {proj_shape}, got {tuple(frozen_proj.shape)}")
+                self.register_buffer("proj", frozen_proj.clone().float())
+        else:
+            dict_shape = (features, tokens * speaker_dim)
+            if frozen_dict is None:
+                d = torch.randn(dict_shape, generator=rng)
+                self.dictionary = nn.Parameter(F.normalize(d, dim=1))
+            else:
+                if tuple(frozen_dict.shape) != dict_shape:
+                    raise ValueError(f"Expected frozen_dict {dict_shape}, got {tuple(frozen_dict.shape)}")
+                self.register_buffer("dictionary", frozen_dict.clone().float())
+            self.proj = None
+
+        if frozen_bias is None:
+            self.bias = nn.Parameter(torch.zeros(tokens, speaker_dim))
+        else:
+            self.register_buffer("bias", frozen_bias.clone().float())
+
+        # Positive-biased small init so gradients flow immediately at step 0.
+        self.logits = nn.ParameterList(
+            [
+                nn.Parameter(torch.rand(features, generator=rng) * init_std + 0.01)
+                for _ in range(num_characters)
+            ]
+        )
+
+    def unit_dictionary(self) -> torch.Tensor:
+        return F.normalize(self.dictionary, dim=1, eps=1e-8)
+
+    def sparse_codes(self, indices: list[int] | range | None = None, *, ste: bool = True) -> torch.Tensor:
+        if indices is None:
+            indices = range(len(self.logits))
+        raw = torch.stack([self.logits[i] for i in indices])
+        if ste and self.training:
+            return topk_ste(raw, self.k)
+        return topk_mask(raw, self.k)
+
+    def decode_sparse(self, z: torch.Tensor) -> torch.Tensor:
+        d = self.unit_dictionary()
+        if self.bottleneck_dim is not None:
+            code = z @ d
+            return torch.einsum("br,trd->btd", code, self.proj) + self.bias[None]
+        flat = z @ d
+        return flat.reshape(z.shape[0], self.tokens, self.speaker_dim) + self.bias[None]
+
+    def forward(self, indices: list[int] | range) -> torch.Tensor:
+        return self.decode_sparse(self.sparse_codes(indices, ste=self.training))
+
+
+class CodeTopKSAE(nn.Module):
+    """Clean TopK SAE for 1D character codes with optional AuxK dead-feature revival."""
+
+    def __init__(self, dim: int, features: int, k: int, *, seed: int = 20261206):
+        super().__init__()
+        self.dim = dim
+        self.features = features
+        self.k = k
+        rng = torch.Generator().manual_seed(seed)
+        self.encoder = nn.Linear(dim, features)
+        self.dictionary = nn.Parameter(torch.randn(features, dim, generator=rng))
+        self.bias = nn.Parameter(torch.zeros(dim))
+        with torch.no_grad():
+            self.dictionary.copy_(self.decoder_rows())
+            self.encoder.weight.copy_(self.dictionary)
+            self.encoder.bias.zero_()
+
+    def decoder_rows(self) -> torch.Tensor:
+        return F.normalize(self.dictionary, dim=1, eps=1e-8)
+
+    def encode_with_scores(self, x: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
+        scores = F.relu(self.encoder(x - self.bias))
+        values, indices = scores.topk(self.k, dim=-1)
+        z = torch.zeros_like(scores).scatter(-1, indices, values)
+        return z, scores
+
+    def encode(self, x: torch.Tensor) -> torch.Tensor:
+        return self.encode_with_scores(x)[0]
+
+    def decode(self, z: torch.Tensor) -> torch.Tensor:
+        return z @ self.decoder_rows() + self.bias
+
+    def forward(self, x: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
+        z = self.encode(x)
+        return self.decode(z), z
+
+
+@torch.no_grad()
+def sparse_encode_iht_nnls(
+    targets: torch.Tensor,
+    dictionary: torch.Tensor,
+    bias: torch.Tensor,
+    k: int,
+    *,
+    metric_matrix: torch.Tensor | None = None,
+    iht_steps: int = 80,
+    init_z: torch.Tensor | None = None,
+) -> torch.Tensor:
+    """Fast inference-time k-sparse non-negative coding via IHT + exact NNLS polish.
+
+    Solves min_{z >= 0, ||z||_0 <= k} ||M (D^T z - (x - b))||_2^2 for each sample.
+    When `metric_matrix` M is provided (e.g., W flattened to (T*D, R) or its R x R
+    Cholesky factor), minimizes exact token-space reconstruction error instead of
+    isotropic code-space MSE.
+    """
+    device = targets.device
+    x_centered = (targets - bias[None]).double()  # (N, R)
+    D = F.normalize(dictionary.double(), dim=1, eps=1e-8)  # (F, R)
+
+    if metric_matrix is not None:
+        # metric_matrix: (P, R) such that token_error = ||(c_hat - c) @ M^T||^2
+        M = metric_matrix.double().to(device)
+        D_eff = D @ M.T  # (F, P)
+        X_eff = x_centered @ M.T  # (N, P)
+    else:
+        D_eff = D
+        X_eff = x_centered
+
+    # Normalize step size using top singular value of D_eff
+    gram_eig = torch.linalg.matrix_norm(D_eff, ord=2).item() ** 2
+    step_size = 0.95 / max(gram_eig, 1e-8)
+
+    if init_z is not None:
+        z = topk_mask(init_z.double(), k)
+    else:
+        z = torch.zeros(targets.shape[0], D.shape[0], dtype=torch.float64, device=device)
+
+    # Projected iterative hard thresholding (non-negative IHT) to discover support
+    for _ in range(iht_steps):
+        residual = X_eff - z @ D_eff  # (N, P)
+        grad = residual @ D_eff.T  # (N, F)
+        z = topk_mask(z + step_size * grad, k)
+
+    # Exact NNLS polish on each sample's active support (<= k atoms)
+    D_np = D_eff.cpu().numpy()
+    X_np = X_eff.cpu().numpy()
+    z_np = z.cpu().numpy()
+    polished = np.zeros_like(z_np)
+    for i in range(len(X_np)):
+        support = np.flatnonzero(z_np[i] > 0)
+        if len(support) == 0:
+            # Fallback to top-k correlation support
+            corr = D_np @ X_np[i]
+            support = np.argsort(-corr)[:k]
+        A = D_np[support].T  # (P, |S|)
+        coeffs, _ = nnls(A, X_np[i])
+        polished[i, support] = coeffs
+
+    return torch.from_numpy(polished).to(device=device, dtype=targets.dtype)
+
+
+@torch.no_grad()
+def sparse_encode_nnomp(
+    targets: torch.Tensor,
+    dictionary: torch.Tensor,
+    bias: torch.Tensor,
+    k: int,
+    *,
+    metric_matrix: torch.Tensor | None = None,
+) -> torch.Tensor:
+    """Non-Negative Orthogonal Matching Pursuit (NN-OMP) with optional metric weighting.
+
+    Greedily selects up to `k` positively correlated atoms, updating exact NNLS
+    coefficients at every step so residual decreases monotonically and exact
+    sparse supports are recovered reliably.
+    """
+    device = targets.device
+    x_centered = (targets - bias[None]).double()  # (N, R)
+    D = F.normalize(dictionary.double(), dim=1, eps=1e-8)  # (F, R)
+
+    if metric_matrix is not None:
+        M = metric_matrix.double().to(device)
+        D_eff = D @ M.T  # (F, P)
+        X_eff = x_centered @ M.T  # (N, P)
+    else:
+        D_eff = D
+        X_eff = x_centered
+
+    D_np = D_eff.cpu().numpy()  # (F, P)
+    atom_norms = np.linalg.norm(D_np, axis=1).clip(min=1e-12)
+    D_unit = D_np / atom_norms[:, None]
+    X_np = X_eff.cpu().numpy()  # (N, P)
+
+    out = np.zeros((len(X_np), len(D_np)), dtype=np.float64)
+    for i, target in enumerate(X_np):
+        support: list[int] = []
+        residual = target.copy()
+        coeffs = np.empty(0, dtype=np.float64)
+        for _ in range(k):
+            corr = D_unit @ residual
+            if support:
+                corr[support] = -np.inf
+            best = int(np.argmax(corr))
+            if not np.isfinite(corr[best]) or corr[best] <= 1e-10:
+                break
+            support.append(best)
+            A = D_np[support].T  # (P, |S|)
+            coeffs, _ = nnls(A, target)
+            residual = target - A @ coeffs
+            if float(np.dot(residual, residual)) <= 1e-18:
+                break
+        if support:
+            out[i, support] = coeffs
+
+    return torch.from_numpy(out).to(device=device, dtype=targets.dtype)

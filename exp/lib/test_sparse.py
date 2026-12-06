@@ -1,0 +1,96 @@
+"""Unit tests for ./exp/lib/sparse.py modules."""
+
+from __future__ import annotations
+
+import torch
+
+from exp.lib.sparse import (
+    CodeTopKSAE,
+    DenseWCBank,
+    SparseDictionaryBank,
+    sparse_encode_iht_nnls,
+    sparse_encode_nnomp,
+    topk_ste,
+)
+
+
+def test_topk_ste_exact_forward_and_nonzero_gradient():
+    x = torch.tensor([[-0.5, 0.2, 1.5, 0.8, 2.0]], requires_grad=True)
+    y = topk_ste(x, k=2)
+    expected = torch.tensor([[0.0, 0.0, 1.5, 0.0, 2.0]])
+    torch.testing.assert_close(y, expected)
+    y.sum().backward()
+    assert x.grad is not None
+    # Active & positive entries get slope 1.0, negative entry gets gentle leaky slope
+    assert x.grad[0, 2].item() == 1.0
+    assert x.grad[0, 1].item() == 1.0
+    assert abs(x.grad[0, 0].item() - 0.05) < 1e-6
+
+
+def test_dense_wc_bank_shapes_and_isolation():
+    bank = DenseWCBank(num_characters=5, tokens=4, code_dim=16, speaker_dim=32, seed=1)
+    out = bank([0, 3])
+    assert out.shape == (2, 4, 32)
+    out.sum().backward()
+    assert bank.codes[0].grad is not None and bank.codes[3].grad is not None
+    assert bank.codes[1].grad is None and bank.codes[2].grad is None
+
+
+def test_sparse_dictionary_bank_sparsity_and_unit_atoms():
+    bank = SparseDictionaryBank(
+        num_characters=6, tokens=4, features=32, k=5, speaker_dim=24, bottleneck_dim=12, seed=2
+    )
+    z = bank.sparse_codes([1, 4], ste=True)
+    assert z.shape == (2, 32)
+    assert (z >= 0).all()
+    assert ((z > 0).sum(dim=-1) <= 5).all()
+    norms = bank.unit_dictionary().norm(dim=1)
+    torch.testing.assert_close(norms, torch.ones_like(norms), atol=1e-5, rtol=1e-5)
+
+    out = bank([1, 4])
+    assert out.shape == (2, 4, 24)
+    out.sum().backward()
+    assert bank.logits[1].grad is not None and bank.logits[0].grad is None
+    assert bank.dictionary.grad is not None and bank.proj.grad is not None
+
+
+def test_nnomp_recovers_exact_sparse_signal():
+    torch.manual_seed(42)
+    F_dim, R_dim, k = 64, 32, 4
+    D = torch.nn.functional.normalize(torch.randn(F_dim, R_dim), dim=1)
+    bias = torch.randn(R_dim) * 0.1
+    z_true = torch.zeros(6, F_dim)
+    for i in range(6):
+        idx = torch.randperm(F_dim)[:k]
+        z_true[i, idx] = torch.rand(k) + 0.5
+    targets = z_true @ D + bias[None]
+
+    z_hat = sparse_encode_nnomp(targets, D, bias, k=k)
+    assert (z_hat >= 0).all()
+    assert ((z_hat > 0).sum(dim=-1) <= k).all()
+    recon = z_hat @ D + bias[None]
+    r2 = 1.0 - (recon - targets).square().sum() / (targets - bias).square().sum()
+    assert r2.item() > 0.999
+
+    # Also check IHT+NNLS achieves high recovery (>0.90)
+    z_iht = sparse_encode_iht_nnls(targets, D, bias, k=k, iht_steps=120)
+    recon_iht = z_iht @ D + bias[None]
+    r2_iht = 1.0 - (recon_iht - targets).square().sum() / (targets - bias).square().sum()
+    assert r2_iht.item() > 0.90
+
+
+def test_nnomp_weighted_metric_beats_unweighted_in_token_space():
+    torch.manual_seed(7)
+    sae = CodeTopKSAE(dim=24, features=48, k=4, seed=7)
+    D = sae.decoder_rows().detach()
+    bias = torch.zeros(24)
+    # Create an anisotropic projection M that heavily weights the first 4 dims
+    scales = torch.cat([torch.full((4,), 20.0), torch.full((20,), 0.2)])
+    M = torch.diag(scales)
+    targets = torch.randn(8, 24)
+
+    z_unweighted = sparse_encode_nnomp(targets, D, bias, k=4, metric_matrix=None)
+    z_weighted = sparse_encode_nnomp(targets, D, bias, k=4, metric_matrix=M)
+    err_unweighted = ((z_unweighted @ D - targets) @ M.T).square().mean().item()
+    err_weighted = ((z_weighted @ D - targets) @ M.T).square().mean().item()
+    assert err_weighted < err_unweighted

@@ -221,6 +221,8 @@ outputs/
 data/
 
 # Clean experiment workspace (commit scripts/configs/reports, ignore heavy binaries & tmp)
+!exp/lib/
+!exp/lib/**
 exp/tmp/
 exp/**/artifacts/
 exp/**/checkpoints/
