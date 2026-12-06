@@ -78,6 +78,13 @@ Carbon による `exp/010` 監査の無条件 GO 判定（[Carbon audit of exp/0
     --pitch -1.0 --brightness +0.5 --breathiness +0.8 \
     --save-code voice.safetensors --out out.wav
   ```
+- **対話型 WebUI（Gradio 6）**: [exp/011_final_test_eval_and_palette_api/webui.py](file:///home/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/011_final_test_eval_and_palette_api/webui.py)
+  ```bash
+  source .venv/bin/activate
+  python -m exp.011_final_test_eval_and_palette_api.webui --host 127.0.0.1 --port 7860
+  ```
+  - **話者入力 3 系統**: プリセット話者（120 話者を 0 ms 即時読込＋元音声試聴）、任意参照音声（1〜複数クリップ / マイク録音、Fast / Refined 切替）、保存済み `.safetensors` 音声コードの読込・エクスポート。
+  - **特徴制御**: 4 軸直交バイポーラスライダー（`Pitch / Brightness / Breathiness / Expressiveness`）＋リアルタイム HTML 特徴モニター＋上級者向け個別スパース特徴エディタ（`#0〜#767` 直接編集、`Macro k=8` のみ生成切替）＋基準音声との発話長ロック A/B 比較生成。
 
 ## 3. ファイル一覧
 

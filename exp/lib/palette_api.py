@@ -196,6 +196,49 @@ def steer_voice_code(
     )
 
 
+def apply_sparse_edits(
+    voice: VoiceCode,
+    decoder: FrozenPaletteDecoder,
+    feature_overrides: dict[int, float],
+) -> VoiceCode:
+    """Immutably override arbitrary sparse feature activations (`0..767`) and re-decode.
+
+    For guided bipolar slots (`0..7`), setting a pole positive automatically zeroes its opposite pole
+    to preserve the zero opposite-pole co-activation invariant.
+    """
+    device = decoder.proj.device
+    z_mod = voice.z_full.to(device=device, dtype=torch.float32).clone()
+    total_features = int(z_mod.numel())
+    for raw_idx, raw_val in feature_overrides.items():
+        idx = int(raw_idx)
+        if idx < 0 or idx >= total_features:
+            raise ValueError(f"Feature index {idx} out of range [0, {total_features - 1}]")
+        val = max(float(raw_val), 0.0)
+        z_mod[idx] = val
+        if idx < 2 * decoder.num_bipolar_pairs and val > 0.0:
+            z_mod[idx ^ 1] = 0.0
+
+    with torch.no_grad():
+        tok_f = decoder.decode_sparse(z_mod[None])[0]
+        z_c = z_mod.clone()
+        z_c[decoder.macro_features :] = 0.0
+        tok_c = decoder.decode_sparse(z_c[None])[0]
+
+    return VoiceCode(
+        z_full=z_mod.detach(),
+        tokens_coarse=tok_c.detach(),
+        tokens_full=tok_f.detach(),
+        u_macro=None,
+        u_fine=None,
+        s_bipolar=None,
+        mode=voice.mode,
+        elapsed_ms=voice.elapsed_ms,
+        num_clips=voice.num_clips,
+        steering=dict(voice.steering),
+        metadata=dict(voice.metadata),
+    )
+
+
 class PaletteEngine:
     """Transcript-free voice cloning, 4-axis interpretable voice steering, and TTS synthesis."""
 
@@ -500,6 +543,10 @@ class PaletteEngine:
             breathiness=breathiness,
             expressiveness=expressiveness,
         )
+
+    def edit_features(self, voice: VoiceCode, feature_overrides: dict[int, float]) -> VoiceCode:
+        """Override arbitrary sparse feature activations (`0..767`) and return a new `VoiceCode`."""
+        return apply_sparse_edits(voice, self.decoder, feature_overrides)
 
     def synthesize(
         self,

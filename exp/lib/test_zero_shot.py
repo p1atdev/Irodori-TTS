@@ -289,3 +289,95 @@ def test_palette_engine_validation_and_ecapa_small_gallery(tmp_path, monkeypatch
         assert rep["cases"][0]["scores"]["m"]["z_margin"] is None
         # Strict JSON parse (reject NaN)
         json.loads(out_path.read_text(), parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
+
+
+def test_sparse_edits_and_webui_blocks_build(tmp_path):
+    import importlib
+    from exp.lib.palette_api import PaletteEngine, VoiceCode, apply_sparse_edits
+
+    webui = importlib.import_module("exp.011_final_test_eval_and_palette_api.webui")
+    PaletteWebSession = webui.PaletteWebSession
+    PresetEntry = webui.PresetEntry
+    active_feature_table = webui.active_feature_table
+    apply_combined_edits = webui.apply_combined_edits
+    build_demo = webui.build_demo
+    format_acoustic_comparison = webui.format_acoustic_comparison
+    render_feature_dashboard = webui.render_feature_dashboard
+
+    decoder = FrozenPaletteDecoder(
+        dictionary=torch.randn(80, 32),
+        proj=torch.randn(8, 32, 64) * 0.1,
+        effective_bias=torch.randn(8, 64) * 0.65,
+        macro_features=16,
+        k_macro=4,
+        k_fine=8,
+        num_bipolar_pairs=4,
+    )
+    enc = PaletteZeroShotEncoder(
+        speaker_dim=64,
+        dim=32,
+        heads=4,
+        depth=1,
+        num_macro_queries=4,
+        num_fine_queries=4,
+        code_dim=32,
+        macro_features=16,
+        fine_features=64,
+        fine_query_proj_dim=8,
+        antisymmetric_bipolar=True,
+    )
+    z0 = torch.zeros(80)
+    z0[0] = 0.4  # pitch+
+    z0[20] = 0.7  # fine
+    tok_f = decoder.decode_sparse(z0[None])[0]
+    tok_c = decoder.decode_sparse(torch.cat([z0[:16], torch.zeros(64)])[None])[0]
+    vc = VoiceCode(z_full=z0, tokens_coarse=tok_c, tokens_full=tok_f, mode="preset")
+
+    # Overriding opposite bipolar pole (#1) zeroes #0 automatically
+    edited = apply_sparse_edits(vc, decoder, {1: 0.6, 25: 1.2})
+    assert float(edited.z_full[0].item()) == 0.0
+    assert abs(float(edited.z_full[1].item()) - 0.6) < 1e-6
+    assert abs(float(edited.z_full[25].item()) - 1.2) < 1e-6
+    assert abs(float(vc.z_full[0].item()) - 0.4) < 1e-6  # original immutable
+
+    steps = {"pitch": 0.4, "brightness": 0.4, "breathiness": 0.4, "expressiveness": 0.4}
+    comb = apply_combined_edits(vc, decoder, steps, pitch=-1.0, brightness=+1.5, manual_overrides={22: 0.9})
+    html_out = render_feature_dashboard(vc, comb, macro_features=16, manual_overrides={22: 0.9})
+    assert "4 軸直交バイポーラ" in html_out and "#22" in html_out
+    tbl = active_feature_table(vc, comb, macro_features=16)
+    assert any(row[0] == 22 for row in tbl)
+
+    md = format_acoustic_comparison(
+        {"f0_median_hz": 240.0, "spectral_centroid_hz": 2800.0, "f0_iqr_hz": 45.0, "duration_s": 4.2},
+        gen_ms=1800.0,
+        base_ac={"f0_median_hz": 200.0, "spectral_centroid_hz": 2500.0},
+        locked_frames=105,
+    )
+    assert "ΔF0" in md and "Δ重心" in md
+
+    # Full Gradio Blocks construction + preset loading works cleanly without GPU
+    engine = PaletteEngine(
+        teacher=None,
+        tokenizer=None,
+        codec=None,
+        decoder=decoder,
+        encoder=enc,
+        concept_stats={},
+        axis_unit_steps=steps,
+        ttr_config={"rollout_steps": 4, "timesteps": [0.18, 0.42, 0.7]},
+    )
+    preset = PresetEntry(
+        label="★ DemoSpeaker [test · mid · 220Hz]",
+        character="demo:demo:speaker",
+        split="test",
+        f0_band="mid",
+        f0_hz=220.0,
+        z_full=z0,
+        ref_wav=None,
+    )
+    session = PaletteWebSession(engine, [preset], out_dir=tmp_path)
+    demo = build_demo(session)
+    assert demo is not None
+    exported = session.export_code(comb, suffix="test")
+    loaded_vc, status = session.load_code_file(exported)
+    assert torch.allclose(loaded_vc.z_full, comb.z_full) and "読み込" in status
