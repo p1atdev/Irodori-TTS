@@ -40,7 +40,13 @@ def _add_engine_args(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--encoder-config", type=Path, default=DEFAULT_ENCODER_CONFIG)
     parser.add_argument("--concept-stats", type=Path, default=DEFAULT_CONCEPT_STATS)
     parser.add_argument("--device", type=str, default="cuda")
-    parser.add_argument("--precision", type=str, default="bf16", choices=("bf16", "fp32"))
+    parser.add_argument(
+        "--precision",
+        type=str,
+        default=None,
+        choices=("bf16", "fp32"),
+        help="Default: bf16 on CUDA, fp32 on CPU",
+    )
 
 
 def _add_steering_args(parser: argparse.ArgumentParser) -> None:
@@ -84,20 +90,26 @@ def main(argv: list[str] | None = None) -> None:
     p_clone.add_argument("--ref", type=Path, nargs="+", required=True, help="Reference audio file(s)")
     p_clone.add_argument("--mode", type=str, default="fast", choices=("fast", "refined"))
     p_clone.add_argument("--ttr-steps", type=int, default=None)
-    p_clone.add_argument("--save-code", type=Path, default=None, help="Optional .safetensors voice code output")
+    p_clone.add_argument(
+        "--save-code",
+        type=Path,
+        default=None,
+        help="Optional .safetensors output for the base (unsteered) VoiceCode for reuse",
+    )
     p_clone.add_argument("--out", type=Path, required=True, help="Output WAV path")
     _add_steering_args(p_clone)
     _add_synth_args(p_clone)
     _add_engine_args(p_clone)
 
     args = parser.parse_args(argv)
+    precision = args.precision or ("fp32" if args.device == "cpu" else "bf16")
     engine = PaletteEngine.from_checkpoints(
         dictionary_ckpt=args.dictionary_ckpt,
         encoder_ckpt=args.encoder_ckpt,
         encoder_config=args.encoder_config,
         concept_stats=args.concept_stats,
         device=args.device,
-        precision=args.precision,
+        precision=precision,
         load_codec=True,
     )
 
@@ -175,6 +187,7 @@ def main(argv: list[str] | None = None) -> None:
                 {
                     "saved_wav": str(args.out),
                     "saved_code": str(args.save_code) if args.save_code else None,
+                    "saved_code_steered": False if args.save_code else None,
                     "mode": vc.mode,
                     "encode_ms": vc.elapsed_ms,
                     "duration_s": round(len(wav) / sr, 2),

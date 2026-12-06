@@ -454,24 +454,38 @@ def evaluate_bipolar_axis(
                     )
 
         curve = {}
+        curve_exact: dict[str, dict[str, float | None]] = {}
         for alpha in alphas:
             vb = vals[alpha]
-            curve[f"{alpha:+.1f}"] = {
-                "f0_hz": round(float(np.mean(vb["f0_hz"])), 2) if vb["f0_hz"] else None,
-                "pitch": round(float(np.mean(vb["pitch"])), 4) if vb["pitch"] else None,
-                "voiced_brightness": round(float(np.mean(vb["voiced_brightness"])), 1) if vb["voiced_brightness"] else None,
-                "voiced_breathiness": round(float(np.mean(vb["voiced_breathiness"])), 4) if vb["voiced_breathiness"] else None,
-                "pitch_expressiveness": round(float(np.mean(vb["pitch_expressiveness"])), 2) if vb["pitch_expressiveness"] else None,
-                "raw_voiced_centroid_hz": round(float(np.mean(vb["raw_voiced_centroid_hz"])), 1) if vb["raw_voiced_centroid_hz"] else None,
-                "raw_voiced_log_flatness": round(float(np.mean(vb["raw_voiced_log_flatness"])), 4) if vb["raw_voiced_log_flatness"] else None,
-                "raw_f0_iqr_st": round(float(np.mean(vb["raw_f0_iqr_st"])), 2) if vb["raw_f0_iqr_st"] else None,
-                "voiced_ratio": round(float(np.mean(vb["voiced_ratio"])), 3),
+            key = f"{alpha:+.1f}"
+            exact = {
+                "f0_hz": float(np.mean(vb["f0_hz"])) if vb["f0_hz"] else None,
+                "pitch": float(np.mean(vb["pitch"])) if vb["pitch"] else None,
+                "voiced_brightness": float(np.mean(vb["voiced_brightness"])) if vb["voiced_brightness"] else None,
+                "voiced_breathiness": float(np.mean(vb["voiced_breathiness"])) if vb["voiced_breathiness"] else None,
+                "pitch_expressiveness": float(np.mean(vb["pitch_expressiveness"])) if vb["pitch_expressiveness"] else None,
+                "raw_voiced_centroid_hz": float(np.mean(vb["raw_voiced_centroid_hz"])) if vb["raw_voiced_centroid_hz"] else None,
+                "raw_voiced_log_flatness": float(np.mean(vb["raw_voiced_log_flatness"])) if vb["raw_voiced_log_flatness"] else None,
+                "raw_f0_iqr_st": float(np.mean(vb["raw_f0_iqr_st"])) if vb["raw_f0_iqr_st"] else None,
+                "voiced_ratio": float(np.mean(vb["voiced_ratio"])),
+            }
+            curve_exact[key] = exact
+            curve[key] = {
+                "f0_hz": round(exact["f0_hz"], 2) if exact["f0_hz"] is not None else None,
+                "pitch": round(exact["pitch"], 4) if exact["pitch"] is not None else None,
+                "voiced_brightness": round(exact["voiced_brightness"], 1) if exact["voiced_brightness"] is not None else None,
+                "voiced_breathiness": round(exact["voiced_breathiness"], 4) if exact["voiced_breathiness"] is not None else None,
+                "pitch_expressiveness": round(exact["pitch_expressiveness"], 2) if exact["pitch_expressiveness"] is not None else None,
+                "raw_voiced_centroid_hz": round(exact["raw_voiced_centroid_hz"], 1) if exact["raw_voiced_centroid_hz"] is not None else None,
+                "raw_voiced_log_flatness": round(exact["raw_voiced_log_flatness"], 4) if exact["raw_voiced_log_flatness"] is not None else None,
+                "raw_f0_iqr_st": round(exact["raw_f0_iqr_st"], 2) if exact["raw_f0_iqr_st"] is not None else None,
+                "voiced_ratio": round(exact["voiced_ratio"], 3),
             }
 
         t_name = CONCEPT_NAMES[target_axis_idx]
         raw_t_name = raw_key_map[target_axis_idx]
-        series = [curve[f"{a:+.1f}"][t_name] for a in alphas]
-        raw_series = [curve[f"{a:+.1f}"][raw_t_name] for a in alphas]
+        series = [curve_exact[f"{a:+.1f}"][t_name] for a in alphas]
+        raw_series = [curve_exact[f"{a:+.1f}"][raw_t_name] for a in alphas]
         if all(v is not None and math.isfinite(v) for v in raw_series):
             rho_raw, _ = spearmanr(alphas, raw_series)
             rho_raw = float(rho_raw) if np.isfinite(rho_raw) else 0.0
@@ -483,9 +497,9 @@ def evaluate_bipolar_axis(
             rho = float(rho) if np.isfinite(rho) else 0.0
             rhos.append(rho)
             scale = 12.0 if target_axis_idx == 0 else 1.0  # convert log2(f0) to semitones
-            span = (curve["+2.0"][t_name] - curve["-2.0"][t_name]) * scale
-            dp1 = (curve["+1.0"][t_name] - curve["+0.0"][t_name]) * scale
-            dn1 = (curve["-1.0"][t_name] - curve["+0.0"][t_name]) * scale
+            span = (curve_exact["+2.0"][t_name] - curve_exact["-2.0"][t_name]) * scale
+            dp1 = (curve_exact["+1.0"][t_name] - curve_exact["+0.0"][t_name]) * scale
+            dn1 = (curve_exact["-1.0"][t_name] - curve_exact["+0.0"][t_name]) * scale
             span_deltas.append(span)
             d_pos1.append(dp1)
             d_neg1.append(dn1)
@@ -494,7 +508,7 @@ def evaluate_bipolar_axis(
 
         # Average absolute shift at |alpha|=1.0 across all 4 axes for cross-axis leakage reporting
         def avg_abs_shift(metric: str, mult: float = 1.0) -> float | None:
-            v0, vp, vn = curve["+0.0"][metric], curve["+1.0"][metric], curve["-1.0"][metric]
+            v0, vp, vn = curve_exact["+0.0"][metric], curve_exact["+1.0"][metric], curve_exact["-1.0"][metric]
             if v0 is None or vp is None or vn is None:
                 return None
             return 0.5 * (abs(vp - v0) + abs(vn - v0)) * mult

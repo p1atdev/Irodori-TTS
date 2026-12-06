@@ -728,6 +728,9 @@ class ProbeTVDRefiner:
                 "z_full": z_f0[0].detach().clone(),
                 "tokens_coarse": tok_c0[0].detach().clone(),
                 "tokens_full": tok_f0[0].detach().clone(),
+                "u_macro": u_m0[0].detach().clone(),
+                "u_fine": u_f0[0].detach().clone(),
+                "s_bipolar": s_b0[0].detach().clone() if use_antisym else None,
                 "best_step": 0,
             }
 
@@ -811,6 +814,9 @@ class ProbeTVDRefiner:
                     "z_full": z_f[0].detach().clone(),
                     "tokens_coarse": tok_c[0].detach().clone(),
                     "tokens_full": tok_f[0].detach().clone(),
+                    "u_macro": u_m[0].detach().clone(),
+                    "u_fine": u_f[0].detach().clone(),
+                    "s_bipolar": (s_b0 + du_bip)[0].detach().clone() if use_antisym else None,
                     "best_step": step_i,
                 }
 
@@ -869,6 +875,9 @@ class ProbeTVDRefiner:
                     "z_full": z_fin[0].detach().clone(),
                     "tokens_coarse": tok_c_fin[0].detach().clone(),
                     "tokens_full": tok_f_fin[0].detach().clone(),
+                    "u_macro": u_m_fin[0].detach().clone(),
+                    "u_fine": u_f_fin[0].detach().clone(),
+                    "s_bipolar": (s_b0 + du_bip)[0].detach().clone() if use_antisym else None,
                     "best_step": steps,
                 }
 

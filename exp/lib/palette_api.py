@@ -10,6 +10,7 @@ import json
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
+from types import SimpleNamespace
 from typing import Sequence
 
 import numpy as np
@@ -19,7 +20,7 @@ from safetensors import safe_open
 from safetensors.torch import load_file, save_file
 from torch.nn import functional as F
 
-from exp.lib.data import SpeakerDataset, load_frozen_codec, load_frozen_teacher
+from exp.lib.data import load_frozen_codec, load_frozen_teacher
 from exp.lib.io import DEFAULT_DATASET_ROOT, read_json
 from exp.lib.steering_eval import (
     apply_bipolar_delta,
@@ -183,9 +184,10 @@ def steer_voice_code(
         z_full=z_mod.detach(),
         tokens_coarse=tok_c.detach(),
         tokens_full=tok_f.detach(),
-        u_macro=voice.u_macro,
-        u_fine=voice.u_fine,
-        s_bipolar=voice.s_bipolar,
+        # Steering directly edits `z_full`, so pre-steer raw logits are intentionally cleared.
+        u_macro=None,
+        u_fine=None,
+        s_bipolar=None,
         mode=voice.mode,
         elapsed_ms=voice.elapsed_ms,
         num_clips=voice.num_clips,
@@ -233,6 +235,8 @@ class PaletteEngine:
         encoder_config: str | Path = DEFAULT_ENCODER_CONFIG,
         concept_stats: str | Path = DEFAULT_CONCEPT_STATS,
         dataset_root: str | Path = DEFAULT_DATASET_ROOT,
+        base_ckpt: str | Path | None = None,
+        codec_ckpt: str | Path | None = None,
         device: str = "cuda",
         precision: str = "bf16",
         load_codec: bool = True,
@@ -260,11 +264,29 @@ class PaletteEngine:
         encoder = PaletteZeroShotEncoder(**cfg["encoder"]).to(device).eval()
         encoder.load_state_dict(load_file(str(encoder_ckpt)))
 
-        # Minimal dummy SpeakerDataset only for resolved model/codec paths in manifest
+        # Read only cache.json asset pointers (avoids parsing 42k-row training manifest at startup)
         ds_root = Path(dataset_root)
-        dummy_ds = SpeakerDataset(ds_root, [], cache_mib=8)
-        teacher, tokenizer = load_frozen_teacher(dummy_ds, precision=precision, device=device)
-        codec = load_frozen_codec(dummy_ds, device=device) if load_codec else None
+        pointer_stub = None
+        if base_ckpt is None or (load_codec and codec_ckpt is None):
+            pointer_stub = SimpleNamespace(pointer=read_json(ds_root / "cache.json"))
+
+        if base_ckpt is not None:
+            from irodori_tts.palette_runtime import load_base
+
+            teacher, tokenizer = load_base(Path(base_ckpt), device=device, precision=precision)
+            teacher.gradient_checkpointing = False
+            teacher.requires_grad_(False).eval()
+        else:
+            teacher, tokenizer = load_frozen_teacher(pointer_stub, precision=precision, device=device)
+
+        if not load_codec:
+            codec = None
+        elif codec_ckpt is not None:
+            from irodori_tts.codec import DACVAECodec
+
+            codec = DACVAECodec.load(Path(codec_ckpt), device=device, dtype=torch.float32)
+        else:
+            codec = load_frozen_codec(pointer_stub, device=device)
 
         return cls(
             teacher=teacher,
@@ -294,10 +316,17 @@ class PaletteEngine:
     def _extract_audio_ref(self, wav_path: str | Path, *, max_seconds: float = 6.0) -> tuple[torch.Tensor, torch.Tensor]:
         if self.codec is None:
             raise RuntimeError("Codec is not loaded. Initialize PaletteEngine with load_codec=True.")
+        if max_seconds <= 0.0:
+            raise ValueError(f"max_seconds must be positive, got {max_seconds}")
         wav, sr = sf.read(str(wav_path), dtype="float32", always_2d=True)
         mono = wav.mean(axis=1)
         max_samples = int(round(sr * max_seconds))
         mono_trim = mono[:max_samples]
+        dur_s = len(mono_trim) / max(sr, 1)
+        if dur_s < 0.2:
+            raise ValueError(
+                f"Reference audio {wav_path} is too short ({dur_s:.3f}s); at least 0.20s is required."
+            )
 
         # 5D voiced acoustic anchor (exact match to training/cache preprocessing)
         va = extract_voiced_acoustics(mono_trim, sr)
@@ -333,6 +362,8 @@ class PaletteEngine:
             raise ValueError(f"Unsupported mode={mode!r}; expected 'fast' or 'refined'")
         if len(ref_states) == 0:
             raise ValueError("ref_states must be non-empty")
+        if len(ref_states) != len(a_refs):
+            raise ValueError(f"ref_states ({len(ref_states)}) and a_refs ({len(a_refs)}) must have equal length")
 
         if torch.cuda.is_available():
             torch.cuda.synchronize()
@@ -349,6 +380,17 @@ class PaletteEngine:
             s_batch[i, :L] = s.to(device=self.device, dtype=torch.float32)
             m_batch[i, :L] = True
 
+        # Valid-masked acoustic average across clips (handles unvoiced primary clip cleanly)
+        valid_w = (a_batch[:, 4:5] > 0.5).float()
+        valid_sum = valid_w.sum(dim=0, keepdim=True)
+        if float(valid_sum.item()) > 0.0:
+            a_avg = torch.cat(
+                [(a_batch[:, :4] * valid_w).sum(dim=0, keepdim=True) / valid_sum, torch.ones((1, 1), device=self.device)],
+                dim=-1,
+            )
+        else:
+            a_avg = torch.zeros((1, 5), device=self.device, dtype=torch.float32)
+
         with torch.no_grad():
             u_m_all, u_f_all, h_m_all, h_f_all, s_b_all = self.encoder(
                 s_batch, m_batch, a_batch, self.decoder, return_bipolar_s=True
@@ -362,7 +404,7 @@ class PaletteEngine:
                 h_m_avg = h_m_all.mean(dim=0, keepdim=True)
                 h_f_avg = h_f_all.mean(dim=0, keepdim=True)
                 s_b_avg = s_b_all.mean(dim=0, keepdim=True) if s_b_all is not None else None
-                u_m, u_f = self.encoder.logits_from_latents(h_m_avg, h_f_avg, s_b_avg, self.decoder)
+                u_m, u_f = self.encoder.logits_from_latents(h_m_avg, h_f_avg, s_b_avg, self.decoder, a_ref=a_avg)
                 s_b = s_b_avg
             tok_c, tok_f, z_f = self.decoder.decode_logits(u_m, u_f, ste=False)
             bip_tau = F.softplus(self.encoder.bipolar_eta).detach() if self.encoder.antisymmetric_bipolar else None
@@ -383,11 +425,11 @@ class PaletteEngine:
                 num_clips=n,
             )
 
-        # Refined mode: Probe-TVD v2 against primary clip (index 0)
+        # Refined mode: Probe-TVD v2 against primary clip (index 0) using valid-averaged acoustic anchor
         ttr = self.ttr_config
         res = self.refiner.refine_v2(
             ref_states[0],
-            a_batch[0],
+            a_avg[0],
             u_m[0],
             u_f[0],
             s_bipolar_0=s_b[0] if s_b is not None else None,
@@ -411,9 +453,9 @@ class PaletteEngine:
             z_full=res["z_full"].detach(),
             tokens_coarse=res["tokens_coarse"].detach(),
             tokens_full=res["tokens_full"].detach(),
-            u_macro=u_m[0].detach(),
-            u_fine=u_f[0].detach(),
-            s_bipolar=s_b[0].detach() if s_b is not None else None,
+            u_macro=res["u_macro"].detach() if res.get("u_macro") is not None else None,
+            u_fine=res["u_fine"].detach() if res.get("u_fine") is not None else None,
+            s_bipolar=res["s_bipolar"].detach() if res.get("s_bipolar") is not None else None,
             mode="refined" if n == 1 else f"refined_{n}clip",
             elapsed_ms=round(elapsed_ms, 2),
             num_clips=n,

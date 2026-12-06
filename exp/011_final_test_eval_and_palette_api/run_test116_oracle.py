@@ -202,10 +202,10 @@ def main() -> None:
         )
         lp_c = speaker_losses(
             teacher, batch, pc.repeat_interleave(nutt, dim=0).to(teacher.dtype), loss_cfg, noise=noise, t=t
-        )["loss"].view(nchar, nutt).mean(1).sum()
+        )["loss"].view(len(chosen), nutt).mean(1).sum()
         lp_f = speaker_losses(
             teacher, batch, pf.repeat_interleave(nutt, dim=0).to(teacher.dtype), loss_cfg, noise=noise, t=t
-        )["loss"].view(nchar, nutt).mean(1).sum()
+        )["loss"].view(len(chosen), nutt).mean(1).sum()
         chosen_t = torch.tensor(chosen, device="cuda", dtype=torch.long)
         l_concept = concept_pair_alignment_loss(
             zf[:, : mcfg["macro_features"]], c_targets_gpu[chosen_t], c_mask_gpu[chosen_t], per_sample=True

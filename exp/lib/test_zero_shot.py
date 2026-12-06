@@ -190,3 +190,102 @@ def test_voice_code_serialization_and_bipolar_steering(tmp_path):
     assert torch.allclose(loaded.tokens_full, steered.tokens_full)
     assert loaded.steering == steered.steering
     assert loaded.mode == "fast"
+    assert steered.u_macro is None and steered.u_fine is None and steered.s_bipolar is None
+
+
+def test_palette_engine_validation_and_ecapa_small_gallery(tmp_path, monkeypatch):
+    import json
+    import numpy as np
+    import pytest
+    import soundfile as sf
+    from exp.lib import ecapa
+    from exp.lib.palette_api import PaletteEngine
+
+    decoder = FrozenPaletteDecoder(
+        dictionary=torch.randn(80, 32),
+        proj=torch.randn(8, 32, 64) * 0.1,
+        effective_bias=torch.randn(8, 64) * 0.65,
+        macro_features=16,
+        k_macro=4,
+        k_fine=8,
+        num_bipolar_pairs=4,
+    )
+    enc = PaletteZeroShotEncoder(
+        speaker_dim=64,
+        dim=32,
+        heads=4,
+        depth=1,
+        num_macro_queries=4,
+        num_fine_queries=4,
+        code_dim=32,
+        macro_features=16,
+        fine_features=64,
+        fine_query_proj_dim=8,
+        antisymmetric_bipolar=True,
+    )
+    engine = PaletteEngine(
+        teacher=None,
+        tokenizer=None,
+        codec=object(),  # non-None dummy to test input validation before codec call
+        decoder=decoder,
+        encoder=enc,
+        concept_stats={},
+        axis_unit_steps={"pitch": 0.4, "brightness": 0.4, "breathiness": 0.4, "expressiveness": 0.4},
+        ttr_config={"rollout_steps": 4, "timesteps": [0.18, 0.42, 0.7]},
+    )
+
+    # Mismatched ref_states / a_refs raises ValueError
+    with pytest.raises(ValueError, match="equal length"):
+        engine.encode_reference_states([torch.randn(10, 64)], [torch.zeros(5), torch.zeros(5)], mode="fast")
+
+    # Multi-clip with unvoiced primary clip succeeds cleanly
+    vc_multi = engine.encode_reference_states(
+        [torch.randn(10, 64), torch.randn(12, 64)],
+        [torch.tensor([0.0, 0.0, 0.0, 0.0, 0.0]), torch.tensor([1.0, -0.5, 0.2, 0.3, 1.0])],
+        mode="fast",
+    )
+    assert vc_multi.num_clips == 2 and vc_multi.mode == "fast_2clip"
+
+    # Short clip (< 0.20s) and invalid max_seconds raise clear ValueError
+    short_wav = tmp_path / "short.wav"
+    sf.write(short_wav, np.zeros(1600, dtype=np.float32), 24000)  # 0.067s
+    with pytest.raises(ValueError, match="too short"):
+        engine._extract_audio_ref(short_wav)
+    with pytest.raises(ValueError, match="positive"):
+        engine._extract_audio_ref(short_wav, max_seconds=0.0)
+
+    # ECAPA score_synthesis_eval on G=1 and G=2 emits valid JSON (no NaN z_margin)
+    class _FakeScorer:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        def embed_file(self, path):
+            v = torch.tensor([1.0, 0.0, 0.0, 0.0]) if "c0" in str(path) else torch.tensor([0.0, 1.0, 0.0, 0.0])
+            return v
+
+        def embed_files_mean(self, paths):
+            return self.embed_file(paths[0])
+
+    monkeypatch.setattr(ecapa, "EcapaScorer", _FakeScorer)
+    for g_size in (1, 2):
+        ev = {
+            "mean_scores": {"m": {}},
+            "cases": [
+                {
+                    "character": f"c{i}",
+                    "slug": f"c{i}",
+                    "gt_wav": f"c{i}_gt.wav",
+                    "gt_wavs": [f"c{i}_gt.wav"],
+                    "conditions": {"m": {"wav": f"c{i}_syn.wav"}},
+                }
+                for i in range(g_size)
+            ],
+        }
+        ev_path = tmp_path / f"ev_{g_size}.json"
+        out_path = tmp_path / f"out_{g_size}.json"
+        ev_path.write_text(json.dumps(ev))
+        rep = ecapa.score_synthesis_eval(ev_path, tmp_dir=tmp_path / "t", out_json=out_path)
+        assert rep["mean_ecapa"]["m"]["mean_z_margin"] is None
+        assert rep["cases"][0]["scores"]["m"]["z_margin"] is None
+        # Strict JSON parse (reject NaN)
+        json.loads(out_path.read_text(), parse_constant=lambda x: (_ for _ in ()).throw(ValueError(x)))
