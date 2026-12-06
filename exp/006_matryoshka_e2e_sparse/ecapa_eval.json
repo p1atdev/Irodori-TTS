@@ -1,0 +1,273 @@
+{
+  "gallery_size": 16,
+  "mean_ecapa": {
+    "matryoshka_full_k32": {
+      "ecapa_to_real": 0.4461,
+      "ecapa_to_dense": 1.0,
+      "top1_accuracy": 0.4375
+    },
+    "matryoshka_coarse_k8": {
+      "ecapa_to_real": 0.3666,
+      "ecapa_to_dense": 0.6763,
+      "top1_accuracy": 0.3125
+    }
+  },
+  "cases": [
+    {
+      "character": "arknights:arknights:agoat",
+      "slug": "00_high_female_arknights_arknights_agoat",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.5925,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 1
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.5911,
+          "ecapa_to_dense": 0.8028,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:cuttle",
+      "slug": "01_mid_low_arknights_arknights_cuttle",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.6567,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 1
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.5807,
+          "ecapa_to_dense": 0.8503,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:stward",
+      "slug": "02_mid_low_arknights_arknights_stward",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.5328,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 1
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.5256,
+          "ecapa_to_dense": 0.7702,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:totter",
+      "slug": "03_low_male_arknights_arknights_totter",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.4159,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 2
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.145,
+          "ecapa_to_dense": 0.2891,
+          "retrieval_rank": 11
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:whispr",
+      "slug": "04_mid_high_arknights_arknights_whispr",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.5736,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 1
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.1827,
+          "ecapa_to_dense": 0.2316,
+          "retrieval_rank": 10
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:7ff6b33a0916dd51",
+      "slug": "05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.1981,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 9
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.0701,
+          "ecapa_to_dense": 0.3321,
+          "retrieval_rank": 15
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:5834229f6ecb61e8",
+      "slug": "06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.6881,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 1
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.7147,
+          "ecapa_to_dense": 0.901,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:8e70197bb6a6dceb",
+      "slug": "07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.3268,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 3
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.2487,
+          "ecapa_to_dense": 0.8278,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:29eabecc2399039f",
+      "slug": "08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.3453,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 8
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.0818,
+          "ecapa_to_dense": 0.6048,
+          "retrieval_rank": 15
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:a212327ece14cf70",
+      "slug": "09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.2988,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 6
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.3331,
+          "ecapa_to_dense": 0.8814,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:d4557311e0a5c477",
+      "slug": "10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.3322,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 3
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.1661,
+          "ecapa_to_dense": 0.7127,
+          "retrieval_rank": 11
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アストルフォ",
+      "slug": "11_high_female_fgo_fgo_アストルフォ",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.5224,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 3
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.5108,
+          "ecapa_to_dense": 0.8105,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ガウェイン",
+      "slug": "12_low_male_fgo_fgo_ガウェイン",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.1742,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 10
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.3399,
+          "ecapa_to_dense": 0.4793,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ダビデ",
+      "slug": "13_low_male_fgo_fgo_ダビデ",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.4816,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 1
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.4581,
+          "ecapa_to_dense": 0.9002,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Cyrus",
+      "slug": "14_mid_low_genshin_genshin_Cyrus",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.371,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 2
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.3645,
+          "ecapa_to_dense": 0.7923,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Emilie",
+      "slug": "15_mid_high_genshin_genshin_Emilie",
+      "scores": {
+        "matryoshka_full_k32": {
+          "ecapa_to_real": 0.6269,
+          "ecapa_to_dense": 1.0,
+          "retrieval_rank": 1
+        },
+        "matryoshka_coarse_k8": {
+          "ecapa_to_real": 0.5518,
+          "ecapa_to_dense": 0.6341,
+          "retrieval_rank": 3
+        }
+      }
+    }
+  ]
+}
