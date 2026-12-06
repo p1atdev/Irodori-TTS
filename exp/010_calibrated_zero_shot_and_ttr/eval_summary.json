@@ -1,0 +1,81 @@
+{
+  "latency_ms_per_char": {
+    "zs_1clip_batched_mean": 3.24,
+    "ttr14_mean": 573.7,
+    "ttr14_p50": 573.2,
+    "ttr14_p95": 577.5
+  },
+  "ttr14_diagnostics": {
+    "mean_keep_fine_of_24": 18.64,
+    "mean_best_step": 10.86,
+    "step0_fallback_count": 0
+  },
+  "val32_multiclip_consistency": {
+    "z_fine_cosine_mean": 0.5591,
+    "tokens_full_cosine_mean": 0.8617
+  },
+  "probing_1clip": {
+    "zs_1clip": {
+      "bipolar_r_vs_ref_clip": {
+        "pitch": 0.9461,
+        "voiced_brightness": 0.9156,
+        "voiced_breathiness": 0.9188,
+        "pitch_expressiveness": 0.8872
+      },
+      "opposite_pole_coactivations": 0,
+      "mean_delta_fine_norm": 50.33
+    },
+    "zs_ttr14_1clip": {
+      "bipolar_r_vs_ref_clip": {
+        "pitch": 0.9625,
+        "voiced_brightness": 0.9272,
+        "voiced_breathiness": 0.9209,
+        "pitch_expressiveness": 0.8913
+      },
+      "opposite_pole_coactivations": 0,
+      "mean_delta_fine_norm": 46.1
+    }
+  },
+  "heldout_test_fm": {
+    "all116": {
+      "zs_1clip_k8": {
+        "loss": 0.8338387024128573,
+        "fm_mse": 0.8329790844828235,
+        "duration_huber": 0.008596201609096212,
+        "duration_frames_mae": 26.00781160825971
+      },
+      "zs_1clip_k32": {
+        "loss": 0.8346032101446871,
+        "fm_mse": 0.8336870820614799,
+        "duration_huber": 0.009161299486522799,
+        "duration_frames_mae": 26.996619772637032
+      },
+      "zs_ttr14_1clip_k32": {
+        "loss": 0.8326069143311731,
+        "fm_mse": 0.8317212108394196,
+        "duration_huber": 0.008857034840861915,
+        "duration_frames_mae": 26.6461921817955
+      }
+    },
+    "val32_matched007": {
+      "zs_1clip_k8": {
+        "loss": 0.7915899798584483,
+        "fm_mse": 0.7909929008533556,
+        "duration_huber": 0.0059708233255757175,
+        "duration_frames_mae": 15.198196621735889
+      },
+      "zs_1clip_k32": {
+        "loss": 0.794765924413999,
+        "fm_mse": 0.7941476701137921,
+        "duration_huber": 0.0061825276805999845,
+        "duration_frames_mae": 15.937420686086023
+      },
+      "zs_ttr14_1clip_k32": {
+        "loss": 0.7916715408054492,
+        "fm_mse": 0.7910267882359525,
+        "duration_huber": 0.00644750745886995,
+        "duration_frames_mae": 16.13915906349818
+      }
+    }
+  }
+}

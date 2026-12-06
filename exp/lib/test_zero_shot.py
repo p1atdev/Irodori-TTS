@@ -82,3 +82,69 @@ def test_frozen_decoder_and_zero_shot_encoder_shapes_gating_and_grads():
     _, _, z_pol = decoder.decode_logits(u_m + 5.0, u_f + 5.0, fixed_macro_mask=m_mask, fixed_fine_mask=f_mask)
     assert ((z_pol[:, :16] > 0) <= m_mask).all()
     assert ((z_pol[:, 16:] > 0) <= f_mask).all()
+
+
+def test_antisymmetric_bipolar_head_deadzone_and_listwise_support_ce():
+    from exp.lib.zero_shot import antisymmetric_bipolar_logits, listwise_support_ce
+
+    torch.manual_seed(7)
+    # 1. Exact mutual exclusion + deadzone neutrality + STE gradient inside deadzone
+    s = torch.tensor([[0.0, 0.5, -0.5, 0.02]], requires_grad=True)
+    tau = torch.full((1, 4), 0.08)
+    u = antisymmetric_bipolar_logits(s, tau, ste=True)
+    assert u[0, 0].item() == 0.0 and u[0, 1].item() == 0.0  # neutral stays (0, 0)
+    assert u[0, 2].item() > 0.4 and u[0, 3].item() == 0.0  # positive pole only
+    assert u[0, 4].item() == 0.0 and u[0, 5].item() > 0.4  # negative pole only
+    assert u[0, 6].item() == 0.0 and u[0, 7].item() == 0.0  # within deadzone
+    (u * torch.tensor([[1.0, 0.0, 1.0, 0.0, 0.0, 1.0, 1.0, 0.0]])).sum().backward()
+    assert s.grad is not None and abs(s.grad[0, 0].item()) > 0.0 and abs(s.grad[0, 3].item()) > 0.0
+
+    # 2. Antisymmetric PaletteZeroShotEncoder + Mixup logits_from_latents + Listwise CE
+    decoder = FrozenPaletteDecoder(
+        dictionary=torch.randn(80, 32),
+        proj=torch.randn(8, 32, 64) * 0.1,
+        effective_bias=torch.randn(8, 64) * 0.65,
+        macro_features=16,
+        k_macro=4,
+        k_fine=8,
+        num_bipolar_pairs=4,
+    )
+    enc = PaletteZeroShotEncoder(
+        speaker_dim=64,
+        dim=48,
+        heads=4,
+        depth=2,
+        num_macro_queries=4,
+        num_fine_queries=6,
+        code_dim=32,
+        macro_features=16,
+        fine_features=64,
+        fine_query_proj_dim=16,
+        dropout=0.15,
+        antisymmetric_bipolar=True,
+    )
+    ref = torch.randn(4, 16, 64)
+    mask = torch.ones(4, 16, dtype=torch.bool)
+    a_ref = torch.tensor(
+        [
+            [1.5, 0.0, -1.0, 0.0, 1.0],
+            [-1.2, 0.8, 0.0, 0.5, 1.0],
+            [0.0, 0.0, 0.0, 0.0, 1.0],
+            [0.5, -0.5, 0.5, -0.5, 0.0],
+        ]
+    )
+    u_m, u_f, h_m, h_f, s_bip = enc(ref, mask, a_ref, decoder, return_bipolar_s=True)
+    assert s_bip.shape == (4, 4)
+    # Mathematically impossible for opposite poles in u_m[:, :8] to both be positive
+    for a in range(4):
+        assert not ((u_m[:, 2 * a] > 0) & (u_m[:, 2 * a + 1] > 0)).any()
+    # Mixup forward via logits_from_latents
+    um_mix, uf_mix = enc.logits_from_latents(0.5 * (h_m + h_m.flip(0)), 0.5 * (h_f + h_f.flip(0)), 0.5 * (s_bip + s_bip.flip(0)), decoder)
+    assert um_mix.shape == u_m.shape and uf_mix.shape == u_f.shape
+
+    z_tgt = torch.zeros(4, 64)
+    z_tgt[:, :8] = 0.4
+    ce = listwise_support_ce(u_f, z_tgt, temperature=0.15)
+    assert torch.isfinite(ce) and ce.item() > 0.0
+    (ce + s_bip.square().mean() + um_mix.square().mean()).backward()
+    assert enc.ac_theta.grad is not None and enc.bipolar_eta.grad is not None
