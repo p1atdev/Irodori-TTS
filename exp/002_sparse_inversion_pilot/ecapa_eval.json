@@ -1,0 +1,130 @@
+{
+  "mean_ecapa": {
+    "mean_bias_k0": {
+      "ecapa_to_real": 0.2781,
+      "ecapa_to_dense": 0.6258
+    },
+    "dense_wc_128d": {
+      "ecapa_to_real": 0.2982,
+      "ecapa_to_dense": 1.0
+    },
+    "posthoc_sae_encoder_k16": {
+      "ecapa_to_real": 0.3137,
+      "ecapa_to_dense": 0.7254
+    },
+    "posthoc_sae_nnomp_token_k16": {
+      "ecapa_to_real": 0.2923,
+      "ecapa_to_dense": 0.9383
+    },
+    "e2e_sparse_k16": {
+      "ecapa_to_real": 0.2897,
+      "ecapa_to_dense": 0.6764
+    }
+  },
+  "cases": [
+    {
+      "character": "arknights:arknights:agoat",
+      "slug": "00_arknights_arknights_agoat",
+      "scores": {
+        "mean_bias_k0": {
+          "ecapa_to_real": 0.5618,
+          "ecapa_to_dense": 0.7129
+        },
+        "dense_wc_128d": {
+          "ecapa_to_real": 0.6994,
+          "ecapa_to_dense": 1.0
+        },
+        "posthoc_sae_encoder_k16": {
+          "ecapa_to_real": 0.7075,
+          "ecapa_to_dense": 0.8293
+        },
+        "posthoc_sae_nnomp_token_k16": {
+          "ecapa_to_real": 0.7156,
+          "ecapa_to_dense": 0.9333
+        },
+        "e2e_sparse_k16": {
+          "ecapa_to_real": 0.6746,
+          "ecapa_to_dense": 0.7842
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:4d8faa66a69c7f72",
+      "slug": "04_eroge_v2_894e2ffbefc25311_4d8faa66a69c7f72",
+      "scores": {
+        "mean_bias_k0": {
+          "ecapa_to_real": 0.1506,
+          "ecapa_to_dense": 0.5347
+        },
+        "dense_wc_128d": {
+          "ecapa_to_real": 0.0577,
+          "ecapa_to_dense": 1.0
+        },
+        "posthoc_sae_encoder_k16": {
+          "ecapa_to_real": 0.1649,
+          "ecapa_to_dense": 0.6346
+        },
+        "posthoc_sae_nnomp_token_k16": {
+          "ecapa_to_real": 0.062,
+          "ecapa_to_dense": 0.9351
+        },
+        "e2e_sparse_k16": {
+          "ecapa_to_real": -0.0405,
+          "ecapa_to_dense": 0.6687
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アストルフォ",
+      "slug": "08_fgo_fgo_アストルフォ",
+      "scores": {
+        "mean_bias_k0": {
+          "ecapa_to_real": 0.2803,
+          "ecapa_to_dense": 0.6797
+        },
+        "dense_wc_128d": {
+          "ecapa_to_real": 0.3428,
+          "ecapa_to_dense": 1.0
+        },
+        "posthoc_sae_encoder_k16": {
+          "ecapa_to_real": 0.2835,
+          "ecapa_to_dense": 0.7765
+        },
+        "posthoc_sae_nnomp_token_k16": {
+          "ecapa_to_real": 0.3156,
+          "ecapa_to_dense": 0.9253
+        },
+        "e2e_sparse_k16": {
+          "ecapa_to_real": 0.4658,
+          "ecapa_to_dense": 0.7329
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Cyrus",
+      "slug": "12_genshin_genshin_Cyrus",
+      "scores": {
+        "mean_bias_k0": {
+          "ecapa_to_real": 0.1195,
+          "ecapa_to_dense": 0.5761
+        },
+        "dense_wc_128d": {
+          "ecapa_to_real": 0.0929,
+          "ecapa_to_dense": 1.0
+        },
+        "posthoc_sae_encoder_k16": {
+          "ecapa_to_real": 0.0988,
+          "ecapa_to_dense": 0.661
+        },
+        "posthoc_sae_nnomp_token_k16": {
+          "ecapa_to_real": 0.076,
+          "ecapa_to_dense": 0.9597
+        },
+        "e2e_sparse_k16": {
+          "ecapa_to_real": 0.0588,
+          "ecapa_to_dense": 0.5196
+        }
+      }
+    }
+  ]
+}

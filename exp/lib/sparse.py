@@ -20,15 +20,19 @@ def topk_mask(x: torch.Tensor, k: int) -> torch.Tensor:
     return torch.zeros_like(pos).scatter(-1, indices, values)
 
 
-def topk_ste(logits: torch.Tensor, k: int, negative_slope: float = 0.05) -> torch.Tensor:
+def topk_ste(logits: torch.Tensor, k: int, negative_slope: float = 1.0) -> torch.Tensor:
     """Non-negative TopK with straight-through gradient so support can adapt.
 
     Forward: exact k-sparse non-negative activation `topk(relu(logits), k)`.
-    Backward: identity gradient for positive logits and gentle leaky slope for
-    non-positive logits so dormant features aligned with the residual can wake up.
+    Backward: straight-through gradient with `negative_slope` for non-positive
+    logits (default 1.0 = full unbiased gradient so zero-initialized or dormant
+    atoms aligned with the residual can enter the support immediately).
     """
     sparse = topk_mask(logits, k)
-    ste_base = F.leaky_relu(logits, negative_slope=negative_slope)
+    if negative_slope == 1.0:
+        ste_base = logits
+    else:
+        ste_base = F.leaky_relu(logits, negative_slope=negative_slope)
     return ste_base + (sparse - ste_base).detach()
 
 
@@ -113,6 +117,9 @@ class SparseDictionaryBank(nn.Module):
         speaker_dim: int = 768,
         bottleneck_dim: int | None = 128,
         init_std: float = 0.05,
+        init_mode: str = "positive",
+        use_bias: bool = True,
+        ste_negative_slope: float = 1.0,
         seed: int = 20261206,
         frozen_dict: torch.Tensor | None = None,
         frozen_proj: torch.Tensor | None = None,
@@ -124,6 +131,8 @@ class SparseDictionaryBank(nn.Module):
         self.k = k
         self.speaker_dim = speaker_dim
         self.bottleneck_dim = bottleneck_dim
+        self.use_bias = use_bias
+        self.ste_negative_slope = ste_negative_slope
         rng = torch.Generator().manual_seed(seed)
 
         if bottleneck_dim is not None:
@@ -155,29 +164,40 @@ class SparseDictionaryBank(nn.Module):
                 self.register_buffer("dictionary", frozen_dict.clone().float())
             self.proj = None
 
-        if frozen_bias is None:
-            self.bias = nn.Parameter(torch.zeros(tokens, speaker_dim))
+        if use_bias:
+            if frozen_bias is None:
+                self.bias = nn.Parameter(torch.zeros(tokens, speaker_dim))
+            else:
+                self.register_buffer("bias", frozen_bias.clone().float())
         else:
-            self.register_buffer("bias", frozen_bias.clone().float())
+            self.register_buffer("bias", torch.zeros(tokens, speaker_dim))
 
-        # Positive-biased small init so gradients flow immediately at step 0.
-        self.logits = nn.ParameterList(
-            [
-                nn.Parameter(torch.rand(features, generator=rng) * init_std + 0.01)
-                for _ in range(num_characters)
-            ]
-        )
+        if init_mode == "zero":
+            init_fn = lambda: torch.zeros(features)
+        elif init_mode == "positive":
+            init_fn = lambda: torch.rand(features, generator=rng) * init_std + 0.01
+        else:
+            raise ValueError(f"Unknown init_mode: {init_mode}")
+
+        self.logits = nn.ParameterList([nn.Parameter(init_fn()) for _ in range(num_characters)])
 
     def unit_dictionary(self) -> torch.Tensor:
         return F.normalize(self.dictionary, dim=1, eps=1e-8)
 
-    def sparse_codes(self, indices: list[int] | range | None = None, *, ste: bool = True) -> torch.Tensor:
+    def sparse_codes(
+        self,
+        indices: list[int] | range | None = None,
+        *,
+        ste: bool = True,
+        k_override: int | None = None,
+    ) -> torch.Tensor:
         if indices is None:
             indices = range(len(self.logits))
         raw = torch.stack([self.logits[i] for i in indices])
+        active_k = self.k if k_override is None else int(k_override)
         if ste and self.training:
-            return topk_ste(raw, self.k)
-        return topk_mask(raw, self.k)
+            return topk_ste(raw, active_k, negative_slope=self.ste_negative_slope)
+        return topk_mask(raw, active_k)
 
     def decode_sparse(self, z: torch.Tensor) -> torch.Tensor:
         d = self.unit_dictionary()
@@ -187,8 +207,8 @@ class SparseDictionaryBank(nn.Module):
         flat = z @ d
         return flat.reshape(z.shape[0], self.tokens, self.speaker_dim) + self.bias[None]
 
-    def forward(self, indices: list[int] | range) -> torch.Tensor:
-        return self.decode_sparse(self.sparse_codes(indices, ste=self.training))
+    def forward(self, indices: list[int] | range, *, k_override: int | None = None) -> torch.Tensor:
+        return self.decode_sparse(self.sparse_codes(indices, ste=self.training, k_override=k_override))
 
 
 class CodeTopKSAE(nn.Module):

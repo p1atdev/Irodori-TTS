@@ -1,0 +1,59 @@
+{
+  "name": "003_e2e_sparse_balanced",
+  "seed": 20261206,
+  "cohort": {
+    "salt": "exp003_f0_balanced_v1",
+    "joint_per_band": 20,
+    "transfer_per_band": 4,
+    "must_include_transfer": [
+      "genshin:genshin:Cyrus",
+      "fgo:fgo:アストルフォ",
+      "arknights:arknights:agoat",
+      "arknights:arknights:totter"
+    ]
+  },
+  "model": {
+    "tokens": 8,
+    "speaker_dim": 768,
+    "code_dim": 128,
+    "features": 512,
+    "k": 32,
+    "k_anneal_start": 128,
+    "k_anneal_fraction": 0.25,
+    "init_std": 0.02,
+    "use_bias": false
+  },
+  "training": {
+    "precision": "bf16",
+    "characters_per_batch": 4,
+    "utterances_per_character": 2,
+    "joint_updates": 250,
+    "joint_eval_every": 50,
+    "transfer_updates": 400,
+    "transfer_eval_every": 100,
+    "code_lr": 0.01,
+    "map_lr": 0.001,
+    "sparse_logit_lr": 0.01,
+    "sparse_dict_lr": 0.001,
+    "weight_decay": 0.0,
+    "gradient_clip": 1.0,
+    "duration_weight": 0.1,
+    "duration_huber_delta": 0.1,
+    "eval_batch_size": 8,
+    "eval_timesteps": [0.15, 0.35, 0.65, 0.85],
+    "tensor_cache_mib": 2048
+  },
+  "posthoc_sae": {
+    "steps": 4000,
+    "batch_size": 16,
+    "lr": 0.0005,
+    "eval_every": 200
+  },
+  "synthesis": {
+    "text": "今日はよく晴れていますね。準備ができたら、一緒に出かけましょう。",
+    "seed": 42,
+    "steps": 32,
+    "cfg_scale": 3.0,
+    "max_seconds": 12.0
+  }
+}

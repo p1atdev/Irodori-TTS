@@ -1,0 +1,684 @@
+{
+  "bands": [
+    "low_male",
+    "mid_low",
+    "mid_high",
+    "high_female"
+  ],
+  "joint": [
+    {
+      "character": "arknights:arknights:aprl",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 328.8,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:char_009_12fce",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 100.6,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:chyue",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 85.1,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:ethan",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 210.2,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:glacus",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 266.2,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:greyy",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 242.4,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:hpsts",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 176.4,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:hsguma",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 227.8,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:indigo",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 244.2,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:mantic",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 370.1,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:mizuki",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 274.4,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:pasngr",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 115.7,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:pianst",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 115.7,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:prove",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 311.3,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:svrash",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 109.2,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:thorns",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 117.7,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:wanqin",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 203.7,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:zuole",
+      "source": "arknights",
+      "sae_split": "train",
+      "f0_median_hz": 164.8,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:b36db59ff7618c58",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 247.6,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:e11ef80728804de1",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 240.9,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:e465ad599a64dd52",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 372.3,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:fc91195b99e734e1",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 219.9,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:09f0618b1116581d",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 304.7,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:3814bb9e84e1aa3a",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 412.4,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:6b580c8b30108266",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 334.8,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:8088ea3a76eb6720",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 375.0,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:b3c51a92260f52bb",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 252.5,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:0082edfd14201aed",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 257.1,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:02579a07c70dd76f",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 387.2,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:d2859d8b16ac2d97",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 290.9,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:3c968428de658df9",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 290.9,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:3e26811a58a2db16",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 338.8,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:4a2fdc324c19541a",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 277.6,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:b3fc16765772a6ea",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 231.9,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:bf1edf576f2629ff",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 365.1,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:f0b71ffb3ab2a02a",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 116.9,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:11779b45de124314",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 375.9,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:49a395e27351c058",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 266.3,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:81192973647c4a16",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 279.7,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:a610c22e989119a8",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 269.5,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:bb4598b5bede8b84:a193f6f07423e5e2",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 361.6,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:2eadab6f96fbf987",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 320.3,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:c000f2096eefb7df",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 245.3,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:68ec98b595eaf32c",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 292.2,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:715b659e72468085",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 233.3,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:bbbb74237c01da1c",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 353.7,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:0c4d47c898093714",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 373.8,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:538064bfaff693cb",
+      "source": "eroge_v2",
+      "sae_split": "train",
+      "f0_median_hz": 343.6,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:エリザベート・バートリー〔ブレイブ〕",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 357.1,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:カルナ",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 130.9,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:クー・フーリン",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 199.9,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:シャルルマーニュ",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 220.8,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:ジーク",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 116.0,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:スペース・イシュタル",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 232.8,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:ソドムズビースト／ドラコー",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 218.3,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:チャールズ・バベッジ",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 149.7,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:トーマス・エジソン",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 191.7,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:ビーマ",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 240.9,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:ヘクトール",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 180.4,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:ヘンリー・ジキル＆ハイド",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 247.3,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:マナナン・マク・リール〔バゼット〕",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 200.5,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:マーリン",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 165.2,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:千子村正",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 172.6,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:坂田金時",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 194.9,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:果心居士",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 260.5,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:森長可",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 164.7,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:武田晴信",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 149.1,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:永倉新八",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 222.3,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:清少納言",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 174.4,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:源為朝",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 104.3,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:謎のヒロインX〔オルタ〕",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 238.5,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:鈴鹿御前〔サマバケ〕",
+      "source": "fgo",
+      "sae_split": "train",
+      "f0_median_hz": 397.3,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "genshin:genshin:Alhaitham",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 110.1,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "genshin:genshin:Baizhu",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 144.7,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "genshin:genshin:Childe",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 196.2,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "genshin:genshin:Gorou",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 172.0,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "genshin:genshin:Inayah",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 338.9,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "genshin:genshin:Kaveh",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 185.9,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "genshin:genshin:Lynette",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 228.6,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "genshin:genshin:Tighnari",
+      "source": "genshin",
+      "sae_split": "train",
+      "f0_median_hz": 195.2,
+      "f0_band": "mid_low"
+    }
+  ],
+  "transfer": [
+    {
+      "character": "arknights:arknights:agoat",
+      "source": "arknights",
+      "sae_split": "validation",
+      "f0_median_hz": 345.8,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:cuttle",
+      "source": "arknights",
+      "sae_split": "validation",
+      "f0_median_hz": 231.7,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:stward",
+      "source": "arknights",
+      "sae_split": "validation",
+      "f0_median_hz": 188.1,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:totter",
+      "source": "arknights",
+      "sae_split": "validation",
+      "f0_median_hz": 91.9,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:whispr",
+      "source": "arknights",
+      "sae_split": "validation",
+      "f0_median_hz": 242.5,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:7ff6b33a0916dd51",
+      "source": "eroge_v2",
+      "sae_split": "validation",
+      "f0_median_hz": 449.4,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:5834229f6ecb61e8",
+      "source": "eroge_v2",
+      "sae_split": "validation",
+      "f0_median_hz": 276.5,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:8e70197bb6a6dceb",
+      "source": "eroge_v2",
+      "sae_split": "validation",
+      "f0_median_hz": 136.6,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:29eabecc2399039f",
+      "source": "eroge_v2",
+      "sae_split": "validation",
+      "f0_median_hz": 405.0,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:a212327ece14cf70",
+      "source": "eroge_v2",
+      "sae_split": "validation",
+      "f0_median_hz": 283.7,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:d4557311e0a5c477",
+      "source": "eroge_v2",
+      "sae_split": "validation",
+      "f0_median_hz": 189.3,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:アストルフォ",
+      "source": "fgo",
+      "sae_split": "validation",
+      "f0_median_hz": 364.6,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:ガウェイン",
+      "source": "fgo",
+      "sae_split": "validation",
+      "f0_median_hz": 146.2,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:ダビデ",
+      "source": "fgo",
+      "sae_split": "validation",
+      "f0_median_hz": 174.9,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "genshin:genshin:Cyrus",
+      "source": "genshin",
+      "sae_split": "validation",
+      "f0_median_hz": 209.6,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "genshin:genshin:Emilie",
+      "source": "genshin",
+      "sae_split": "validation",
+      "f0_median_hz": 245.4,
+      "f0_band": "mid_high"
+    }
+  ]
+}

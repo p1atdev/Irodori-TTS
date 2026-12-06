@@ -16,15 +16,43 @@ from exp.lib.sparse import (
 
 def test_topk_ste_exact_forward_and_nonzero_gradient():
     x = torch.tensor([[-0.5, 0.2, 1.5, 0.8, 2.0]], requires_grad=True)
-    y = topk_ste(x, k=2)
+    y = topk_ste(x, k=2, negative_slope=0.05)
     expected = torch.tensor([[0.0, 0.0, 1.5, 0.0, 2.0]])
     torch.testing.assert_close(y, expected)
     y.sum().backward()
     assert x.grad is not None
-    # Active & positive entries get slope 1.0, negative entry gets gentle leaky slope
     assert x.grad[0, 2].item() == 1.0
     assert x.grad[0, 1].item() == 1.0
     assert abs(x.grad[0, 0].item() - 0.05) < 1e-6
+
+    # Default full-slope STE gives unbiased gradient even at exact zero init
+    z0 = torch.zeros((1, 5), requires_grad=True)
+    y0 = topk_ste(z0, k=2)
+    torch.testing.assert_close(y0, torch.zeros((1, 5)))
+    (y0 * torch.tensor([[1.0, 2.0, -3.0, 4.0, 0.5]])).sum().backward()
+    torch.testing.assert_close(z0.grad, torch.tensor([[1.0, 2.0, -3.0, 4.0, 0.5]]))
+
+
+def test_sparse_bank_nobias_zero_init_and_k_override():
+    bank = SparseDictionaryBank(
+        num_characters=4,
+        tokens=4,
+        features=32,
+        k=4,
+        speaker_dim=16,
+        bottleneck_dim=8,
+        init_mode="zero",
+        use_bias=False,
+        seed=3,
+    )
+    assert not bank.bias.requires_grad
+    assert torch.count_nonzero(bank.bias) == 0
+    out = bank([0, 2], k_override=12)
+    torch.testing.assert_close(out, torch.zeros_like(out))
+    # Full STE allows non-zero gradients from exact zero init
+    (out * torch.randn_like(out)).sum().backward()
+    assert bank.logits[0].grad is not None and bank.logits[0].grad.abs().sum() > 0
+    assert bank.logits[1].grad is None
 
 
 def test_dense_wc_bank_shapes_and_isolation():
