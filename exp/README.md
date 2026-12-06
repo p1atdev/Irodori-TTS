@@ -18,3 +18,4 @@
 - `006_matryoshka_e2e_sparse`: F0 均等 160 キャラへのスケール拡大＋Matryoshka E2E 疎辞書（64 マクロ特徴 `k=8`＋448 細部特徴 `k=24`）の検証。
 - `007_disentangled_matryoshka_steering`: 平均アンカー `μ_0`＋Soft RMS Calibration＋Stop-Gradient 残差階層＋部分空間直交化＋非負 Concept-Pair 誘導による Disentangled Matryoshka 疎辞書の厳密アブレーション（32 未知キャラ / 116 キャラ ECAPA ギャラリー＋2文×2seed 厳密加法ステアリング）。
 - `008_fullscale_disentangled_dictionary`: 全 928 学習キャラ正準 Disentangled Matryoshka 辞書（学習可能 `delta_bias`＋RMS テザー＋実効トークン空間直交化＋Pole Winner Gating＋有声限定 2 次逐次直交化 4 軸＋帯域逆頻度勾配重み付け＋空キャプション整合）の構築と、全 116 Validation キャラ評価＋全 4 双極軸 Signed Bipolar Slider & 2D 複合ステアリング検証。
+- `009_zero_shot_encoder_and_distillation`: 凍結 `008` 正準辞書上での 1 クリップ・文字起こし不要 Zero-Shot Encoder（`PaletteZeroShotEncoder`, 9.2 ms/話者）＋ Cross-Utterance Teacher Velocity Distillation ＋ 20-step Probe-TVD Test-Time Refinement（824 ms/話者）の全 116 Validation キャラ・1-Clip 直接ステアリング検証。

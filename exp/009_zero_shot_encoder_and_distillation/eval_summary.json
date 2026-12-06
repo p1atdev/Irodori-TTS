@@ -1,0 +1,74 @@
+{
+  "latency_ms_per_char": {
+    "zs_1clip_batched_mean": 9.2,
+    "ttr20_mean": 824.2,
+    "ttr20_p50": 823.6,
+    "ttr20_p95": 849.8
+  },
+  "val32_multiclip_consistency": {
+    "z_fine_cosine_mean": 0.5341,
+    "tokens_full_cosine_mean": 0.8262
+  },
+  "probing_1clip": {
+    "zs_1clip": {
+      "bipolar_r_vs_ref_clip": {
+        "pitch": 0.7672,
+        "voiced_brightness": 0.2299,
+        "voiced_breathiness": 0.4732,
+        "pitch_expressiveness": 0.3986
+      },
+      "opposite_pole_coactivations": 0
+    },
+    "zs_ttr20_1clip": {
+      "bipolar_r_vs_ref_clip": {
+        "pitch": 0.8325,
+        "voiced_brightness": 0.639,
+        "voiced_breathiness": 0.7241,
+        "pitch_expressiveness": 0.6114
+      },
+      "opposite_pole_coactivations": 0
+    }
+  },
+  "heldout_test_fm": {
+    "all116": {
+      "zs_1clip_k8": {
+        "loss": 0.8343646858015966,
+        "fm_mse": 0.8334783435467334,
+        "duration_huber": 0.00886342167916531,
+        "duration_frames_mae": 27.453965097734297
+      },
+      "zs_1clip_k32": {
+        "loss": 0.8332668521366587,
+        "fm_mse": 0.8323391090350595,
+        "duration_huber": 0.009277409281758499,
+        "duration_frames_mae": 27.15816054344178
+      },
+      "zs_ttr20_1clip_k32": {
+        "loss": 0.8338565821192044,
+        "fm_mse": 0.832947332523335,
+        "duration_huber": 0.009092499115336227,
+        "duration_frames_mae": 26.80211574455788
+      }
+    },
+    "val32_matched007": {
+      "zs_1clip_k8": {
+        "loss": 0.793327664832274,
+        "fm_mse": 0.7927129101629058,
+        "duration_huber": 0.006147526198765264,
+        "duration_frames_mae": 16.149659657478335
+      },
+      "zs_1clip_k32": {
+        "loss": 0.7925355645207067,
+        "fm_mse": 0.7919089513209956,
+        "duration_huber": 0.006266066488751676,
+        "duration_frames_mae": 16.156909835338592
+      },
+      "zs_ttr20_1clip_k32": {
+        "loss": 0.7936881863512099,
+        "fm_mse": 0.793078199091057,
+        "duration_huber": 0.006099878131984344,
+        "duration_frames_mae": 16.1460373600324
+      }
+    }
+  }
+}
