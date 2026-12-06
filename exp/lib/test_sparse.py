@@ -7,6 +7,7 @@ import torch
 from exp.lib.sparse import (
     CodeTopKSAE,
     DenseWCBank,
+    MatryoshkaSparseDictionaryBank,
     SparseDictionaryBank,
     sparse_encode_iht_nnls,
     sparse_encode_nnomp,
@@ -122,3 +123,34 @@ def test_nnomp_weighted_metric_beats_unweighted_in_token_space():
     err_unweighted = ((z_unweighted @ D - targets) @ M.T).square().mean().item()
     err_weighted = ((z_weighted @ D - targets) @ M.T).square().mean().item()
     assert err_weighted < err_unweighted
+
+
+def test_matryoshka_sparse_bank_nested_sparsity_and_gradients():
+    bank = MatryoshkaSparseDictionaryBank(
+        num_characters=4,
+        tokens=4,
+        features=40,
+        macro_features=12,
+        k_macro=3,
+        k_fine=5,
+        speaker_dim=16,
+        bottleneck_dim=8,
+        init_mode="zero",
+        use_bias=False,
+        seed=5,
+    )
+    with torch.no_grad():
+        for p in bank.logits:
+            p.uniform_(0.1, 1.0)
+    z_coarse, z_full = bank.nested_sparse_codes([0, 2], ste=True)
+    assert ((z_coarse > 0).sum(dim=-1) == 3).all()
+    assert (z_coarse[:, 12:] == 0).all()
+    assert ((z_full > 0).sum(dim=-1) == 8).all()
+    assert ((z_full[:, :12] > 0).sum(dim=-1) == 3).all()
+    assert ((z_full[:, 12:] > 0).sum(dim=-1) == 5).all()
+
+    t_c, t_f = bank.forward_nested([0, 2])
+    assert t_c.shape == (2, 4, 16) and t_f.shape == (2, 4, 16)
+    (0.35 * t_c.sum() + 0.65 * t_f.sum()).backward()
+    assert bank.logits[0].grad is not None and bank.logits[1].grad is None
+    assert bank.dictionary.grad is not None and bank.proj.grad is not None

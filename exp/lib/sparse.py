@@ -211,6 +211,95 @@ class SparseDictionaryBank(nn.Module):
         return self.decode_sparse(self.sparse_codes(indices, ste=self.training, k_override=k_override))
 
 
+class MatryoshkaSparseDictionaryBank(SparseDictionaryBank):
+    """Hierarchical 2-level sparse speaker dictionary (Macro Palette + Fine Identity).
+
+    Partitions features `0..F-1` into:
+      - Macro palette `0..macro_features-1`: strictly `k_macro` active features (coarse voice axes)
+      - Fine palette `macro_features..F-1`: strictly `k_fine` active features (residual speaker identity)
+
+    `forward_nested` returns `(tokens_coarse, tokens_full)` so training supervises BOTH the
+    coarse `k_macro`-sparse reconstruction and the full `(k_macro + k_fine)`-sparse reconstruction.
+    """
+
+    def __init__(
+        self,
+        num_characters: int,
+        *,
+        tokens: int = 8,
+        features: int = 512,
+        macro_features: int = 64,
+        k_macro: int = 8,
+        k_fine: int = 24,
+        speaker_dim: int = 768,
+        bottleneck_dim: int | None = 192,
+        init_mode: str = "zero",
+        use_bias: bool = False,
+        ste_negative_slope: float = 1.0,
+        seed: int = 20261206,
+        frozen_dict: torch.Tensor | None = None,
+        frozen_proj: torch.Tensor | None = None,
+        frozen_bias: torch.Tensor | None = None,
+    ):
+        if not (1 <= k_macro <= macro_features < features and 1 <= k_fine <= features - macro_features):
+            raise ValueError("Invalid Matryoshka feature partition or k settings")
+        super().__init__(
+            num_characters,
+            tokens=tokens,
+            features=features,
+            k=k_macro + k_fine,
+            speaker_dim=speaker_dim,
+            bottleneck_dim=bottleneck_dim,
+            init_mode=init_mode,
+            use_bias=use_bias,
+            ste_negative_slope=ste_negative_slope,
+            seed=seed,
+            frozen_dict=frozen_dict,
+            frozen_proj=frozen_proj,
+            frozen_bias=frozen_bias,
+        )
+        self.macro_features = macro_features
+        self.k_macro = k_macro
+        self.k_fine = k_fine
+
+    def nested_sparse_codes(
+        self,
+        indices: list[int] | range | None = None,
+        *,
+        ste: bool = True,
+        k_macro_override: int | None = None,
+        k_fine_override: int | None = None,
+    ) -> tuple[torch.Tensor, torch.Tensor]:
+        if indices is None:
+            indices = range(len(self.logits))
+        raw = torch.stack([self.logits[i] for i in indices])
+        km = self.k_macro if k_macro_override is None else int(k_macro_override)
+        kf = self.k_fine if k_fine_override is None else int(k_fine_override)
+        raw_macro = raw[:, : self.macro_features]
+        raw_fine = raw[:, self.macro_features :]
+        if ste and self.training:
+            z_macro = topk_ste(raw_macro, km, negative_slope=self.ste_negative_slope)
+            z_fine = topk_ste(raw_fine, kf, negative_slope=self.ste_negative_slope)
+        else:
+            z_macro = topk_mask(raw_macro, km)
+            z_fine = topk_mask(raw_fine, kf)
+        z_coarse = torch.cat([z_macro, torch.zeros_like(z_fine)], dim=-1)
+        z_full = torch.cat([z_macro, z_fine], dim=-1)
+        return z_coarse, z_full
+
+    def forward_nested(
+        self,
+        indices: list[int] | range,
+        *,
+        k_macro_override: int | None = None,
+        k_fine_override: int | None = None,
+    ) -> tuple[torch.Tensor, torch.Tensor]:
+        z_coarse, z_full = self.nested_sparse_codes(
+            indices, ste=self.training, k_macro_override=k_macro_override, k_fine_override=k_fine_override
+        )
+        return self.decode_sparse(z_coarse), self.decode_sparse(z_full)
+
+
 class CodeTopKSAE(nn.Module):
     """Clean TopK SAE for 1D character codes with optional AuxK dead-feature revival."""
 

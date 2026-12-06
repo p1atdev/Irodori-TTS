@@ -14,3 +14,5 @@
 - `002_sparse_inversion_pilot`: 低コスト小規模比較（Dense W/C + Post-hoc SAE [1層Encoder vs NN-OMP] vs End-to-End 疎辞書 Speaker Inversion）および生成音声の客観・聴感検証。
 - `003_e2e_sparse_balanced`: F0 4帯域バランス抽出（joint 80 / transfer 16）＋バイアス除去・Progressive TopK アニーリング E2E 疎辞書＋オフライン ECAPA-TDNN（16キャラ Top-1 識別率）検証。
 - `004_feature_steering_benchmark`: `003` の 2 辞書（E2E 疎辞書 vs Post-hoc SAE + NN-OMP）の自動音響プロービングと因果ステアリング（単一特徴掃引）の定量・試聴比較。
+- `005_audio_to_code_encoder`: 任意参照音声（Refiner / ECAPA）からのゼロショット `C` 予測＋0.59秒/キャラの超高速 Test-Time Refinement の検証。
+- `006_matryoshka_e2e_sparse`: F0 均等 160 キャラへのスケール拡大＋Matryoshka E2E 疎辞書（64 マクロ特徴 `k=8`＋448 細部特徴 `k=24`）の検証。

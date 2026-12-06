@@ -1,0 +1,1508 @@
+{
+  "mean_scores": {
+    "dense_wc_400step": {
+      "mean_f0_err_semitones": 3.493,
+      "median_f0_err_semitones": 2.87
+    },
+    "zs_refiner4_nnomp_k32": {
+      "mean_f0_err_semitones": 4.462,
+      "median_f0_err_semitones": 3.513
+    },
+    "zs_ecapa4_nnomp_k32": {
+      "mean_f0_err_semitones": 5.659,
+      "median_f0_err_semitones": 4.656
+    },
+    "zs_fusion1_nnomp_k32": {
+      "mean_f0_err_semitones": 4.522,
+      "median_f0_err_semitones": 3.44
+    },
+    "zs_fusion4_nnomp_k32": {
+      "mean_f0_err_semitones": 4.378,
+      "median_f0_err_semitones": 4.155
+    },
+    "zs_fusion4_refine30_nnomp_k32": {
+      "mean_f0_err_semitones": 4.823,
+      "median_f0_err_semitones": 3.521
+    },
+    "native_ref_1clip": {
+      "mean_f0_err_semitones": 2.172,
+      "median_f0_err_semitones": 1.853
+    }
+  },
+  "cases": [
+    {
+      "index": 0,
+      "character": "arknights:arknights:agoat",
+      "f0_band": "high_female",
+      "catalog_f0_hz": 345.8,
+      "slug": "00_high_female_arknights_arknights_agoat",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/gt_real_1.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/dense_wc_400step.wav",
+          "f0_err_semitones": 0.51,
+          "acoustics": {
+            "duration_s": 5.12,
+            "f0_median_hz": 356.14,
+            "f0_iqr_hz": 137.07,
+            "spectral_centroid_hz": 3030.1,
+            "rms": 0.1418
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 5.38,
+          "acoustics": {
+            "duration_s": 5.12,
+            "f0_median_hz": 253.45,
+            "f0_iqr_hz": 80.63,
+            "spectral_centroid_hz": 1885.4,
+            "rms": 0.1537
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 5.32,
+          "acoustics": {
+            "duration_s": 5.12,
+            "f0_median_hz": 254.37,
+            "f0_iqr_hz": 82.89,
+            "spectral_centroid_hz": 1417.5,
+            "rms": 0.1605
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 5.48,
+          "acoustics": {
+            "duration_s": 5.12,
+            "f0_median_hz": 251.97,
+            "f0_iqr_hz": 82.57,
+            "spectral_centroid_hz": 1795.6,
+            "rms": 0.1569
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 5.61,
+          "acoustics": {
+            "duration_s": 5.12,
+            "f0_median_hz": 250.1,
+            "f0_iqr_hz": 76.55,
+            "spectral_centroid_hz": 2023.4,
+            "rms": 0.1555
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 5.1,
+          "acoustics": {
+            "duration_s": 5.12,
+            "f0_median_hz": 257.5,
+            "f0_iqr_hz": 86.83,
+            "spectral_centroid_hz": 1693.1,
+            "rms": 0.1593
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/00_high_female_arknights_arknights_agoat/native_ref_1clip.wav",
+          "f0_err_semitones": 0.38,
+          "acoustics": {
+            "duration_s": 5.12,
+            "f0_median_hz": 353.38,
+            "f0_iqr_hz": 123.3,
+            "spectral_centroid_hz": 3011.8,
+            "rms": 0.1544
+          }
+        }
+      }
+    },
+    {
+      "index": 1,
+      "character": "arknights:arknights:cuttle",
+      "f0_band": "mid_low",
+      "catalog_f0_hz": 231.7,
+      "slug": "01_mid_low_arknights_arknights_cuttle",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/gt_real_1.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/dense_wc_400step.wav",
+          "f0_err_semitones": 0.57,
+          "acoustics": {
+            "duration_s": 5.52,
+            "f0_median_hz": 224.25,
+            "f0_iqr_hz": 148.98,
+            "spectral_centroid_hz": 3152.4,
+            "rms": 0.1501
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 0.02,
+          "acoustics": {
+            "duration_s": 5.52,
+            "f0_median_hz": 232.0,
+            "f0_iqr_hz": 96.38,
+            "spectral_centroid_hz": 2261.6,
+            "rms": 0.1547
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 1.03,
+          "acoustics": {
+            "duration_s": 5.52,
+            "f0_median_hz": 245.96,
+            "f0_iqr_hz": 83.83,
+            "spectral_centroid_hz": 1509.2,
+            "rms": 0.1551
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 0.71,
+          "acoustics": {
+            "duration_s": 5.52,
+            "f0_median_hz": 241.43,
+            "f0_iqr_hz": 101.53,
+            "spectral_centroid_hz": 2418.1,
+            "rms": 0.1546
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 0.09,
+          "acoustics": {
+            "duration_s": 5.52,
+            "f0_median_hz": 232.89,
+            "f0_iqr_hz": 94.09,
+            "spectral_centroid_hz": 2207.5,
+            "rms": 0.1542
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 0.12,
+          "acoustics": {
+            "duration_s": 5.52,
+            "f0_median_hz": 230.15,
+            "f0_iqr_hz": 120.34,
+            "spectral_centroid_hz": 3714.4,
+            "rms": 0.1454
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/01_mid_low_arknights_arknights_cuttle/native_ref_1clip.wav",
+          "f0_err_semitones": 0.5,
+          "acoustics": {
+            "duration_s": 5.52,
+            "f0_median_hz": 225.1,
+            "f0_iqr_hz": 89.16,
+            "spectral_centroid_hz": 2185.3,
+            "rms": 0.1596
+          }
+        }
+      }
+    },
+    {
+      "index": 2,
+      "character": "arknights:arknights:stward",
+      "f0_band": "mid_low",
+      "catalog_f0_hz": 188.1,
+      "slug": "02_mid_low_arknights_arknights_stward",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/gt_real_1.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/dense_wc_400step.wav",
+          "f0_err_semitones": 2.97,
+          "acoustics": {
+            "duration_s": 5.2,
+            "f0_median_hz": 158.49,
+            "f0_iqr_hz": 57.05,
+            "spectral_centroid_hz": 2548.1,
+            "rms": 0.1586
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 1.87,
+          "acoustics": {
+            "duration_s": 5.2,
+            "f0_median_hz": 209.57,
+            "f0_iqr_hz": 79.54,
+            "spectral_centroid_hz": 2139.8,
+            "rms": 0.1533
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 2.24,
+          "acoustics": {
+            "duration_s": 5.2,
+            "f0_median_hz": 214.09,
+            "f0_iqr_hz": 98.63,
+            "spectral_centroid_hz": 1743.6,
+            "rms": 0.1643
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 2.71,
+          "acoustics": {
+            "duration_s": 5.2,
+            "f0_median_hz": 160.8,
+            "f0_iqr_hz": 66.06,
+            "spectral_centroid_hz": 1898.5,
+            "rms": 0.1489
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 0.13,
+          "acoustics": {
+            "duration_s": 5.2,
+            "f0_median_hz": 189.47,
+            "f0_iqr_hz": 82.03,
+            "spectral_centroid_hz": 1970.3,
+            "rms": 0.1516
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 5.39,
+          "acoustics": {
+            "duration_s": 5.2,
+            "f0_median_hz": 137.78,
+            "f0_iqr_hz": 48.61,
+            "spectral_centroid_hz": 2428.2,
+            "rms": 0.156
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/02_mid_low_arknights_arknights_stward/native_ref_1clip.wav",
+          "f0_err_semitones": 1.38,
+          "acoustics": {
+            "duration_s": 5.2,
+            "f0_median_hz": 173.7,
+            "f0_iqr_hz": 52.72,
+            "spectral_centroid_hz": 2486.8,
+            "rms": 0.1493
+          }
+        }
+      }
+    },
+    {
+      "index": 3,
+      "character": "arknights:arknights:totter",
+      "f0_band": "low_male",
+      "catalog_f0_hz": 91.9,
+      "slug": "03_low_male_arknights_arknights_totter",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/gt_real_1.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/dense_wc_400step.wav",
+          "f0_err_semitones": 3.41,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 111.92,
+            "f0_iqr_hz": 147.47,
+            "spectral_centroid_hz": 2924.4,
+            "rms": 0.127
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 6.22,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 131.66,
+            "f0_iqr_hz": 41.27,
+            "spectral_centroid_hz": 1789.4,
+            "rms": 0.1481
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 16.3,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 235.56,
+            "f0_iqr_hz": 88.19,
+            "spectral_centroid_hz": 1281.2,
+            "rms": 0.161
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 3.6,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 113.17,
+            "f0_iqr_hz": 48.11,
+            "spectral_centroid_hz": 1736.7,
+            "rms": 0.1465
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 4.84,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 121.51,
+            "f0_iqr_hz": 43.49,
+            "spectral_centroid_hz": 1818.9,
+            "rms": 0.145
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 16.89,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 243.81,
+            "f0_iqr_hz": 102.81,
+            "spectral_centroid_hz": 1347.7,
+            "rms": 0.1613
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/03_low_male_arknights_arknights_totter/native_ref_1clip.wav",
+          "f0_err_semitones": 8.09,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 146.65,
+            "f0_iqr_hz": 145.06,
+            "spectral_centroid_hz": 2810.7,
+            "rms": 0.1476
+          }
+        }
+      }
+    },
+    {
+      "index": 4,
+      "character": "arknights:arknights:whispr",
+      "f0_band": "mid_high",
+      "catalog_f0_hz": 242.5,
+      "slug": "04_mid_high_arknights_arknights_whispr",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/gt_real_1.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/dense_wc_400step.wav",
+          "f0_err_semitones": 1.36,
+          "acoustics": {
+            "duration_s": 5.8,
+            "f0_median_hz": 224.17,
+            "f0_iqr_hz": 125.99,
+            "spectral_centroid_hz": 3047.2,
+            "rms": 0.1456
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 1.91,
+          "acoustics": {
+            "duration_s": 5.8,
+            "f0_median_hz": 217.13,
+            "f0_iqr_hz": 83.78,
+            "spectral_centroid_hz": 2134.1,
+            "rms": 0.1579
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 1.8,
+          "acoustics": {
+            "duration_s": 5.8,
+            "f0_median_hz": 218.54,
+            "f0_iqr_hz": 103.79,
+            "spectral_centroid_hz": 1966.5,
+            "rms": 0.1573
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 1.31,
+          "acoustics": {
+            "duration_s": 5.8,
+            "f0_median_hz": 224.77,
+            "f0_iqr_hz": 128.57,
+            "spectral_centroid_hz": 2126.9,
+            "rms": 0.1547
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 0.83,
+          "acoustics": {
+            "duration_s": 5.8,
+            "f0_median_hz": 231.12,
+            "f0_iqr_hz": 109.54,
+            "spectral_centroid_hz": 2255.1,
+            "rms": 0.1545
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 1.7,
+          "acoustics": {
+            "duration_s": 5.8,
+            "f0_median_hz": 219.83,
+            "f0_iqr_hz": 61.44,
+            "spectral_centroid_hz": 2713.8,
+            "rms": 0.1548
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/04_mid_high_arknights_arknights_whispr/native_ref_1clip.wav",
+          "f0_err_semitones": 0.33,
+          "acoustics": {
+            "duration_s": 5.8,
+            "f0_median_hz": 237.99,
+            "f0_iqr_hz": 69.01,
+            "spectral_centroid_hz": 3265.9,
+            "rms": 0.1411
+          }
+        }
+      }
+    },
+    {
+      "index": 5,
+      "character": "eroge_v2:894e2ffbefc25311:7ff6b33a0916dd51",
+      "f0_band": "high_female",
+      "catalog_f0_hz": 449.4,
+      "slug": "05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/gt_real_1.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/dense_wc_400step.wav",
+          "f0_err_semitones": 10.86,
+          "acoustics": {
+            "duration_s": 5.36,
+            "f0_median_hz": 239.93,
+            "f0_iqr_hz": 89.17,
+            "spectral_centroid_hz": 2130.6,
+            "rms": 0.1522
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 9.82,
+          "acoustics": {
+            "duration_s": 5.36,
+            "f0_median_hz": 254.85,
+            "f0_iqr_hz": 84.07,
+            "spectral_centroid_hz": 1669.3,
+            "rms": 0.1583
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 9.91,
+          "acoustics": {
+            "duration_s": 5.36,
+            "f0_median_hz": 253.6,
+            "f0_iqr_hz": 85.27,
+            "spectral_centroid_hz": 1666.5,
+            "rms": 0.1581
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 9.91,
+          "acoustics": {
+            "duration_s": 5.36,
+            "f0_median_hz": 253.58,
+            "f0_iqr_hz": 85.58,
+            "spectral_centroid_hz": 1656.5,
+            "rms": 0.1585
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 9.95,
+          "acoustics": {
+            "duration_s": 5.36,
+            "f0_median_hz": 252.88,
+            "f0_iqr_hz": 84.88,
+            "spectral_centroid_hz": 1662.6,
+            "rms": 0.1584
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 9.96,
+          "acoustics": {
+            "duration_s": 5.36,
+            "f0_median_hz": 252.74,
+            "f0_iqr_hz": 85.85,
+            "spectral_centroid_hz": 1678.5,
+            "rms": 0.1581
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/05_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51/native_ref_1clip.wav",
+          "f0_err_semitones": 3.44,
+          "acoustics": {
+            "duration_s": 5.36,
+            "f0_median_hz": 368.4,
+            "f0_iqr_hz": 142.07,
+            "spectral_centroid_hz": 2773.8,
+            "rms": 0.1599
+          }
+        }
+      }
+    },
+    {
+      "index": 6,
+      "character": "eroge_v2:9df947323460a648:5834229f6ecb61e8",
+      "f0_band": "mid_high",
+      "catalog_f0_hz": 276.5,
+      "slug": "06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/dense_wc_400step.wav",
+          "f0_err_semitones": 3.76,
+          "acoustics": {
+            "duration_s": 5.96,
+            "f0_median_hz": 343.49,
+            "f0_iqr_hz": 124.52,
+            "spectral_centroid_hz": 2658.9,
+            "rms": 0.1479
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 3.08,
+          "acoustics": {
+            "duration_s": 5.96,
+            "f0_median_hz": 231.46,
+            "f0_iqr_hz": 123.79,
+            "spectral_centroid_hz": 1960.0,
+            "rms": 0.1512
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 3.36,
+          "acoustics": {
+            "duration_s": 5.96,
+            "f0_median_hz": 227.7,
+            "f0_iqr_hz": 125.88,
+            "spectral_centroid_hz": 2034.8,
+            "rms": 0.1515
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 3.28,
+          "acoustics": {
+            "duration_s": 5.96,
+            "f0_median_hz": 228.84,
+            "f0_iqr_hz": 122.56,
+            "spectral_centroid_hz": 2035.7,
+            "rms": 0.1506
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 3.47,
+          "acoustics": {
+            "duration_s": 5.96,
+            "f0_median_hz": 226.22,
+            "f0_iqr_hz": 119.84,
+            "spectral_centroid_hz": 1968.7,
+            "rms": 0.1514
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 2.79,
+          "acoustics": {
+            "duration_s": 5.96,
+            "f0_median_hz": 235.36,
+            "f0_iqr_hz": 117.16,
+            "spectral_centroid_hz": 1917.7,
+            "rms": 0.1505
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/06_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8/native_ref_1clip.wav",
+          "f0_err_semitones": 4.73,
+          "acoustics": {
+            "duration_s": 5.96,
+            "f0_median_hz": 363.32,
+            "f0_iqr_hz": 178.77,
+            "spectral_centroid_hz": 3654.3,
+            "rms": 0.1416
+          }
+        }
+      }
+    },
+    {
+      "index": 7,
+      "character": "eroge_v2:9df947323460a648:8e70197bb6a6dceb",
+      "f0_band": "low_male",
+      "catalog_f0_hz": 136.6,
+      "slug": "07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/dense_wc_400step.wav",
+          "f0_err_semitones": 0.27,
+          "acoustics": {
+            "duration_s": 6.88,
+            "f0_median_hz": 134.5,
+            "f0_iqr_hz": 42.42,
+            "spectral_centroid_hz": 2232.1,
+            "rms": 0.1342
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 9.6,
+          "acoustics": {
+            "duration_s": 6.88,
+            "f0_median_hz": 237.83,
+            "f0_iqr_hz": 109.01,
+            "spectral_centroid_hz": 1711.6,
+            "rms": 0.1569
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 9.6,
+          "acoustics": {
+            "duration_s": 6.88,
+            "f0_median_hz": 237.86,
+            "f0_iqr_hz": 113.8,
+            "spectral_centroid_hz": 1734.4,
+            "rms": 0.1514
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 9.69,
+          "acoustics": {
+            "duration_s": 6.88,
+            "f0_median_hz": 239.04,
+            "f0_iqr_hz": 109.26,
+            "spectral_centroid_hz": 1741.8,
+            "rms": 0.1554
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 9.61,
+          "acoustics": {
+            "duration_s": 6.88,
+            "f0_median_hz": 238.03,
+            "f0_iqr_hz": 113.35,
+            "spectral_centroid_hz": 1684.3,
+            "rms": 0.1551
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 1.04,
+          "acoustics": {
+            "duration_s": 6.88,
+            "f0_median_hz": 145.04,
+            "f0_iqr_hz": 66.52,
+            "spectral_centroid_hz": 1588.7,
+            "rms": 0.1465
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/07_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb/native_ref_1clip.wav",
+          "f0_err_semitones": 3.21,
+          "acoustics": {
+            "duration_s": 6.88,
+            "f0_median_hz": 164.41,
+            "f0_iqr_hz": 67.74,
+            "spectral_centroid_hz": 1996.6,
+            "rms": 0.1502
+          }
+        }
+      }
+    },
+    {
+      "index": 8,
+      "character": "eroge_v2:bd37d986b3cc90dd:29eabecc2399039f",
+      "f0_band": "high_female",
+      "catalog_f0_hz": 405.0,
+      "slug": "08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/dense_wc_400step.wav",
+          "f0_err_semitones": 6.71,
+          "acoustics": {
+            "duration_s": 5.76,
+            "f0_median_hz": 274.95,
+            "f0_iqr_hz": 131.97,
+            "spectral_centroid_hz": 2597.3,
+            "rms": 0.1517
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 10.8,
+          "acoustics": {
+            "duration_s": 5.76,
+            "f0_median_hz": 217.08,
+            "f0_iqr_hz": 103.32,
+            "spectral_centroid_hz": 1911.2,
+            "rms": 0.1562
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 10.59,
+          "acoustics": {
+            "duration_s": 5.76,
+            "f0_median_hz": 219.68,
+            "f0_iqr_hz": 107.35,
+            "spectral_centroid_hz": 1896.7,
+            "rms": 0.1572
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 10.8,
+          "acoustics": {
+            "duration_s": 5.76,
+            "f0_median_hz": 216.98,
+            "f0_iqr_hz": 91.74,
+            "spectral_centroid_hz": 1850.9,
+            "rms": 0.1559
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 10.57,
+          "acoustics": {
+            "duration_s": 5.76,
+            "f0_median_hz": 219.9,
+            "f0_iqr_hz": 113.27,
+            "spectral_centroid_hz": 1976.7,
+            "rms": 0.1566
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 11.18,
+          "acoustics": {
+            "duration_s": 5.76,
+            "f0_median_hz": 212.29,
+            "f0_iqr_hz": 93.27,
+            "spectral_centroid_hz": 1921.0,
+            "rms": 0.1563
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/08_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f/native_ref_1clip.wav",
+          "f0_err_semitones": 0.74,
+          "acoustics": {
+            "duration_s": 5.76,
+            "f0_median_hz": 422.67,
+            "f0_iqr_hz": 118.62,
+            "spectral_centroid_hz": 3047.4,
+            "rms": 0.1402
+          }
+        }
+      }
+    },
+    {
+      "index": 9,
+      "character": "eroge_v2:e359c757b0a24e75:a212327ece14cf70",
+      "f0_band": "mid_high",
+      "catalog_f0_hz": 283.7,
+      "slug": "09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/dense_wc_400step.wav",
+          "f0_err_semitones": 2.63,
+          "acoustics": {
+            "duration_s": 5.48,
+            "f0_median_hz": 330.19,
+            "f0_iqr_hz": 153.7,
+            "spectral_centroid_hz": 3042.6,
+            "rms": 0.1421
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 3.95,
+          "acoustics": {
+            "duration_s": 5.48,
+            "f0_median_hz": 225.86,
+            "f0_iqr_hz": 100.48,
+            "spectral_centroid_hz": 1875.4,
+            "rms": 0.1588
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 5.42,
+          "acoustics": {
+            "duration_s": 5.48,
+            "f0_median_hz": 207.39,
+            "f0_iqr_hz": 104.46,
+            "spectral_centroid_hz": 1722.2,
+            "rms": 0.1571
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 4.12,
+          "acoustics": {
+            "duration_s": 5.48,
+            "f0_median_hz": 223.66,
+            "f0_iqr_hz": 89.65,
+            "spectral_centroid_hz": 1849.4,
+            "rms": 0.1576
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 5.11,
+          "acoustics": {
+            "duration_s": 5.48,
+            "f0_median_hz": 211.18,
+            "f0_iqr_hz": 94.11,
+            "spectral_centroid_hz": 1778.8,
+            "rms": 0.1569
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 3.13,
+          "acoustics": {
+            "duration_s": 5.48,
+            "f0_median_hz": 236.74,
+            "f0_iqr_hz": 76.22,
+            "spectral_centroid_hz": 1596.6,
+            "rms": 0.161
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/09_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70/native_ref_1clip.wav",
+          "f0_err_semitones": 2.06,
+          "acoustics": {
+            "duration_s": 5.48,
+            "f0_median_hz": 319.54,
+            "f0_iqr_hz": 102.29,
+            "spectral_centroid_hz": 2958.7,
+            "rms": 0.1402
+          }
+        }
+      }
+    },
+    {
+      "index": 10,
+      "character": "eroge_v2:fddac1cea440db46:d4557311e0a5c477",
+      "f0_band": "mid_low",
+      "catalog_f0_hz": 189.3,
+      "slug": "10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/gt_real_1.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/dense_wc_400step.wav",
+          "f0_err_semitones": 2.0,
+          "acoustics": {
+            "duration_s": 5.84,
+            "f0_median_hz": 212.45,
+            "f0_iqr_hz": 69.88,
+            "spectral_centroid_hz": 2313.3,
+            "rms": 0.1518
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 2.45,
+          "acoustics": {
+            "duration_s": 5.84,
+            "f0_median_hz": 218.14,
+            "f0_iqr_hz": 99.77,
+            "spectral_centroid_hz": 1951.7,
+            "rms": 0.1567
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 2.46,
+          "acoustics": {
+            "duration_s": 5.84,
+            "f0_median_hz": 218.15,
+            "f0_iqr_hz": 97.48,
+            "spectral_centroid_hz": 1935.8,
+            "rms": 0.1558
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 2.63,
+          "acoustics": {
+            "duration_s": 5.84,
+            "f0_median_hz": 220.37,
+            "f0_iqr_hz": 99.36,
+            "spectral_centroid_hz": 1955.0,
+            "rms": 0.1566
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 2.51,
+          "acoustics": {
+            "duration_s": 5.84,
+            "f0_median_hz": 218.84,
+            "f0_iqr_hz": 101.12,
+            "spectral_centroid_hz": 1918.7,
+            "rms": 0.1567
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 3.92,
+          "acoustics": {
+            "duration_s": 5.84,
+            "f0_median_hz": 237.46,
+            "f0_iqr_hz": 99.51,
+            "spectral_centroid_hz": 1919.3,
+            "rms": 0.1515
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/10_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477/native_ref_1clip.wav",
+          "f0_err_semitones": 1.95,
+          "acoustics": {
+            "duration_s": 5.84,
+            "f0_median_hz": 211.83,
+            "f0_iqr_hz": 68.52,
+            "spectral_centroid_hz": 2290.1,
+            "rms": 0.1592
+          }
+        }
+      }
+    },
+    {
+      "index": 11,
+      "character": "fgo:fgo:アストルフォ",
+      "f0_band": "high_female",
+      "catalog_f0_hz": 364.6,
+      "slug": "11_high_female_fgo_fgo_アストルフォ",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/dense_wc_400step.wav",
+          "f0_err_semitones": 2.77,
+          "acoustics": {
+            "duration_s": 5.04,
+            "f0_median_hz": 310.61,
+            "f0_iqr_hz": 115.81,
+            "spectral_centroid_hz": 2659.6,
+            "rms": 0.1415
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 6.98,
+          "acoustics": {
+            "duration_s": 5.04,
+            "f0_median_hz": 243.66,
+            "f0_iqr_hz": 78.63,
+            "spectral_centroid_hz": 2109.8,
+            "rms": 0.1573
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 7.6,
+          "acoustics": {
+            "duration_s": 5.04,
+            "f0_median_hz": 235.03,
+            "f0_iqr_hz": 75.45,
+            "spectral_centroid_hz": 2185.7,
+            "rms": 0.1498
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 7.16,
+          "acoustics": {
+            "duration_s": 5.04,
+            "f0_median_hz": 241.15,
+            "f0_iqr_hz": 77.74,
+            "spectral_centroid_hz": 2125.4,
+            "rms": 0.1562
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 7.55,
+          "acoustics": {
+            "duration_s": 5.04,
+            "f0_median_hz": 235.75,
+            "f0_iqr_hz": 81.32,
+            "spectral_centroid_hz": 2079.8,
+            "rms": 0.1544
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 2.77,
+          "acoustics": {
+            "duration_s": 5.04,
+            "f0_median_hz": 310.64,
+            "f0_iqr_hz": 103.7,
+            "spectral_centroid_hz": 2548.1,
+            "rms": 0.1478
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/11_high_female_fgo_fgo_アストルフォ/native_ref_1clip.wav",
+          "f0_err_semitones": 2.11,
+          "acoustics": {
+            "duration_s": 5.04,
+            "f0_median_hz": 322.82,
+            "f0_iqr_hz": 98.66,
+            "spectral_centroid_hz": 2601.2,
+            "rms": 0.1497
+          }
+        }
+      }
+    },
+    {
+      "index": 12,
+      "character": "fgo:fgo:ガウェイン",
+      "f0_band": "low_male",
+      "catalog_f0_hz": 146.2,
+      "slug": "12_low_male_fgo_fgo_ガウェイン",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/dense_wc_400step.wav",
+          "f0_err_semitones": 7.73,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 228.55,
+            "f0_iqr_hz": 79.62,
+            "spectral_centroid_hz": 1762.1,
+            "rms": 0.1563
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 5.63,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 202.38,
+            "f0_iqr_hz": 91.73,
+            "spectral_centroid_hz": 1700.1,
+            "rms": 0.1634
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 8.48,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 238.63,
+            "f0_iqr_hz": 92.74,
+            "spectral_centroid_hz": 1306.2,
+            "rms": 0.16
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 6.08,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 207.75,
+            "f0_iqr_hz": 88.17,
+            "spectral_centroid_hz": 1873.4,
+            "rms": 0.1614
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 5.23,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 197.77,
+            "f0_iqr_hz": 82.01,
+            "spectral_centroid_hz": 1823.5,
+            "rms": 0.1628
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 3.91,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 116.65,
+            "f0_iqr_hz": 46.24,
+            "spectral_centroid_hz": 2040.0,
+            "rms": 0.1384
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/12_low_male_fgo_fgo_ガウェイン/native_ref_1clip.wav",
+          "f0_err_semitones": 1.76,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 132.08,
+            "f0_iqr_hz": 78.65,
+            "spectral_centroid_hz": 2107.1,
+            "rms": 0.151
+          }
+        }
+      }
+    },
+    {
+      "index": 13,
+      "character": "fgo:fgo:ダビデ",
+      "f0_band": "low_male",
+      "catalog_f0_hz": 174.9,
+      "slug": "13_low_male_fgo_fgo_ダビデ",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/dense_wc_400step.wav",
+          "f0_err_semitones": 4.27,
+          "acoustics": {
+            "duration_s": 5.16,
+            "f0_median_hz": 136.69,
+            "f0_iqr_hz": 63.94,
+            "spectral_centroid_hz": 2016.5,
+            "rms": 0.1493
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 1.89,
+          "acoustics": {
+            "duration_s": 5.16,
+            "f0_median_hz": 156.77,
+            "f0_iqr_hz": 66.09,
+            "spectral_centroid_hz": 1832.2,
+            "rms": 0.149
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 4.0,
+          "acoustics": {
+            "duration_s": 5.16,
+            "f0_median_hz": 220.31,
+            "f0_iqr_hz": 95.69,
+            "spectral_centroid_hz": 1673.4,
+            "rms": 0.1628
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 1.85,
+          "acoustics": {
+            "duration_s": 5.16,
+            "f0_median_hz": 157.15,
+            "f0_iqr_hz": 74.89,
+            "spectral_centroid_hz": 1773.3,
+            "rms": 0.1465
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 2.51,
+          "acoustics": {
+            "duration_s": 5.16,
+            "f0_median_hz": 151.29,
+            "f0_iqr_hz": 57.36,
+            "spectral_centroid_hz": 1797.2,
+            "rms": 0.1496
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 6.8,
+          "acoustics": {
+            "duration_s": 5.16,
+            "f0_median_hz": 118.1,
+            "f0_iqr_hz": 47.84,
+            "spectral_centroid_hz": 1950.0,
+            "rms": 0.138
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/13_low_male_fgo_fgo_ダビデ/native_ref_1clip.wav",
+          "f0_err_semitones": 0.95,
+          "acoustics": {
+            "duration_s": 5.16,
+            "f0_median_hz": 165.57,
+            "f0_iqr_hz": 45.79,
+            "spectral_centroid_hz": 2551.5,
+            "rms": 0.1516
+          }
+        }
+      }
+    },
+    {
+      "index": 14,
+      "character": "genshin:genshin:Cyrus",
+      "f0_band": "mid_low",
+      "catalog_f0_hz": 209.6,
+      "slug": "14_mid_low_genshin_genshin_Cyrus",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/dense_wc_400step.wav",
+          "f0_err_semitones": 4.12,
+          "acoustics": {
+            "duration_s": 4.92,
+            "f0_median_hz": 165.2,
+            "f0_iqr_hz": 95.15,
+            "spectral_centroid_hz": 2025.1,
+            "rms": 0.1409
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 1.55,
+          "acoustics": {
+            "duration_s": 4.92,
+            "f0_median_hz": 229.2,
+            "f0_iqr_hz": 85.21,
+            "spectral_centroid_hz": 1601.4,
+            "rms": 0.1548
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 2.36,
+          "acoustics": {
+            "duration_s": 4.92,
+            "f0_median_hz": 240.2,
+            "f0_iqr_hz": 75.57,
+            "spectral_centroid_hz": 2163.8,
+            "rms": 0.1543
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 2.38,
+          "acoustics": {
+            "duration_s": 4.92,
+            "f0_median_hz": 240.53,
+            "f0_iqr_hz": 91.91,
+            "spectral_centroid_hz": 1933.6,
+            "rms": 0.1528
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 1.78,
+          "acoustics": {
+            "duration_s": 4.92,
+            "f0_median_hz": 232.28,
+            "f0_iqr_hz": 80.68,
+            "spectral_centroid_hz": 1564.5,
+            "rms": 0.1543
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 1.3,
+          "acoustics": {
+            "duration_s": 4.92,
+            "f0_median_hz": 225.88,
+            "f0_iqr_hz": 65.04,
+            "spectral_centroid_hz": 1481.6,
+            "rms": 0.1612
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/14_mid_low_genshin_genshin_Cyrus/native_ref_1clip.wav",
+          "f0_err_semitones": 2.47,
+          "acoustics": {
+            "duration_s": 4.92,
+            "f0_median_hz": 181.74,
+            "f0_iqr_hz": 76.19,
+            "spectral_centroid_hz": 3050.2,
+            "rms": 0.1303
+          }
+        }
+      }
+    },
+    {
+      "index": 15,
+      "character": "genshin:genshin:Emilie",
+      "f0_band": "mid_high",
+      "catalog_f0_hz": 245.4,
+      "slug": "15_mid_high_genshin_genshin_Emilie",
+      "gt_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/gt_real_0.wav",
+      "gt_wavs": [
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/gt_real_0.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/gt_real_1.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/gt_real_2.wav",
+        "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/gt_real_3.wav"
+      ],
+      "conditions": {
+        "dense_wc_400step": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/dense_wc_400step.wav",
+          "f0_err_semitones": 1.96,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 219.09,
+            "f0_iqr_hz": 92.65,
+            "spectral_centroid_hz": 1960.4,
+            "rms": 0.15
+          }
+        },
+        "zs_refiner4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/zs_refiner4_nnomp_k32.wav",
+          "f0_err_semitones": 0.24,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 248.89,
+            "f0_iqr_hz": 104.82,
+            "spectral_centroid_hz": 1423.1,
+            "rms": 0.1607
+          }
+        },
+        "zs_ecapa4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/zs_ecapa4_nnomp_k32.wav",
+          "f0_err_semitones": 0.08,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 246.49,
+            "f0_iqr_hz": 101.2,
+            "spectral_centroid_hz": 1406.4,
+            "rms": 0.1599
+          }
+        },
+        "zs_fusion1_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/zs_fusion1_nnomp_k32.wav",
+          "f0_err_semitones": 0.64,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 254.6,
+            "f0_iqr_hz": 105.3,
+            "spectral_centroid_hz": 1406.3,
+            "rms": 0.1606
+          }
+        },
+        "zs_fusion4_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/zs_fusion4_nnomp_k32.wav",
+          "f0_err_semitones": 0.25,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 249.04,
+            "f0_iqr_hz": 101.59,
+            "spectral_centroid_hz": 1408.9,
+            "rms": 0.1606
+          }
+        },
+        "zs_fusion4_refine30_nnomp_k32": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/zs_fusion4_refine30_nnomp_k32.wav",
+          "f0_err_semitones": 1.16,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 229.5,
+            "f0_iqr_hz": 85.36,
+            "spectral_centroid_hz": 1305.8,
+            "rms": 0.163
+          }
+        },
+        "native_ref_1clip": {
+          "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/005_audio_to_code_encoder/artifacts/listening/15_mid_high_genshin_genshin_Emilie/native_ref_1clip.wav",
+          "f0_err_semitones": 0.67,
+          "acoustics": {
+            "duration_s": 5.24,
+            "f0_median_hz": 236.08,
+            "f0_iqr_hz": 71.19,
+            "spectral_centroid_hz": 3061.3,
+            "rms": 0.1511
+          }
+        }
+      }
+    }
+  ]
+}
