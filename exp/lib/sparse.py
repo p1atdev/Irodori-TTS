@@ -366,3 +366,57 @@ def sparse_encode_nnomp(
             out[i, support] = coeffs
 
     return torch.from_numpy(out).to(device=device, dtype=targets.dtype)
+
+
+def fit_code_topk_sae(
+    train_codes: torch.Tensor,
+    val_codes: torch.Tensor,
+    *,
+    features: int,
+    k: int,
+    steps: int = 4000,
+    batch_size: int = 16,
+    lr: float = 5e-4,
+    eval_every: int = 200,
+    seed: int = 20261206,
+) -> tuple[CodeTopKSAE, dict]:
+    """Fit a CodeTopKSAE with RAdamScheduleFree on `train_codes`, selecting best step on `val_codes`."""
+    from schedulefree import RAdamScheduleFree
+
+    device = train_codes.device
+    dim = train_codes.shape[-1]
+    sae = CodeTopKSAE(dim=dim, features=features, k=k, seed=seed).to(device)
+    sae.bias.requires_grad_(False).copy_(train_codes.mean(dim=0))
+
+    opt = RAdamScheduleFree(
+        [p for p in sae.parameters() if p.requires_grad], lr=lr, weight_decay=0.0, foreach=False
+    )
+    rng = torch.Generator(device=device).manual_seed(seed + 10)
+    best_val, best_step, best_state = float("inf"), 0, None
+
+    opt.train()
+    sae.train()
+    for step in range(1, steps + 1):
+        idx = torch.randint(len(train_codes), (batch_size,), generator=rng, device=device)
+        batch = train_codes[idx]
+        opt.zero_grad(set_to_none=True)
+        recon, _ = sae(batch)
+        loss = F.mse_loss(recon, batch)
+        loss.backward()
+        opt.step()
+
+        if step % eval_every == 0 or step == steps:
+            opt.eval()
+            sae.eval()
+            with torch.no_grad():
+                v_recon, _ = sae(val_codes)
+                v_loss = F.mse_loss(v_recon, val_codes).item()
+            if v_loss < best_val:
+                best_val, best_step = v_loss, step
+                best_state = {k_: v_.detach().cpu().clone() for k_, v_ in sae.state_dict().items()}
+            sae.train()
+            opt.train()
+
+    sae.load_state_dict(best_state)
+    sae.eval()
+    return sae, {"best_step": best_step, "best_val_loss": best_val}

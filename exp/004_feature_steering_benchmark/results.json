@@ -1,0 +1,2647 @@
+{
+  "source_experiment": "003_e2e_sparse_balanced",
+  "anchors": [
+    "arknights:arknights:agoat",
+    "genshin:genshin:Emilie",
+    "arknights:arknights:stward",
+    "arknights:arknights:totter"
+  ],
+  "scales": [
+    0.0,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "probing": {
+    "e2e_sparse_k32": {
+      "log_f0": {
+        "top_positive": [
+          {
+            "feature": 307,
+            "pearson_r": 0.3346,
+            "spearman_rho": 0.3871,
+            "p_value": 0.002412800428894957,
+            "active_chars": 9,
+            "pos_mean": 0.3806,
+            "pos_p90": 0.4862
+          },
+          {
+            "feature": 290,
+            "pearson_r": 0.3228,
+            "spearman_rho": 0.379,
+            "p_value": 0.0034915791404593957,
+            "active_chars": 12,
+            "pos_mean": 0.4348,
+            "pos_p90": 0.5672
+          },
+          {
+            "feature": 77,
+            "pearson_r": 0.2866,
+            "spearman_rho": 0.3042,
+            "p_value": 0.009947767160090885,
+            "active_chars": 7,
+            "pos_mean": 0.4073,
+            "pos_p90": 0.529
+          },
+          {
+            "feature": 70,
+            "pearson_r": 0.267,
+            "spearman_rho": 0.3001,
+            "p_value": 0.016653309085594783,
+            "active_chars": 6,
+            "pos_mean": 0.4842,
+            "pos_p90": 0.5599
+          },
+          {
+            "feature": 13,
+            "pearson_r": 0.2566,
+            "spearman_rho": 0.2856,
+            "p_value": 0.021578976047706512,
+            "active_chars": 8,
+            "pos_mean": 0.3748,
+            "pos_p90": 0.4515
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 448,
+            "pearson_r": -0.4261,
+            "spearman_rho": -0.3426,
+            "p_value": 8.119957171790713e-05,
+            "active_chars": 7,
+            "pos_mean": 0.475,
+            "pos_p90": 0.5934
+          },
+          {
+            "feature": 128,
+            "pearson_r": -0.3518,
+            "spearman_rho": -0.2949,
+            "p_value": 0.0013723986647722548,
+            "active_chars": 6,
+            "pos_mean": 0.3925,
+            "pos_p90": 0.4628
+          },
+          {
+            "feature": 171,
+            "pearson_r": -0.2694,
+            "spearman_rho": -0.2548,
+            "p_value": 0.01566322635930923,
+            "active_chars": 6,
+            "pos_mean": 0.3464,
+            "pos_p90": 0.3739
+          },
+          {
+            "feature": 445,
+            "pearson_r": -0.2521,
+            "spearman_rho": -0.2854,
+            "p_value": 0.024059615058120865,
+            "active_chars": 7,
+            "pos_mean": 0.3263,
+            "pos_p90": 0.3639
+          },
+          {
+            "feature": 108,
+            "pearson_r": -0.2514,
+            "spearman_rho": -0.2659,
+            "p_value": 0.02448585615658608,
+            "active_chars": 6,
+            "pos_mean": 0.3834,
+            "pos_p90": 0.4622
+          }
+        ],
+        "max_abs_pearson": 0.4261,
+        "n_strong_r_ge_0_35": 2
+      },
+      "centroid_hz": {
+        "top_positive": [
+          {
+            "feature": 307,
+            "pearson_r": 0.349,
+            "spearman_rho": 0.3928,
+            "p_value": 0.0015108778871480695,
+            "active_chars": 9,
+            "pos_mean": 0.3806,
+            "pos_p90": 0.4862
+          },
+          {
+            "feature": 13,
+            "pearson_r": 0.3322,
+            "spearman_rho": 0.3207,
+            "p_value": 0.002610578209878195,
+            "active_chars": 8,
+            "pos_mean": 0.3748,
+            "pos_p90": 0.4515
+          },
+          {
+            "feature": 9,
+            "pearson_r": 0.3111,
+            "spearman_rho": 0.3089,
+            "p_value": 0.004978268436757714,
+            "active_chars": 7,
+            "pos_mean": 0.3775,
+            "pos_p90": 0.4304
+          },
+          {
+            "feature": 31,
+            "pearson_r": 0.3045,
+            "spearman_rho": 0.2801,
+            "p_value": 0.0060337195859419416,
+            "active_chars": 9,
+            "pos_mean": 0.3879,
+            "pos_p90": 0.5077
+          },
+          {
+            "feature": 301,
+            "pearson_r": 0.3003,
+            "spearman_rho": 0.2827,
+            "p_value": 0.006797054599345094,
+            "active_chars": 7,
+            "pos_mean": 0.3617,
+            "pos_p90": 0.4692
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 361,
+            "pearson_r": -0.304,
+            "spearman_rho": -0.3172,
+            "p_value": 0.0061212719664299545,
+            "active_chars": 6,
+            "pos_mean": 0.3758,
+            "pos_p90": 0.4491
+          },
+          {
+            "feature": 448,
+            "pearson_r": -0.2613,
+            "spearman_rho": -0.2623,
+            "p_value": 0.019245277552301168,
+            "active_chars": 7,
+            "pos_mean": 0.475,
+            "pos_p90": 0.5934
+          },
+          {
+            "feature": 128,
+            "pearson_r": -0.2606,
+            "spearman_rho": -0.2814,
+            "p_value": 0.019569081824790738,
+            "active_chars": 6,
+            "pos_mean": 0.3925,
+            "pos_p90": 0.4628
+          },
+          {
+            "feature": 171,
+            "pearson_r": -0.2435,
+            "spearman_rho": -0.2494,
+            "p_value": 0.029537728893037067,
+            "active_chars": 6,
+            "pos_mean": 0.3464,
+            "pos_p90": 0.3739
+          },
+          {
+            "feature": 108,
+            "pearson_r": -0.2224,
+            "spearman_rho": -0.2261,
+            "p_value": 0.04735710654665839,
+            "active_chars": 6,
+            "pos_mean": 0.3834,
+            "pos_p90": 0.4622
+          }
+        ],
+        "max_abs_pearson": 0.349,
+        "n_strong_r_ge_0_35": 0
+      },
+      "flatness": {
+        "top_positive": [
+          {
+            "feature": 116,
+            "pearson_r": 0.3812,
+            "spearman_rho": 0.1759,
+            "p_value": 0.0004857719199892106,
+            "active_chars": 7,
+            "pos_mean": 0.345,
+            "pos_p90": 0.4456
+          },
+          {
+            "feature": 228,
+            "pearson_r": 0.3428,
+            "spearman_rho": 0.1505,
+            "p_value": 0.001856224727171648,
+            "active_chars": 6,
+            "pos_mean": 0.3623,
+            "pos_p90": 0.4004
+          },
+          {
+            "feature": 8,
+            "pearson_r": 0.3328,
+            "spearman_rho": 0.2485,
+            "p_value": 0.0025586743407640237,
+            "active_chars": 8,
+            "pos_mean": 0.3488,
+            "pos_p90": 0.4037
+          },
+          {
+            "feature": 3,
+            "pearson_r": 0.3078,
+            "spearman_rho": 0.1756,
+            "p_value": 0.005471269022539266,
+            "active_chars": 7,
+            "pos_mean": 0.3539,
+            "pos_p90": 0.4237
+          },
+          {
+            "feature": 260,
+            "pearson_r": 0.2826,
+            "spearman_rho": 0.1149,
+            "p_value": 0.011089200882227378,
+            "active_chars": 9,
+            "pos_mean": 0.4,
+            "pos_p90": 0.6081
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 108,
+            "pearson_r": -0.179,
+            "spearman_rho": -0.2975,
+            "p_value": 0.11211512792151261,
+            "active_chars": 6,
+            "pos_mean": 0.3834,
+            "pos_p90": 0.4622
+          },
+          {
+            "feature": 361,
+            "pearson_r": -0.1702,
+            "spearman_rho": -0.2793,
+            "p_value": 0.13110476328213433,
+            "active_chars": 6,
+            "pos_mean": 0.3758,
+            "pos_p90": 0.4491
+          },
+          {
+            "feature": 176,
+            "pearson_r": -0.1677,
+            "spearman_rho": -0.2542,
+            "p_value": 0.13699401205712014,
+            "active_chars": 6,
+            "pos_mean": 0.3967,
+            "pos_p90": 0.4451
+          },
+          {
+            "feature": 239,
+            "pearson_r": -0.1554,
+            "spearman_rho": -0.2479,
+            "p_value": 0.16871824573974825,
+            "active_chars": 8,
+            "pos_mean": 0.3783,
+            "pos_p90": 0.4366
+          },
+          {
+            "feature": 213,
+            "pearson_r": -0.1544,
+            "spearman_rho": -0.2225,
+            "p_value": 0.1715346530374639,
+            "active_chars": 6,
+            "pos_mean": 0.3797,
+            "pos_p90": 0.5493
+          }
+        ],
+        "max_abs_pearson": 0.3812,
+        "n_strong_r_ge_0_35": 1
+      },
+      "f0_iqr_hz": {
+        "top_positive": [
+          {
+            "feature": 19,
+            "pearson_r": 0.3947,
+            "spearman_rho": 0.3247,
+            "p_value": 0.0002914928486258181,
+            "active_chars": 7,
+            "pos_mean": 0.3996,
+            "pos_p90": 0.5273
+          },
+          {
+            "feature": 307,
+            "pearson_r": 0.386,
+            "spearman_rho": 0.3853,
+            "p_value": 0.0004064027018555953,
+            "active_chars": 9,
+            "pos_mean": 0.3806,
+            "pos_p90": 0.4862
+          },
+          {
+            "feature": 77,
+            "pearson_r": 0.3549,
+            "spearman_rho": 0.3471,
+            "p_value": 0.0012382742822392141,
+            "active_chars": 7,
+            "pos_mean": 0.4073,
+            "pos_p90": 0.529
+          },
+          {
+            "feature": 184,
+            "pearson_r": 0.3238,
+            "spearman_rho": 0.2184,
+            "p_value": 0.003387619290501433,
+            "active_chars": 6,
+            "pos_mean": 0.4155,
+            "pos_p90": 0.5829
+          },
+          {
+            "feature": 474,
+            "pearson_r": 0.3233,
+            "spearman_rho": 0.3121,
+            "p_value": 0.0034429984321533553,
+            "active_chars": 9,
+            "pos_mean": 0.4165,
+            "pos_p90": 0.6779
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 448,
+            "pearson_r": -0.2958,
+            "spearman_rho": -0.3081,
+            "p_value": 0.007713890969652709,
+            "active_chars": 7,
+            "pos_mean": 0.475,
+            "pos_p90": 0.5934
+          },
+          {
+            "feature": 128,
+            "pearson_r": -0.2607,
+            "spearman_rho": -0.2885,
+            "p_value": 0.019487225349386555,
+            "active_chars": 6,
+            "pos_mean": 0.3925,
+            "pos_p90": 0.4628
+          },
+          {
+            "feature": 357,
+            "pearson_r": -0.2456,
+            "spearman_rho": -0.2503,
+            "p_value": 0.028093610336252982,
+            "active_chars": 6,
+            "pos_mean": 0.3698,
+            "pos_p90": 0.5006
+          },
+          {
+            "feature": 171,
+            "pearson_r": -0.2361,
+            "spearman_rho": -0.2392,
+            "p_value": 0.03501637369532885,
+            "active_chars": 6,
+            "pos_mean": 0.3464,
+            "pos_p90": 0.3739
+          },
+          {
+            "feature": 416,
+            "pearson_r": -0.1932,
+            "spearman_rho": -0.2169,
+            "p_value": 0.0859323427696471,
+            "active_chars": 7,
+            "pos_mean": 0.3359,
+            "pos_p90": 0.3823
+          }
+        ],
+        "max_abs_pearson": 0.3947,
+        "n_strong_r_ge_0_35": 3
+      }
+    },
+    "posthoc_sae_nnomp_k32": {
+      "log_f0": {
+        "top_positive": [
+          {
+            "feature": 510,
+            "pearson_r": 0.2879,
+            "spearman_rho": 0.3357,
+            "p_value": 0.009617614408754414,
+            "active_chars": 6,
+            "pos_mean": 0.3949,
+            "pos_p90": 0.562
+          },
+          {
+            "feature": 276,
+            "pearson_r": 0.2848,
+            "spearman_rho": 0.2634,
+            "p_value": 0.010439250138234216,
+            "active_chars": 9,
+            "pos_mean": 0.3193,
+            "pos_p90": 0.4553
+          },
+          {
+            "feature": 321,
+            "pearson_r": 0.2366,
+            "spearman_rho": 0.2197,
+            "p_value": 0.03459843878214068,
+            "active_chars": 8,
+            "pos_mean": 0.4751,
+            "pos_p90": 0.5806
+          },
+          {
+            "feature": 234,
+            "pearson_r": 0.2302,
+            "spearman_rho": 0.2021,
+            "p_value": 0.03993291626712541,
+            "active_chars": 6,
+            "pos_mean": 0.4456,
+            "pos_p90": 0.687
+          },
+          {
+            "feature": 399,
+            "pearson_r": 0.2233,
+            "spearman_rho": 0.2035,
+            "p_value": 0.046438323352040546,
+            "active_chars": 12,
+            "pos_mean": 0.5061,
+            "pos_p90": 0.6044
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 212,
+            "pearson_r": -0.2807,
+            "spearman_rho": -0.1733,
+            "p_value": 0.011664173523082313,
+            "active_chars": 6,
+            "pos_mean": 0.5811,
+            "pos_p90": 0.8121
+          },
+          {
+            "feature": 28,
+            "pearson_r": -0.2752,
+            "spearman_rho": -0.267,
+            "p_value": 0.013480803709910706,
+            "active_chars": 6,
+            "pos_mean": 0.3801,
+            "pos_p90": 0.4976
+          },
+          {
+            "feature": 265,
+            "pearson_r": -0.2472,
+            "spearman_rho": -0.2557,
+            "p_value": 0.02708040708208806,
+            "active_chars": 9,
+            "pos_mean": 0.32,
+            "pos_p90": 0.4782
+          },
+          {
+            "feature": 405,
+            "pearson_r": -0.2464,
+            "spearman_rho": -0.2477,
+            "p_value": 0.0275759640250937,
+            "active_chars": 6,
+            "pos_mean": 0.4653,
+            "pos_p90": 0.5591
+          },
+          {
+            "feature": 397,
+            "pearson_r": -0.2443,
+            "spearman_rho": -0.1399,
+            "p_value": 0.02895736839750979,
+            "active_chars": 7,
+            "pos_mean": 0.2745,
+            "pos_p90": 0.4251
+          }
+        ],
+        "max_abs_pearson": 0.2879,
+        "n_strong_r_ge_0_35": 0
+      },
+      "centroid_hz": {
+        "top_positive": [
+          {
+            "feature": 176,
+            "pearson_r": 0.3423,
+            "spearman_rho": 0.3169,
+            "p_value": 0.0018812555956666578,
+            "active_chars": 7,
+            "pos_mean": 0.4925,
+            "pos_p90": 0.7305
+          },
+          {
+            "feature": 276,
+            "pearson_r": 0.3369,
+            "spearman_rho": 0.3024,
+            "p_value": 0.002242266128809047,
+            "active_chars": 9,
+            "pos_mean": 0.3193,
+            "pos_p90": 0.4553
+          },
+          {
+            "feature": 287,
+            "pearson_r": 0.2795,
+            "spearman_rho": 0.1801,
+            "p_value": 0.012049308658331863,
+            "active_chars": 9,
+            "pos_mean": 0.3291,
+            "pos_p90": 0.6007
+          },
+          {
+            "feature": 143,
+            "pearson_r": 0.2571,
+            "spearman_rho": 0.2205,
+            "p_value": 0.0213015045396764,
+            "active_chars": 6,
+            "pos_mean": 0.4337,
+            "pos_p90": 0.6461
+          },
+          {
+            "feature": 0,
+            "pearson_r": 0.2485,
+            "spearman_rho": 0.1807,
+            "p_value": 0.026269428797140202,
+            "active_chars": 9,
+            "pos_mean": 0.2947,
+            "pos_p90": 0.4906
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 212,
+            "pearson_r": -0.289,
+            "spearman_rho": -0.2362,
+            "p_value": 0.009321931538467202,
+            "active_chars": 6,
+            "pos_mean": 0.5811,
+            "pos_p90": 0.8121
+          },
+          {
+            "feature": 175,
+            "pearson_r": -0.2547,
+            "spearman_rho": -0.1728,
+            "p_value": 0.022583133101297677,
+            "active_chars": 8,
+            "pos_mean": 0.4524,
+            "pos_p90": 0.6922
+          },
+          {
+            "feature": 346,
+            "pearson_r": -0.2262,
+            "spearman_rho": -0.129,
+            "p_value": 0.043623568471978444,
+            "active_chars": 9,
+            "pos_mean": 0.3048,
+            "pos_p90": 0.4668
+          },
+          {
+            "feature": 290,
+            "pearson_r": -0.2167,
+            "spearman_rho": -0.243,
+            "p_value": 0.05357190907698018,
+            "active_chars": 7,
+            "pos_mean": 0.5607,
+            "pos_p90": 0.7973
+          },
+          {
+            "feature": 448,
+            "pearson_r": -0.2137,
+            "spearman_rho": -0.2433,
+            "p_value": 0.05703026900173792,
+            "active_chars": 8,
+            "pos_mean": 0.3024,
+            "pos_p90": 0.4822
+          }
+        ],
+        "max_abs_pearson": 0.3423,
+        "n_strong_r_ge_0_35": 0
+      },
+      "flatness": {
+        "top_positive": [
+          {
+            "feature": 193,
+            "pearson_r": 0.4478,
+            "spearman_rho": 0.2696,
+            "p_value": 3.109611505697723e-05,
+            "active_chars": 10,
+            "pos_mean": 0.3939,
+            "pos_p90": 0.5967
+          },
+          {
+            "feature": 75,
+            "pearson_r": 0.3977,
+            "spearman_rho": 0.0631,
+            "p_value": 0.0002590999165954097,
+            "active_chars": 6,
+            "pos_mean": 0.2568,
+            "pos_p90": 0.4552
+          },
+          {
+            "feature": 28,
+            "pearson_r": 0.3629,
+            "spearman_rho": 0.0614,
+            "p_value": 0.0009375361600904723,
+            "active_chars": 6,
+            "pos_mean": 0.3801,
+            "pos_p90": 0.4976
+          },
+          {
+            "feature": 422,
+            "pearson_r": 0.3172,
+            "spearman_rho": 0.1582,
+            "p_value": 0.004149222742209517,
+            "active_chars": 6,
+            "pos_mean": 0.4888,
+            "pos_p90": 0.6235
+          },
+          {
+            "feature": 21,
+            "pearson_r": 0.3032,
+            "spearman_rho": 0.1057,
+            "p_value": 0.0062529011856600186,
+            "active_chars": 7,
+            "pos_mean": 0.3608,
+            "pos_p90": 0.5153
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 175,
+            "pearson_r": -0.1742,
+            "spearman_rho": -0.2182,
+            "p_value": 0.12215675752044633,
+            "active_chars": 8,
+            "pos_mean": 0.4524,
+            "pos_p90": 0.6922
+          },
+          {
+            "feature": 290,
+            "pearson_r": -0.1737,
+            "spearman_rho": -0.3086,
+            "p_value": 0.1232359698293142,
+            "active_chars": 7,
+            "pos_mean": 0.5607,
+            "pos_p90": 0.7973
+          },
+          {
+            "feature": 212,
+            "pearson_r": -0.1649,
+            "spearman_rho": -0.2878,
+            "p_value": 0.14378484509024136,
+            "active_chars": 6,
+            "pos_mean": 0.5811,
+            "pos_p90": 0.8121
+          },
+          {
+            "feature": 424,
+            "pearson_r": -0.1507,
+            "spearman_rho": -0.2196,
+            "p_value": 0.18210516428158544,
+            "active_chars": 6,
+            "pos_mean": 0.5431,
+            "pos_p90": 0.7449
+          },
+          {
+            "feature": 31,
+            "pearson_r": -0.1506,
+            "spearman_rho": -0.2607,
+            "p_value": 0.18252708886321597,
+            "active_chars": 9,
+            "pos_mean": 0.2898,
+            "pos_p90": 0.4811
+          }
+        ],
+        "max_abs_pearson": 0.4478,
+        "n_strong_r_ge_0_35": 3
+      },
+      "f0_iqr_hz": {
+        "top_positive": [
+          {
+            "feature": 193,
+            "pearson_r": 0.292,
+            "spearman_rho": 0.1495,
+            "p_value": 0.008581344683659495,
+            "active_chars": 10,
+            "pos_mean": 0.3939,
+            "pos_p90": 0.5967
+          },
+          {
+            "feature": 510,
+            "pearson_r": 0.2853,
+            "spearman_rho": 0.2897,
+            "p_value": 0.010301750795292004,
+            "active_chars": 6,
+            "pos_mean": 0.3949,
+            "pos_p90": 0.562
+          },
+          {
+            "feature": 176,
+            "pearson_r": 0.2819,
+            "spearman_rho": 0.2696,
+            "p_value": 0.011312915783035832,
+            "active_chars": 7,
+            "pos_mean": 0.4925,
+            "pos_p90": 0.7305
+          },
+          {
+            "feature": 358,
+            "pearson_r": 0.2717,
+            "spearman_rho": 0.2218,
+            "p_value": 0.014752271522350403,
+            "active_chars": 6,
+            "pos_mean": 0.4495,
+            "pos_p90": 0.6399
+          },
+          {
+            "feature": 235,
+            "pearson_r": 0.2594,
+            "spearman_rho": 0.1514,
+            "p_value": 0.020157924694466478,
+            "active_chars": 6,
+            "pos_mean": 0.4628,
+            "pos_p90": 0.6422
+          }
+        ],
+        "top_negative": [
+          {
+            "feature": 44,
+            "pearson_r": -0.2817,
+            "spearman_rho": -0.3247,
+            "p_value": 0.011352131445456737,
+            "active_chars": 7,
+            "pos_mean": 0.4711,
+            "pos_p90": 0.5987
+          },
+          {
+            "feature": 151,
+            "pearson_r": -0.263,
+            "spearman_rho": -0.2623,
+            "p_value": 0.018408204026993242,
+            "active_chars": 11,
+            "pos_mean": 0.462,
+            "pos_p90": 0.7169
+          },
+          {
+            "feature": 104,
+            "pearson_r": -0.2251,
+            "spearman_rho": -0.2178,
+            "p_value": 0.04473126618603066,
+            "active_chars": 6,
+            "pos_mean": 0.5012,
+            "pos_p90": 0.7349
+          },
+          {
+            "feature": 197,
+            "pearson_r": -0.221,
+            "spearman_rho": -0.1952,
+            "p_value": 0.048806106843636815,
+            "active_chars": 11,
+            "pos_mean": 0.441,
+            "pos_p90": 0.6311
+          },
+          {
+            "feature": 448,
+            "pearson_r": -0.2173,
+            "spearman_rho": -0.2274,
+            "p_value": 0.052796713741347145,
+            "active_chars": 8,
+            "pos_mean": 0.3024,
+            "pos_p90": 0.4822
+          }
+        ],
+        "max_abs_pearson": 0.292,
+        "n_strong_r_ge_0_35": 0
+      }
+    }
+  },
+  "causal_steering": {
+    "e2e_sparse_k32": {
+      "axes": {
+        "f0_up": {
+          "selected_feature": {
+            "feature": 307,
+            "pearson_r": 0.3346,
+            "spearman_rho": 0.3871,
+            "p_value": 0.002412800428894957,
+            "active_chars": 9,
+            "pos_mean": 0.3806,
+            "pos_p90": 0.4862
+          },
+          "unit_strength": 0.3806,
+          "mean_signed_spearman": 0.9,
+          "mean_expected_dir_delta_2x": 3.13,
+          "unit": "semitones",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/base.wav",
+              "signed_spearman": 0.8,
+              "expected_dir_delta_2x": 0.68,
+              "expected_dir_delta_3x": 3.81,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 327.81,
+                    "f0_iqr_hz": 128.14,
+                    "spectral_centroid_hz": 3171.5,
+                    "rms": 0.1498
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 346.24,
+                    "f0_iqr_hz": 112.05,
+                    "spectral_centroid_hz": 3163.1,
+                    "rms": 0.1474
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 340.99,
+                    "f0_iqr_hz": 125.46,
+                    "spectral_centroid_hz": 3167.9,
+                    "rms": 0.1491
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 408.55,
+                    "f0_iqr_hz": 129.3,
+                    "spectral_centroid_hz": 3187.5,
+                    "rms": 0.1507
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/base.wav",
+              "signed_spearman": 0.8,
+              "expected_dir_delta_2x": 0.38,
+              "expected_dir_delta_3x": 0.35,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 238.11,
+                    "f0_iqr_hz": 77.44,
+                    "spectral_centroid_hz": 3295.6,
+                    "rms": 0.1439
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 239.33,
+                    "f0_iqr_hz": 77.16,
+                    "spectral_centroid_hz": 3304.7,
+                    "rms": 0.1433
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 243.43,
+                    "f0_iqr_hz": 73.27,
+                    "spectral_centroid_hz": 3309.6,
+                    "rms": 0.1437
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 243.02,
+                    "f0_iqr_hz": 79.06,
+                    "spectral_centroid_hz": 3319.8,
+                    "rms": 0.1439
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 0.87,
+              "expected_dir_delta_3x": 0.98,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 311.54,
+                    "f0_iqr_hz": 102.6,
+                    "spectral_centroid_hz": 2795.6,
+                    "rms": 0.1591
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 311.84,
+                    "f0_iqr_hz": 104.59,
+                    "spectral_centroid_hz": 2846.3,
+                    "rms": 0.159
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 327.69,
+                    "f0_iqr_hz": 106.09,
+                    "spectral_centroid_hz": 2931.0,
+                    "rms": 0.1572
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 329.63,
+                    "f0_iqr_hz": 106.98,
+                    "spectral_centroid_hz": 2971.3,
+                    "rms": 0.1556
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 10.57,
+              "expected_dir_delta_3x": 13.84,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 125.07,
+                    "f0_iqr_hz": 90.56,
+                    "spectral_centroid_hz": 2707.6,
+                    "rms": 0.134
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 226.56,
+                    "f0_iqr_hz": 72.9,
+                    "spectral_centroid_hz": 2924.5,
+                    "rms": 0.1465
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 230.36,
+                    "f0_iqr_hz": 72.42,
+                    "spectral_centroid_hz": 2939.0,
+                    "rms": 0.1479
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 278.16,
+                    "f0_iqr_hz": 131.46,
+                    "spectral_centroid_hz": 3030.2,
+                    "rms": 0.1467
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "f0_down": {
+          "selected_feature": {
+            "feature": 448,
+            "pearson_r": -0.4261,
+            "spearman_rho": -0.3426,
+            "p_value": 8.119957171790713e-05,
+            "active_chars": 7,
+            "pos_mean": 0.475,
+            "pos_p90": 0.5934
+          },
+          "unit_strength": 0.475,
+          "mean_signed_spearman": 0.95,
+          "mean_expected_dir_delta_2x": 7.93,
+          "unit": "semitones",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/base.wav",
+              "signed_spearman": 0.8,
+              "expected_dir_delta_2x": 0.21,
+              "expected_dir_delta_3x": 3.31,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 348.04,
+                    "f0_iqr_hz": 110.16,
+                    "spectral_centroid_hz": 3180.3,
+                    "rms": 0.1484
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 337.35,
+                    "f0_iqr_hz": 111.55,
+                    "spectral_centroid_hz": 3149.7,
+                    "rms": 0.1489
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 343.75,
+                    "f0_iqr_hz": 123.16,
+                    "spectral_centroid_hz": 3146.5,
+                    "rms": 0.1419
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 287.54,
+                    "f0_iqr_hz": 112.07,
+                    "spectral_centroid_hz": 3046.1,
+                    "rms": 0.1458
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 1.47,
+              "expected_dir_delta_3x": 2.29,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 238.11,
+                    "f0_iqr_hz": 77.44,
+                    "spectral_centroid_hz": 3295.6,
+                    "rms": 0.1439
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 226.5,
+                    "f0_iqr_hz": 76.37,
+                    "spectral_centroid_hz": 3276.9,
+                    "rms": 0.1425
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 218.76,
+                    "f0_iqr_hz": 54.78,
+                    "spectral_centroid_hz": 3275.4,
+                    "rms": 0.1427
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 208.58,
+                    "f0_iqr_hz": 61.78,
+                    "spectral_centroid_hz": 3273.5,
+                    "rms": 0.1438
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 16.64,
+              "expected_dir_delta_3x": 16.72,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 311.54,
+                    "f0_iqr_hz": 102.6,
+                    "spectral_centroid_hz": 2795.6,
+                    "rms": 0.1591
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 166.07,
+                    "f0_iqr_hz": 61.82,
+                    "spectral_centroid_hz": 2475.5,
+                    "rms": 0.1491
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 119.17,
+                    "f0_iqr_hz": 34.71,
+                    "spectral_centroid_hz": 2577.3,
+                    "rms": 0.1453
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 118.6,
+                    "f0_iqr_hz": 30.13,
+                    "spectral_centroid_hz": 2469.9,
+                    "rms": 0.1501
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 13.38,
+              "expected_dir_delta_3x": 13.53,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 236.21,
+                    "f0_iqr_hz": 85.22,
+                    "spectral_centroid_hz": 2904.7,
+                    "rms": 0.1468
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 115.91,
+                    "f0_iqr_hz": 98.72,
+                    "spectral_centroid_hz": 2680.4,
+                    "rms": 0.135
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 109.04,
+                    "f0_iqr_hz": 56.31,
+                    "spectral_centroid_hz": 2633.9,
+                    "rms": 0.133
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 108.09,
+                    "f0_iqr_hz": 37.72,
+                    "spectral_centroid_hz": 2528.1,
+                    "rms": 0.1319
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "bright_up": {
+          "selected_feature": {
+            "feature": 307,
+            "pearson_r": 0.349,
+            "spearman_rho": 0.3928,
+            "p_value": 0.0015108778871480695,
+            "active_chars": 9,
+            "pos_mean": 0.3806,
+            "pos_p90": 0.4862
+          },
+          "unit_strength": 0.3806,
+          "mean_signed_spearman": 0.85,
+          "mean_expected_dir_delta_2x": 94.3,
+          "unit": "Hz",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/base.wav",
+              "signed_spearman": 0.4,
+              "expected_dir_delta_2x": -3.6,
+              "expected_dir_delta_3x": 16.0,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 327.81,
+                    "f0_iqr_hz": 128.14,
+                    "spectral_centroid_hz": 3171.5,
+                    "rms": 0.1498
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 346.24,
+                    "f0_iqr_hz": 112.05,
+                    "spectral_centroid_hz": 3163.1,
+                    "rms": 0.1474
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 340.99,
+                    "f0_iqr_hz": 125.46,
+                    "spectral_centroid_hz": 3167.9,
+                    "rms": 0.1491
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 408.55,
+                    "f0_iqr_hz": 129.3,
+                    "spectral_centroid_hz": 3187.5,
+                    "rms": 0.1507
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 14.0,
+              "expected_dir_delta_3x": 24.2,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 238.11,
+                    "f0_iqr_hz": 77.44,
+                    "spectral_centroid_hz": 3295.6,
+                    "rms": 0.1439
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 239.33,
+                    "f0_iqr_hz": 77.16,
+                    "spectral_centroid_hz": 3304.7,
+                    "rms": 0.1433
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 243.43,
+                    "f0_iqr_hz": 73.27,
+                    "spectral_centroid_hz": 3309.6,
+                    "rms": 0.1437
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 243.02,
+                    "f0_iqr_hz": 79.06,
+                    "spectral_centroid_hz": 3319.8,
+                    "rms": 0.1439
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 135.4,
+              "expected_dir_delta_3x": 175.7,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 311.54,
+                    "f0_iqr_hz": 102.6,
+                    "spectral_centroid_hz": 2795.6,
+                    "rms": 0.1591
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 311.84,
+                    "f0_iqr_hz": 104.59,
+                    "spectral_centroid_hz": 2846.3,
+                    "rms": 0.159
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 327.69,
+                    "f0_iqr_hz": 106.09,
+                    "spectral_centroid_hz": 2931.0,
+                    "rms": 0.1572
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 329.63,
+                    "f0_iqr_hz": 106.98,
+                    "spectral_centroid_hz": 2971.3,
+                    "rms": 0.1556
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 231.4,
+              "expected_dir_delta_3x": 322.6,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 125.07,
+                    "f0_iqr_hz": 90.56,
+                    "spectral_centroid_hz": 2707.6,
+                    "rms": 0.134
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 226.56,
+                    "f0_iqr_hz": 72.9,
+                    "spectral_centroid_hz": 2924.5,
+                    "rms": 0.1465
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 230.36,
+                    "f0_iqr_hz": 72.42,
+                    "spectral_centroid_hz": 2939.0,
+                    "rms": 0.1479
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 278.16,
+                    "f0_iqr_hz": 131.46,
+                    "spectral_centroid_hz": 3030.2,
+                    "rms": 0.1467
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "bright_down": {
+          "selected_feature": {
+            "feature": 361,
+            "pearson_r": -0.304,
+            "spearman_rho": -0.3172,
+            "p_value": 0.0061212719664299545,
+            "active_chars": 6,
+            "pos_mean": 0.3758,
+            "pos_p90": 0.4491
+          },
+          "unit_strength": 0.3758,
+          "mean_signed_spearman": 0.9,
+          "mean_expected_dir_delta_2x": 220.98,
+          "unit": "Hz",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 88.8,
+              "expected_dir_delta_3x": 151.1,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 348.04,
+                    "f0_iqr_hz": 110.16,
+                    "spectral_centroid_hz": 3180.3,
+                    "rms": 0.1484
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 337.22,
+                    "f0_iqr_hz": 127.56,
+                    "spectral_centroid_hz": 3127.7,
+                    "rms": 0.1491
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 332.73,
+                    "f0_iqr_hz": 115.94,
+                    "spectral_centroid_hz": 3091.5,
+                    "rms": 0.1499
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/agoat/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.56,
+                    "f0_median_hz": 343.6,
+                    "f0_iqr_hz": 143.79,
+                    "spectral_centroid_hz": 3029.2,
+                    "rms": 0.143
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/base.wav",
+              "signed_spearman": 0.8,
+              "expected_dir_delta_2x": 61.9,
+              "expected_dir_delta_3x": 60.2,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 238.11,
+                    "f0_iqr_hz": 77.44,
+                    "spectral_centroid_hz": 3295.6,
+                    "rms": 0.1439
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 228.56,
+                    "f0_iqr_hz": 76.81,
+                    "spectral_centroid_hz": 3254.7,
+                    "rms": 0.1432
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 222.17,
+                    "f0_iqr_hz": 67.32,
+                    "spectral_centroid_hz": 3233.7,
+                    "rms": 0.1436
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/Emilie/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.52,
+                    "f0_median_hz": 211.62,
+                    "f0_iqr_hz": 69.42,
+                    "spectral_centroid_hz": 3235.4,
+                    "rms": 0.1451
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/base.wav",
+              "signed_spearman": 0.8,
+              "expected_dir_delta_2x": 440.9,
+              "expected_dir_delta_3x": 427.6,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 311.54,
+                    "f0_iqr_hz": 102.6,
+                    "spectral_centroid_hz": 2795.6,
+                    "rms": 0.1591
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 316.53,
+                    "f0_iqr_hz": 93.36,
+                    "spectral_centroid_hz": 2708.8,
+                    "rms": 0.1578
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 164.5,
+                    "f0_iqr_hz": 61.21,
+                    "spectral_centroid_hz": 2354.7,
+                    "rms": 0.1488
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/stward/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.64,
+                    "f0_median_hz": 122.48,
+                    "f0_iqr_hz": 44.47,
+                    "spectral_centroid_hz": 2368.0,
+                    "rms": 0.1458
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 292.3,
+              "expected_dir_delta_3x": 458.9,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 223.43,
+                    "f0_iqr_hz": 74.37,
+                    "spectral_centroid_hz": 2875.1,
+                    "rms": 0.145
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 127.92,
+                    "f0_iqr_hz": 110.87,
+                    "spectral_centroid_hz": 2678.9,
+                    "rms": 0.1332
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 112.91,
+                    "f0_iqr_hz": 95.1,
+                    "spectral_centroid_hz": 2582.8,
+                    "rms": 0.1363
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/e2e_sparse_k32/totter/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.48,
+                    "f0_median_hz": 109.29,
+                    "f0_iqr_hz": 54.91,
+                    "spectral_centroid_hz": 2416.2,
+                    "rms": 0.1357
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "posthoc_sae_nnomp_k32": {
+      "axes": {
+        "f0_up": {
+          "selected_feature": {
+            "feature": 510,
+            "pearson_r": 0.2879,
+            "spearman_rho": 0.3357,
+            "p_value": 0.009617614408754414,
+            "active_chars": 6,
+            "pos_mean": 0.3949,
+            "pos_p90": 0.562
+          },
+          "unit_strength": 0.3949,
+          "mean_signed_spearman": 1.0,
+          "mean_expected_dir_delta_2x": 1.78,
+          "unit": "semitones",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 0.46,
+              "expected_dir_delta_3x": 0.69,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 352.23,
+                    "f0_iqr_hz": 122.05,
+                    "spectral_centroid_hz": 3119.9,
+                    "rms": 0.1409
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 356.05,
+                    "f0_iqr_hz": 138.03,
+                    "spectral_centroid_hz": 3117.4,
+                    "rms": 0.1417
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 361.66,
+                    "f0_iqr_hz": 145.14,
+                    "spectral_centroid_hz": 3097.4,
+                    "rms": 0.1417
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 366.65,
+                    "f0_iqr_hz": 148.02,
+                    "spectral_centroid_hz": 3102.5,
+                    "rms": 0.1415
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 0.02,
+              "expected_dir_delta_3x": 0.08,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 230.14,
+                    "f0_iqr_hz": 101.57,
+                    "spectral_centroid_hz": 2529.2,
+                    "rms": 0.1467
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 230.22,
+                    "f0_iqr_hz": 94.17,
+                    "spectral_centroid_hz": 2599.4,
+                    "rms": 0.1461
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 230.41,
+                    "f0_iqr_hz": 99.38,
+                    "spectral_centroid_hz": 2617.0,
+                    "rms": 0.1462
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 231.18,
+                    "f0_iqr_hz": 90.79,
+                    "spectral_centroid_hz": 2648.5,
+                    "rms": 0.146
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 4.84,
+              "expected_dir_delta_3x": 5.25,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 185.74,
+                    "f0_iqr_hz": 75.92,
+                    "spectral_centroid_hz": 2682.6,
+                    "rms": 0.1546
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 217.97,
+                    "f0_iqr_hz": 72.78,
+                    "spectral_centroid_hz": 2865.3,
+                    "rms": 0.1503
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 245.6,
+                    "f0_iqr_hz": 80.06,
+                    "spectral_centroid_hz": 2868.0,
+                    "rms": 0.1502
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 251.59,
+                    "f0_iqr_hz": 83.27,
+                    "spectral_centroid_hz": 2897.2,
+                    "rms": 0.1487
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 1.82,
+              "expected_dir_delta_3x": 12.56,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 113.64,
+                    "f0_iqr_hz": 75.58,
+                    "spectral_centroid_hz": 2943.0,
+                    "rms": 0.1275
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 117.0,
+                    "f0_iqr_hz": 84.95,
+                    "spectral_centroid_hz": 2933.7,
+                    "rms": 0.1297
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 126.21,
+                    "f0_iqr_hz": 62.79,
+                    "spectral_centroid_hz": 3000.6,
+                    "rms": 0.1284
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 234.81,
+                    "f0_iqr_hz": 80.29,
+                    "spectral_centroid_hz": 3137.8,
+                    "rms": 0.1327
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "f0_down": {
+          "selected_feature": {
+            "feature": 212,
+            "pearson_r": -0.2807,
+            "spearman_rho": -0.1733,
+            "p_value": 0.011664173523082313,
+            "active_chars": 6,
+            "pos_mean": 0.5811,
+            "pos_p90": 0.8121
+          },
+          "unit_strength": 0.5811,
+          "mean_signed_spearman": 0.95,
+          "mean_expected_dir_delta_2x": 3.56,
+          "unit": "semitones",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 2.39,
+              "expected_dir_delta_3x": 2.65,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 352.23,
+                    "f0_iqr_hz": 122.05,
+                    "spectral_centroid_hz": 3119.9,
+                    "rms": 0.1409
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 337.98,
+                    "f0_iqr_hz": 107.93,
+                    "spectral_centroid_hz": 3033.3,
+                    "rms": 0.1446
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 306.73,
+                    "f0_iqr_hz": 94.37,
+                    "spectral_centroid_hz": 2983.9,
+                    "rms": 0.1472
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 302.21,
+                    "f0_iqr_hz": 91.7,
+                    "spectral_centroid_hz": 2961.2,
+                    "rms": 0.1481
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 2.35,
+              "expected_dir_delta_3x": 3.02,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 230.14,
+                    "f0_iqr_hz": 101.57,
+                    "spectral_centroid_hz": 2529.2,
+                    "rms": 0.1467
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 225.02,
+                    "f0_iqr_hz": 95.39,
+                    "spectral_centroid_hz": 2355.8,
+                    "rms": 0.1491
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 200.88,
+                    "f0_iqr_hz": 92.24,
+                    "spectral_centroid_hz": 2021.7,
+                    "rms": 0.1533
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 193.27,
+                    "f0_iqr_hz": 92.74,
+                    "spectral_centroid_hz": 1953.2,
+                    "rms": 0.155
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 6.81,
+              "expected_dir_delta_3x": 6.82,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 185.74,
+                    "f0_iqr_hz": 75.92,
+                    "spectral_centroid_hz": 2682.6,
+                    "rms": 0.1546
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 134.38,
+                    "f0_iqr_hz": 48.61,
+                    "spectral_centroid_hz": 2614.5,
+                    "rms": 0.155
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 125.32,
+                    "f0_iqr_hz": 56.07,
+                    "spectral_centroid_hz": 2556.9,
+                    "rms": 0.1536
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 125.25,
+                    "f0_iqr_hz": 56.47,
+                    "spectral_centroid_hz": 2620.0,
+                    "rms": 0.1532
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/base.wav",
+              "signed_spearman": 0.8,
+              "expected_dir_delta_2x": 2.67,
+              "expected_dir_delta_3x": 3.54,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 113.64,
+                    "f0_iqr_hz": 75.58,
+                    "spectral_centroid_hz": 2943.0,
+                    "rms": 0.1275
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 113.94,
+                    "f0_iqr_hz": 79.32,
+                    "spectral_centroid_hz": 2976.8,
+                    "rms": 0.1276
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 97.4,
+                    "f0_iqr_hz": 77.32,
+                    "spectral_centroid_hz": 2925.8,
+                    "rms": 0.1267
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/f0_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 92.62,
+                    "f0_iqr_hz": 69.98,
+                    "spectral_centroid_hz": 2915.1,
+                    "rms": 0.1271
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "bright_up": {
+          "selected_feature": {
+            "feature": 176,
+            "pearson_r": 0.3423,
+            "spearman_rho": 0.3169,
+            "p_value": 0.0018812555956666578,
+            "active_chars": 7,
+            "pos_mean": 0.4925,
+            "pos_p90": 0.7305
+          },
+          "unit_strength": 0.4925,
+          "mean_signed_spearman": -0.85,
+          "mean_expected_dir_delta_2x": -159.82,
+          "unit": "Hz",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/base.wav",
+              "signed_spearman": -1.0,
+              "expected_dir_delta_2x": -73.2,
+              "expected_dir_delta_3x": -133.6,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 352.23,
+                    "f0_iqr_hz": 122.05,
+                    "spectral_centroid_hz": 3119.9,
+                    "rms": 0.1409
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 351.0,
+                    "f0_iqr_hz": 126.97,
+                    "spectral_centroid_hz": 3101.5,
+                    "rms": 0.1428
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 354.43,
+                    "f0_iqr_hz": 124.84,
+                    "spectral_centroid_hz": 3046.7,
+                    "rms": 0.1439
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 352.54,
+                    "f0_iqr_hz": 124.63,
+                    "spectral_centroid_hz": 2986.3,
+                    "rms": 0.1447
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/base.wav",
+              "signed_spearman": -1.0,
+              "expected_dir_delta_2x": -402.2,
+              "expected_dir_delta_3x": -719.4,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 230.14,
+                    "f0_iqr_hz": 101.57,
+                    "spectral_centroid_hz": 2529.2,
+                    "rms": 0.1467
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 222.22,
+                    "f0_iqr_hz": 98.13,
+                    "spectral_centroid_hz": 2376.9,
+                    "rms": 0.1488
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 201.64,
+                    "f0_iqr_hz": 97.12,
+                    "spectral_centroid_hz": 2127.0,
+                    "rms": 0.1514
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 206.68,
+                    "f0_iqr_hz": 90.67,
+                    "spectral_centroid_hz": 1809.8,
+                    "rms": 0.1612
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/base.wav",
+              "signed_spearman": -1.0,
+              "expected_dir_delta_2x": -177.3,
+              "expected_dir_delta_3x": -245.1,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 185.74,
+                    "f0_iqr_hz": 75.92,
+                    "spectral_centroid_hz": 2682.6,
+                    "rms": 0.1546
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 146.01,
+                    "f0_iqr_hz": 53.53,
+                    "spectral_centroid_hz": 2589.3,
+                    "rms": 0.1555
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 137.37,
+                    "f0_iqr_hz": 57.78,
+                    "spectral_centroid_hz": 2505.3,
+                    "rms": 0.1569
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 135.54,
+                    "f0_iqr_hz": 57.46,
+                    "spectral_centroid_hz": 2437.5,
+                    "rms": 0.158
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/base.wav",
+              "signed_spearman": -0.4,
+              "expected_dir_delta_2x": 13.4,
+              "expected_dir_delta_3x": -10.7,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_up_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 113.64,
+                    "f0_iqr_hz": 75.58,
+                    "spectral_centroid_hz": 2943.0,
+                    "rms": 0.1275
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_up_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 118.75,
+                    "f0_iqr_hz": 92.3,
+                    "spectral_centroid_hz": 2959.4,
+                    "rms": 0.1278
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_up_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 117.82,
+                    "f0_iqr_hz": 96.09,
+                    "spectral_centroid_hz": 2956.4,
+                    "rms": 0.1281
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_up_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 117.93,
+                    "f0_iqr_hz": 89.87,
+                    "spectral_centroid_hz": 2932.3,
+                    "rms": 0.127
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "bright_down": {
+          "selected_feature": {
+            "feature": 212,
+            "pearson_r": -0.289,
+            "spearman_rho": -0.2362,
+            "p_value": 0.009321931538467202,
+            "active_chars": 6,
+            "pos_mean": 0.5811,
+            "pos_p90": 0.8121
+          },
+          "unit_strength": 0.5811,
+          "mean_signed_spearman": 0.8,
+          "mean_expected_dir_delta_2x": 196.6,
+          "unit": "Hz",
+          "cases": [
+            {
+              "character": "arknights:arknights:agoat",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 136.0,
+              "expected_dir_delta_3x": 158.7,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 352.23,
+                    "f0_iqr_hz": 122.05,
+                    "spectral_centroid_hz": 3119.9,
+                    "rms": 0.1409
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 337.98,
+                    "f0_iqr_hz": 107.93,
+                    "spectral_centroid_hz": 3033.3,
+                    "rms": 0.1446
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 306.73,
+                    "f0_iqr_hz": 94.37,
+                    "spectral_centroid_hz": 2983.9,
+                    "rms": 0.1472
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/agoat/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 302.21,
+                    "f0_iqr_hz": 91.7,
+                    "spectral_centroid_hz": 2961.2,
+                    "rms": 0.1481
+                  }
+                }
+              ]
+            },
+            {
+              "character": "genshin:genshin:Emilie",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/base.wav",
+              "signed_spearman": 1.0,
+              "expected_dir_delta_2x": 507.5,
+              "expected_dir_delta_3x": 576.0,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 230.14,
+                    "f0_iqr_hz": 101.57,
+                    "spectral_centroid_hz": 2529.2,
+                    "rms": 0.1467
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 225.02,
+                    "f0_iqr_hz": 95.39,
+                    "spectral_centroid_hz": 2355.8,
+                    "rms": 0.1491
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 200.88,
+                    "f0_iqr_hz": 92.24,
+                    "spectral_centroid_hz": 2021.7,
+                    "rms": 0.1533
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/Emilie/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.16,
+                    "f0_median_hz": 193.27,
+                    "f0_iqr_hz": 92.74,
+                    "spectral_centroid_hz": 1953.2,
+                    "rms": 0.155
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:stward",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/base.wav",
+              "signed_spearman": 0.4,
+              "expected_dir_delta_2x": 125.7,
+              "expected_dir_delta_3x": 62.6,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 185.74,
+                    "f0_iqr_hz": 75.92,
+                    "spectral_centroid_hz": 2682.6,
+                    "rms": 0.1546
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 134.38,
+                    "f0_iqr_hz": 48.61,
+                    "spectral_centroid_hz": 2614.5,
+                    "rms": 0.155
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 125.32,
+                    "f0_iqr_hz": 56.07,
+                    "spectral_centroid_hz": 2556.9,
+                    "rms": 0.1536
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/stward/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.4,
+                    "f0_median_hz": 125.25,
+                    "f0_iqr_hz": 56.47,
+                    "spectral_centroid_hz": 2620.0,
+                    "rms": 0.1532
+                  }
+                }
+              ]
+            },
+            {
+              "character": "arknights:arknights:totter",
+              "base_wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/base.wav",
+              "signed_spearman": 0.8,
+              "expected_dir_delta_2x": 17.2,
+              "expected_dir_delta_3x": 27.9,
+              "sweep": [
+                {
+                  "scale": 0.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_down_s0.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 113.64,
+                    "f0_iqr_hz": 75.58,
+                    "spectral_centroid_hz": 2943.0,
+                    "rms": 0.1275
+                  }
+                },
+                {
+                  "scale": 1.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_down_s1.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 113.94,
+                    "f0_iqr_hz": 79.32,
+                    "spectral_centroid_hz": 2976.8,
+                    "rms": 0.1276
+                  }
+                },
+                {
+                  "scale": 2.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_down_s2.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 97.4,
+                    "f0_iqr_hz": 77.32,
+                    "spectral_centroid_hz": 2925.8,
+                    "rms": 0.1267
+                  }
+                },
+                {
+                  "scale": 3.0,
+                  "wav": "/media/plat/WDC20/Documents/python/Irodori-TTS-Palette/exp/004_feature_steering_benchmark/artifacts/steering/posthoc_sae_nnomp_k32/totter/bright_down_s3.0.wav",
+                  "acoustics": {
+                    "duration_s": 5.6,
+                    "f0_median_hz": 92.62,
+                    "f0_iqr_hz": 69.98,
+                    "spectral_centroid_hz": 2915.1,
+                    "rms": 0.1271
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -13,3 +13,4 @@
 - `001_audio_eval_calibration`: Ground Truth 音声（同一キャラ vs 異なるキャラ）を用いた、Antigravity 側の音声知覚キャリブレーション（ブラインドテスト）。
 - `002_sparse_inversion_pilot`: 低コスト小規模比較（Dense W/C + Post-hoc SAE [1層Encoder vs NN-OMP] vs End-to-End 疎辞書 Speaker Inversion）および生成音声の客観・聴感検証。
 - `003_e2e_sparse_balanced`: F0 4帯域バランス抽出（joint 80 / transfer 16）＋バイアス除去・Progressive TopK アニーリング E2E 疎辞書＋オフライン ECAPA-TDNN（16キャラ Top-1 識別率）検証。
+- `004_feature_steering_benchmark`: `003` の 2 辞書（E2E 疎辞書 vs Post-hoc SAE + NN-OMP）の自動音響プロービングと因果ステアリング（単一特徴掃引）の定量・試聴比較。
