@@ -11,24 +11,43 @@ from torch import nn
 from torch.nn import functional as F
 
 
-def topk_mask(x: torch.Tensor, k: int) -> torch.Tensor:
-    """Keep top-k non-negative entries along the last dimension."""
+def topk_mask(x: torch.Tensor, k: int, num_bipolar_pairs: int = 0) -> torch.Tensor:
+    """Keep top-k non-negative entries along the last dimension.
+
+    When `num_bipolar_pairs > 0`, enforces structural mutual exclusion (Pole Winner
+    Gating) on leading paired slots `(2p, 2p+1)` before TopK selection so opposite
+    poles of a concept can never co-activate and cancel each other out.
+    """
     pos = F.relu(x)
+    if num_bipolar_pairs > 0:
+        n2 = 2 * num_bipolar_pairs
+        p = pos[..., 0:n2:2]
+        n = pos[..., 1:n2:2]
+        win_p = p >= n
+        pos = pos.clone()
+        pos[..., 0:n2:2] = torch.where(win_p, p, torch.zeros_like(p))
+        pos[..., 1:n2:2] = torch.where(~win_p, n, torch.zeros_like(n))
     if k >= pos.shape[-1]:
         return pos
     values, indices = pos.topk(k, dim=-1)
     return torch.zeros_like(pos).scatter(-1, indices, values)
 
 
-def topk_ste(logits: torch.Tensor, k: int, negative_slope: float = 1.0) -> torch.Tensor:
+def topk_ste(
+    logits: torch.Tensor,
+    k: int,
+    negative_slope: float = 1.0,
+    num_bipolar_pairs: int = 0,
+) -> torch.Tensor:
     """Non-negative TopK with straight-through gradient so support can adapt.
 
-    Forward: exact k-sparse non-negative activation `topk(relu(logits), k)`.
+    Forward: exact k-sparse non-negative activation `topk(relu(logits), k)` (with
+    optional Pole Winner Gating on the leading `num_bipolar_pairs` slots).
     Backward: straight-through gradient with `negative_slope` for non-positive
     logits (default 1.0 = full unbiased gradient so zero-initialized or dormant
     atoms aligned with the residual can enter the support immediately).
     """
-    sparse = topk_mask(logits, k)
+    sparse = topk_mask(logits, k, num_bipolar_pairs=num_bipolar_pairs)
     if negative_slope == 1.0:
         ste_base = logits
     else:
@@ -342,6 +361,8 @@ class DisentangledMatryoshkaBank(MatryoshkaSparseDictionaryBank):
         bottleneck_dim: int = 192,
         target_rms: float = 0.708,
         rms_headroom: float = 0.25,
+        learnable_delta_bias: bool = False,
+        num_bipolar_pairs: int = 0,
         seed: int = 20261206,
         frozen_dict: torch.Tensor | None = None,
         frozen_proj: torch.Tensor | None = None,
@@ -367,6 +388,21 @@ class DisentangledMatryoshkaBank(MatryoshkaSparseDictionaryBank):
         )
         self.target_rms = float(target_rms)
         self.rms_headroom = float(rms_headroom)
+        self.learnable_delta_bias = bool(learnable_delta_bias)
+        self.num_bipolar_pairs = int(num_bipolar_pairs)
+        if self.learnable_delta_bias:
+            self.delta_bias = nn.Parameter(torch.zeros(tokens, speaker_dim, dtype=torch.float32))
+        else:
+            self.register_buffer("delta_bias", torch.zeros(tokens, speaker_dim, dtype=torch.float32))
+
+    def effective_bias(self) -> torch.Tensor:
+        return self.bias + self.delta_bias
+
+    def effective_atoms(self) -> torch.Tensor:
+        """Unit-normalized effective token-space atoms `(F, T*D)` after `proj`."""
+        d = self.unit_dictionary()
+        atoms = torch.einsum("fr,trd->ftd", d, self.proj).flatten(1)
+        return F.normalize(atoms, dim=1, eps=1e-8)
 
     def _decode_delta(self, z: torch.Tensor) -> torch.Tensor:
         d = self.unit_dictionary()
@@ -374,7 +410,7 @@ class DisentangledMatryoshkaBank(MatryoshkaSparseDictionaryBank):
         return torch.einsum("br,trd->btd", code, self.proj)
 
     def decode_sparse(self, z: torch.Tensor) -> torch.Tensor:
-        raw = self.bias[None] + self._decode_delta(z)
+        raw = self.effective_bias()[None] + self._decode_delta(z)
         return soft_rms_calibrate(raw, target_rms=self.target_rms, headroom=self.rms_headroom)
 
     def forward_nested(
@@ -385,10 +421,11 @@ class DisentangledMatryoshkaBank(MatryoshkaSparseDictionaryBank):
         k_fine_override: int | None = None,
         ste_slope_override: float | None = None,
         stopgrad_coarse: bool = True,
-    ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
-        """Return `(tokens_coarse, tokens_full, z_full)`.
+        return_raw_rms: bool = False,
+    ):
+        """Return `(tokens_coarse, tokens_full, z_full)` (plus `(raw_coarse_rms, raw_full_rms)` if requested).
 
-        When `stopgrad_coarse=True` (training), `tokens_full` detaches `delta_macro` so
+        When `stopgrad_coarse=True` (training), `tokens_full` detaches `raw_coarse` so
         Fine atoms only learn residual speaker identity and cannot corrupt Macro axes.
         """
         raw = torch.stack([self.logits[i] for i in indices])
@@ -399,10 +436,10 @@ class DisentangledMatryoshkaBank(MatryoshkaSparseDictionaryBank):
         raw_macro = raw[:, : self.macro_features]
         raw_fine = raw[:, self.macro_features :]
         if self.training:
-            z_macro = topk_ste(raw_macro, km, negative_slope=slope)
+            z_macro = topk_ste(raw_macro, km, negative_slope=slope, num_bipolar_pairs=self.num_bipolar_pairs)
             z_fine = topk_ste(raw_fine, kf, negative_slope=slope)
         else:
-            z_macro = topk_mask(raw_macro, km)
+            z_macro = topk_mask(raw_macro, km, num_bipolar_pairs=self.num_bipolar_pairs)
             z_fine = topk_mask(raw_fine, kf)
 
         d = self.unit_dictionary()
@@ -411,24 +448,50 @@ class DisentangledMatryoshkaBank(MatryoshkaSparseDictionaryBank):
         delta_macro = torch.einsum("br,trd->btd", z_macro @ d_macro, self.proj)
         delta_fine = torch.einsum("br,trd->btd", z_fine @ d_fine, self.proj)
 
-        raw_coarse = self.bias[None] + delta_macro
+        raw_coarse = self.effective_bias()[None] + delta_macro
         base_for_fine = raw_coarse.detach() if (stopgrad_coarse and self.training) else raw_coarse
         raw_full = base_for_fine + delta_fine
 
         tokens_coarse = soft_rms_calibrate(raw_coarse, target_rms=self.target_rms, headroom=self.rms_headroom)
         tokens_full = soft_rms_calibrate(raw_full, target_rms=self.target_rms, headroom=self.rms_headroom)
         z_full = torch.cat([z_macro, z_fine], dim=-1)
+        if return_raw_rms:
+            raw_coarse_rms = raw_coarse.float().square().mean(dim=-1).add(1e-8).sqrt()
+            raw_full_rms = raw_full.float().square().mean(dim=-1).add(1e-8).sqrt()
+            return tokens_coarse, tokens_full, z_full, raw_coarse_rms, raw_full_rms
         return tokens_coarse, tokens_full, z_full
 
-    def orthogonality_loss(self) -> torch.Tensor:
-        """Penalize Macro-Fine subspace overlap and duplicate Macro atoms."""
-        d = self.unit_dictionary()
-        d_macro = d[: self.macro_features]
-        d_fine = d[self.macro_features :]
-        cross = (d_macro @ d_fine.T).square().mean()
-        gram_m = d_macro @ d_macro.T
-        eye = torch.eye(self.macro_features, device=d.device, dtype=d.dtype)
-        intra = (gram_m - eye).square().mean()
+    def orthogonality_loss(self, *, token_space: bool = False) -> torch.Tensor:
+        """Penalize Macro-Fine subspace overlap and duplicate Macro atoms.
+
+        When `token_space=True`, applies orthogonality in effective token space
+        `A = normalize(D @ proj)` so an anisotropic `proj` cannot bypass code-space
+        orthogonality, and allows opposite bipolar poles `(2p, 2p+1)` to be anti-parallel
+        (`cos <= 0`) while penalizing positive cosine or cross-axis guided interference.
+        """
+        basis = self.effective_atoms() if token_space else self.unit_dictionary()
+        m_basis = basis[: self.macro_features]
+        f_basis = basis[self.macro_features :]
+        cross = (m_basis @ f_basis.T).square().mean()
+        gram_m = m_basis @ m_basis.T
+        eye = torch.eye(self.macro_features, device=basis.device, dtype=basis.dtype)
+        sq = (gram_m - eye).square()
+        if token_space and self.num_bipolar_pairs > 0:
+            # Exempt opposite-pole pairs (2p, 2p+1) from being pushed to 0; only penalize cos > 0
+            mask = torch.ones_like(sq)
+            opp_pen = torch.zeros((), device=basis.device, dtype=basis.dtype)
+            for p in range(self.num_bipolar_pairs):
+                i, j = 2 * p, 2 * p + 1
+                mask[i, j] = 0.0
+                mask[j, i] = 0.0
+                opp_pen = opp_pen + F.relu(gram_m[i, j]).square()
+            intra = (sq * mask).mean() + opp_pen / max(self.num_bipolar_pairs, 1)
+            # Extra cross-axis separation among guided slots of DIFFERENT axes
+            n2 = 2 * self.num_bipolar_pairs
+            guided_sq = sq[:n2, :n2] * mask[:n2, :n2]
+            guided_cross = guided_sq.sum() / max(mask[:n2, :n2].sum().item() - n2, 1.0)
+            return cross + 0.5 * intra + 0.5 * guided_cross
+        intra = sq.mean()
         return cross + 0.5 * intra
 
 
@@ -436,6 +499,8 @@ def concept_pair_alignment_loss(
     z_macro: torch.Tensor,
     targets: torch.Tensor,
     valid_mask: torch.Tensor | None = None,
+    *,
+    per_sample: bool = False,
 ) -> torch.Tensor:
     """Weakly guide paired non-negative macro slots `(2a, 2a+1)` to align with signed concept z-scores.
 
@@ -452,6 +517,11 @@ def concept_pair_alignment_loss(
     loss_pos = F.smooth_l1_loss(z_pos, pos_t, reduction="none", beta=0.25)
     loss_neg = F.smooth_l1_loss(z_neg, neg_t, reduction="none", beta=0.25)
     pair_loss = 0.5 * (loss_pos + loss_neg)
+    if per_sample:
+        if valid_mask is not None:
+            m = valid_mask.float()
+            return (pair_loss * m).sum(dim=1) / m.sum(dim=1).clamp_min(1.0)
+        return pair_loss.mean(dim=1)
     if valid_mask is not None:
         return (pair_loss * valid_mask.float()).sum() / valid_mask.float().sum().clamp_min(1.0)
     return pair_loss.mean()

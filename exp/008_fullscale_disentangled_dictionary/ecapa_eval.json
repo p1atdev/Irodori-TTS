@@ -1,0 +1,1643 @@
+{
+  "evaluated_characters": 116,
+  "gallery_size": 116,
+  "dense_reference": null,
+  "mean_ecapa": {
+    "fullscale_k8": {
+      "ecapa_to_real": 0.4281,
+      "top1_accuracy": 0.1293,
+      "top5_accuracy": 0.319
+    },
+    "fullscale_k32": {
+      "ecapa_to_real": 0.4959,
+      "top1_accuracy": 0.2672,
+      "top5_accuracy": 0.5086
+    }
+  },
+  "cases": [
+    {
+      "character": "arknights:arknights:aglina",
+      "slug": "000_high_female_arknights_arknights_aglina",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5226,
+          "retrieval_rank": 8
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6325,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:agoat",
+      "slug": "001_high_female_arknights_arknights_agoat",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5396,
+          "retrieval_rank": 11
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6613,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:akafyu",
+      "slug": "002_mid_high_arknights_arknights_akafyu",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3214,
+          "retrieval_rank": 38
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5026,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:ansel",
+      "slug": "003_mid_high_arknights_arknights_ansel",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5936,
+          "retrieval_rank": 3
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5077,
+          "retrieval_rank": 7
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:bena",
+      "slug": "004_high_female_arknights_arknights_bena",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.1904,
+          "retrieval_rank": 23
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.7044,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:blkngt",
+      "slug": "005_mid_low_arknights_arknights_blkngt",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5324,
+          "retrieval_rank": 3
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6479,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:brownb",
+      "slug": "006_high_female_arknights_arknights_brownb",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4566,
+          "retrieval_rank": 18
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3898,
+          "retrieval_rank": 45
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:cgbird",
+      "slug": "007_mid_high_arknights_arknights_cgbird",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4917,
+          "retrieval_rank": 23
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5994,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:cuttle",
+      "slug": "008_mid_low_arknights_arknights_cuttle",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.623,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6893,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:excu",
+      "slug": "009_low_male_arknights_arknights_excu",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6016,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6005,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:falco",
+      "slug": "010_mid_high_arknights_arknights_falco",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5144,
+          "retrieval_rank": 5
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.2862,
+          "retrieval_rank": 67
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:humus",
+      "slug": "011_low_male_arknights_arknights_humus",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5051,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5583,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:lin",
+      "slug": "012_mid_low_arknights_arknights_lin",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6833,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.714,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:mberry",
+      "slug": "013_high_female_arknights_arknights_mberry",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6075,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.7161,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:phatom",
+      "slug": "014_low_male_arknights_arknights_phatom",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5063,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.556,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:platnm",
+      "slug": "015_mid_low_arknights_arknights_platnm",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4011,
+          "retrieval_rank": 31
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.7465,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:slchan",
+      "slug": "016_high_female_arknights_arknights_slchan",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3832,
+          "retrieval_rank": 14
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5553,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:stward",
+      "slug": "017_mid_low_arknights_arknights_stward",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2644,
+          "retrieval_rank": 39
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6767,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:swire",
+      "slug": "018_high_female_arknights_arknights_swire",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3305,
+          "retrieval_rank": 45
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4505,
+          "retrieval_rank": 28
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:tiger",
+      "slug": "019_mid_low_arknights_arknights_tiger",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3165,
+          "retrieval_rank": 38
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3945,
+          "retrieval_rank": 21
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:totter",
+      "slug": "020_low_male_arknights_arknights_totter",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5138,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4183,
+          "retrieval_rank": 5
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:waaifu",
+      "slug": "021_mid_high_arknights_arknights_waaifu",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4045,
+          "retrieval_rank": 13
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5757,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:whispr",
+      "slug": "022_mid_high_arknights_arknights_whispr",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4352,
+          "retrieval_rank": 19
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4325,
+          "retrieval_rank": 12
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:057359be608f6058:259a98f3fe4bae11",
+      "slug": "023_high_female_eroge_v2_057359be608f6058_259a98f3fe4bae11",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.1366,
+          "retrieval_rank": 110
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.1239,
+          "retrieval_rank": 101
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:057359be608f6058:448e6d44cb4738ff",
+      "slug": "024_high_female_eroge_v2_057359be608f6058_448e6d44cb4738ff",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.282,
+          "retrieval_rank": 57
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5349,
+          "retrieval_rank": 13
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:057359be608f6058:bba0a491f9c00b51",
+      "slug": "025_high_female_eroge_v2_057359be608f6058_bba0a491f9c00b51",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3113,
+          "retrieval_rank": 68
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3285,
+          "retrieval_rank": 20
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:057359be608f6058:d380c4daf7a48f4b",
+      "slug": "026_mid_high_eroge_v2_057359be608f6058_d380c4daf7a48f4b",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3093,
+          "retrieval_rank": 31
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4462,
+          "retrieval_rank": 27
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:b2a795051f169842",
+      "slug": "027_high_female_eroge_v2_1ea0487f532def0e_b2a795051f169842",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5607,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5734,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:e79ab4c2454f88e9",
+      "slug": "028_high_female_eroge_v2_1ea0487f532def0e_e79ab4c2454f88e9",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2378,
+          "retrieval_rank": 75
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4411,
+          "retrieval_rank": 24
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:edb6d27fe38183f5",
+      "slug": "029_high_female_eroge_v2_1ea0487f532def0e_edb6d27fe38183f5",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3275,
+          "retrieval_rank": 46
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4678,
+          "retrieval_rank": 25
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:49f84f4e3dd6de23",
+      "slug": "030_high_female_eroge_v2_24e86b68849938bd_49f84f4e3dd6de23",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5861,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6542,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:0233756b18e5c1ab",
+      "slug": "031_mid_low_eroge_v2_4876dfcda25470a4_0233756b18e5c1ab",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4141,
+          "retrieval_rank": 18
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6976,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:2c955c10355a1c40",
+      "slug": "032_high_female_eroge_v2_4876dfcda25470a4_2c955c10355a1c40",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5121,
+          "retrieval_rank": 36
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4895,
+          "retrieval_rank": 39
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:63d15e4dbb688a42",
+      "slug": "033_high_female_eroge_v2_4876dfcda25470a4_63d15e4dbb688a42",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3292,
+          "retrieval_rank": 61
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3541,
+          "retrieval_rank": 42
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:8431fa576efc26ed",
+      "slug": "034_high_female_eroge_v2_4876dfcda25470a4_8431fa576efc26ed",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3355,
+          "retrieval_rank": 47
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.54,
+          "retrieval_rank": 9
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:92ab0e61f4b6ed52",
+      "slug": "035_high_female_eroge_v2_4876dfcda25470a4_92ab0e61f4b6ed52",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3715,
+          "retrieval_rank": 43
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3777,
+          "retrieval_rank": 50
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:9c7e9e7b94ecb923",
+      "slug": "036_high_female_eroge_v2_4876dfcda25470a4_9c7e9e7b94ecb923",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4576,
+          "retrieval_rank": 18
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5011,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:e3bf66a9ace4ae49",
+      "slug": "037_high_female_eroge_v2_4876dfcda25470a4_e3bf66a9ace4ae49",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2678,
+          "retrieval_rank": 60
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6136,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:39304f8e34b3e67a",
+      "slug": "038_high_female_eroge_v2_61c45157c67656de_39304f8e34b3e67a",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3237,
+          "retrieval_rank": 35
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4424,
+          "retrieval_rank": 13
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:a340f83316439506",
+      "slug": "039_high_female_eroge_v2_61c45157c67656de_a340f83316439506",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4334,
+          "retrieval_rank": 43
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4734,
+          "retrieval_rank": 26
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:aa6d30c40fd84060",
+      "slug": "040_mid_high_eroge_v2_61c45157c67656de_aa6d30c40fd84060",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6076,
+          "retrieval_rank": 4
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6913,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:de2519e348a5334c",
+      "slug": "041_high_female_eroge_v2_61c45157c67656de_de2519e348a5334c",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3206,
+          "retrieval_rank": 60
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4492,
+          "retrieval_rank": 18
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:fb1268b53f531588",
+      "slug": "042_high_female_eroge_v2_61c45157c67656de_fb1268b53f531588",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4329,
+          "retrieval_rank": 25
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6242,
+          "retrieval_rank": 7
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:812ee18f5982490a:562eff6182399cef",
+      "slug": "043_high_female_eroge_v2_812ee18f5982490a_562eff6182399cef",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3132,
+          "retrieval_rank": 18
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4302,
+          "retrieval_rank": 8
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:13fef33482ce122d",
+      "slug": "044_high_female_eroge_v2_894e2ffbefc25311_13fef33482ce122d",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2638,
+          "retrieval_rank": 57
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.2394,
+          "retrieval_rank": 67
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:29a2969794e47745",
+      "slug": "045_high_female_eroge_v2_894e2ffbefc25311_29a2969794e47745",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2727,
+          "retrieval_rank": 68
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3974,
+          "retrieval_rank": 31
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:41bd56260227d41b",
+      "slug": "046_high_female_eroge_v2_894e2ffbefc25311_41bd56260227d41b",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.186,
+          "retrieval_rank": 96
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3854,
+          "retrieval_rank": 58
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:4d8faa66a69c7f72",
+      "slug": "047_high_female_eroge_v2_894e2ffbefc25311_4d8faa66a69c7f72",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4809,
+          "retrieval_rank": 28
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3203,
+          "retrieval_rank": 53
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:5f312625ff5cbc9b",
+      "slug": "048_high_female_eroge_v2_894e2ffbefc25311_5f312625ff5cbc9b",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.1828,
+          "retrieval_rank": 68
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.1678,
+          "retrieval_rank": 76
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:7ff6b33a0916dd51",
+      "slug": "049_high_female_eroge_v2_894e2ffbefc25311_7ff6b33a0916dd51",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.286,
+          "retrieval_rank": 64
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.2377,
+          "retrieval_rank": 71
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:e5bb261bc5187729",
+      "slug": "050_high_female_eroge_v2_894e2ffbefc25311_e5bb261bc5187729",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.1243,
+          "retrieval_rank": 79
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.2652,
+          "retrieval_rank": 40
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:ee15cf6fb29e01e7",
+      "slug": "051_high_female_eroge_v2_894e2ffbefc25311_ee15cf6fb29e01e7",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4634,
+          "retrieval_rank": 23
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4375,
+          "retrieval_rank": 29
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:580ee66b30892921",
+      "slug": "052_low_male_eroge_v2_9df947323460a648_580ee66b30892921",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5119,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5751,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:5834229f6ecb61e8",
+      "slug": "053_mid_high_eroge_v2_9df947323460a648_5834229f6ecb61e8",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5687,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.7035,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:8e70197bb6a6dceb",
+      "slug": "054_low_male_eroge_v2_9df947323460a648_8e70197bb6a6dceb",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4877,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5345,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:97e403f712595abc",
+      "slug": "055_low_male_eroge_v2_9df947323460a648_97e403f712595abc",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.257,
+          "retrieval_rank": 29
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4479,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:b2f86ed6082ad8e5",
+      "slug": "056_mid_low_eroge_v2_9df947323460a648_b2f86ed6082ad8e5",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3546,
+          "retrieval_rank": 6
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.384,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:b67e0f7ba52ab7a4",
+      "slug": "057_high_female_eroge_v2_9df947323460a648_b67e0f7ba52ab7a4",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5815,
+          "retrieval_rank": 4
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6715,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:d8cb12bbd081eed7",
+      "slug": "058_high_female_eroge_v2_9df947323460a648_d8cb12bbd081eed7",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6919,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6768,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:a11f565e47e4139b",
+      "slug": "059_high_female_eroge_v2_ac6f1daa96b2871c_a11f565e47e4139b",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.7604,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6659,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:d55987e788fbf19e",
+      "slug": "060_mid_low_eroge_v2_ac6f1daa96b2871c_d55987e788fbf19e",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3187,
+          "retrieval_rank": 59
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.656,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bb4598b5bede8b84:191d662c0efc8c06",
+      "slug": "061_high_female_eroge_v2_bb4598b5bede8b84_191d662c0efc8c06",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5387,
+          "retrieval_rank": 10
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5439,
+          "retrieval_rank": 18
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bb4598b5bede8b84:37e3badfd12b629b",
+      "slug": "062_high_female_eroge_v2_bb4598b5bede8b84_37e3badfd12b629b",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.632,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6098,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:22460faed1e616c4",
+      "slug": "063_mid_high_eroge_v2_bd37d986b3cc90dd_22460faed1e616c4",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.1572,
+          "retrieval_rank": 83
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.159,
+          "retrieval_rank": 58
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:29eabecc2399039f",
+      "slug": "064_high_female_eroge_v2_bd37d986b3cc90dd_29eabecc2399039f",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4308,
+          "retrieval_rank": 27
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3863,
+          "retrieval_rank": 55
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:2eddc15bec1ef50e",
+      "slug": "065_high_female_eroge_v2_bd37d986b3cc90dd_2eddc15bec1ef50e",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2073,
+          "retrieval_rank": 66
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.0645,
+          "retrieval_rank": 92
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:45ba845a2e788604",
+      "slug": "066_high_female_eroge_v2_bd37d986b3cc90dd_45ba845a2e788604",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.0392,
+          "retrieval_rank": 114
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.0254,
+          "retrieval_rank": 105
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:45dd284b52ea55c9",
+      "slug": "067_high_female_eroge_v2_bd37d986b3cc90dd_45dd284b52ea55c9",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3313,
+          "retrieval_rank": 50
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4956,
+          "retrieval_rank": 25
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:46d53fdde08a5321",
+      "slug": "068_mid_high_eroge_v2_bd37d986b3cc90dd_46d53fdde08a5321",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2989,
+          "retrieval_rank": 72
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.1018,
+          "retrieval_rank": 83
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:f17a1a3d77b545f7",
+      "slug": "069_high_female_eroge_v2_bd37d986b3cc90dd_f17a1a3d77b545f7",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.289,
+          "retrieval_rank": 59
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4379,
+          "retrieval_rank": 36
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:f81fb2c5f70ea623",
+      "slug": "070_high_female_eroge_v2_d0beff0f0b90ccba_f81fb2c5f70ea623",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.0978,
+          "retrieval_rank": 66
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.1642,
+          "retrieval_rank": 53
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:2a14a0b5371be422",
+      "slug": "071_high_female_eroge_v2_e359c757b0a24e75_2a14a0b5371be422",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.7489,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.7319,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:6ceeb18b5cf4ebc1",
+      "slug": "072_high_female_eroge_v2_e359c757b0a24e75_6ceeb18b5cf4ebc1",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5363,
+          "retrieval_rank": 3
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5513,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:8fb4a4509d19ef86",
+      "slug": "073_high_female_eroge_v2_e359c757b0a24e75_8fb4a4509d19ef86",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.7471,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6858,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:a212327ece14cf70",
+      "slug": "074_mid_high_eroge_v2_e359c757b0a24e75_a212327ece14cf70",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3082,
+          "retrieval_rank": 45
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.2943,
+          "retrieval_rank": 37
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:ba58a9fa44d30c50",
+      "slug": "075_high_female_eroge_v2_e359c757b0a24e75_ba58a9fa44d30c50",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6109,
+          "retrieval_rank": 4
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.7029,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:527932636902995d",
+      "slug": "076_high_female_eroge_v2_fddac1cea440db46_527932636902995d",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3635,
+          "retrieval_rank": 49
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4591,
+          "retrieval_rank": 19
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:6f72c0af4166b382",
+      "slug": "077_high_female_eroge_v2_fddac1cea440db46_6f72c0af4166b382",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3857,
+          "retrieval_rank": 40
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5189,
+          "retrieval_rank": 25
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:b1dbe2f7cc32ee83",
+      "slug": "078_high_female_eroge_v2_fddac1cea440db46_b1dbe2f7cc32ee83",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2862,
+          "retrieval_rank": 67
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.1412,
+          "retrieval_rank": 53
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:d4557311e0a5c477",
+      "slug": "079_mid_low_eroge_v2_fddac1cea440db46_d4557311e0a5c477",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2716,
+          "retrieval_rank": 32
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5475,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:daf00eb97d9d61a0",
+      "slug": "080_mid_high_eroge_v2_fddac1cea440db46_daf00eb97d9d61a0",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.367,
+          "retrieval_rank": 8
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6449,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アストルフォ",
+      "slug": "081_high_female_fgo_fgo_アストルフォ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5002,
+          "retrieval_rank": 15
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4821,
+          "retrieval_rank": 9
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アルトリア・ペンドラゴン",
+      "slug": "082_mid_low_fgo_fgo_アルトリア・ペンドラゴン",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5478,
+          "retrieval_rank": 5
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5738,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アレキサンダー",
+      "slug": "083_mid_high_fgo_fgo_アレキサンダー",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4681,
+          "retrieval_rank": 7
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3687,
+          "retrieval_rank": 12
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:カーミラ",
+      "slug": "084_mid_low_fgo_fgo_カーミラ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5164,
+          "retrieval_rank": 4
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6207,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ガウェイン",
+      "slug": "085_low_male_fgo_fgo_ガウェイン",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3401,
+          "retrieval_rank": 11
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4021,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:キルケー",
+      "slug": "086_high_female_fgo_fgo_キルケー",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5965,
+          "retrieval_rank": 8
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6087,
+          "retrieval_rank": 5
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:スカサハ＝スカディ",
+      "slug": "087_mid_high_fgo_fgo_スカサハ_スカディ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2394,
+          "retrieval_rank": 75
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4675,
+          "retrieval_rank": 9
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ステンノ",
+      "slug": "088_high_female_fgo_fgo_ステンノ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5187,
+          "retrieval_rank": 14
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5126,
+          "retrieval_rank": 18
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:スルーズ",
+      "slug": "089_mid_high_fgo_fgo_スルーズ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6911,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6612,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ダビデ",
+      "slug": "090_low_male_fgo_fgo_ダビデ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5093,
+          "retrieval_rank": 3
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5773,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ヒルド",
+      "slug": "091_high_female_fgo_fgo_ヒルド",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5137,
+          "retrieval_rank": 30
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5865,
+          "retrieval_rank": 12
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ブリュンヒルデ",
+      "slug": "092_mid_high_fgo_fgo_ブリュンヒルデ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4783,
+          "retrieval_rank": 29
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6086,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:メリュジーヌ",
+      "slug": "093_high_female_fgo_fgo_メリュジーヌ",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5742,
+          "retrieval_rank": 9
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6369,
+          "retrieval_rank": 5
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:両儀式",
+      "slug": "094_mid_high_fgo_fgo_両儀式",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4862,
+          "retrieval_rank": 4
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.536,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:伊吹童子",
+      "slug": "095_mid_high_fgo_fgo_伊吹童子",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4356,
+          "retrieval_rank": 17
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6475,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:大いなる石像神",
+      "slug": "096_high_female_fgo_fgo_大いなる石像神",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2436,
+          "retrieval_rank": 58
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.2828,
+          "retrieval_rank": 49
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:織田信長",
+      "slug": "097_high_female_fgo_fgo_織田信長",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2805,
+          "retrieval_rank": 67
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.35,
+          "retrieval_rank": 35
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:耀星のハサン",
+      "slug": "098_low_male_fgo_fgo_耀星のハサン",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5195,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.547,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:茶々",
+      "slug": "099_high_female_fgo_fgo_茶",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5411,
+          "retrieval_rank": 6
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6444,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:諸葛孔明〔エルメロイⅡ世〕",
+      "slug": "100_low_male_fgo_fgo_諸葛孔明_エルメロイ_世",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5356,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.386,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:謎のヒロインXX",
+      "slug": "101_mid_high_fgo_fgo_謎のヒロインXX",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4809,
+          "retrieval_rank": 25
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4178,
+          "retrieval_rank": 7
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:鬼一法眼",
+      "slug": "102_mid_high_fgo_fgo_鬼一法眼",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6281,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6806,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ＵＤＫ－バーゲスト",
+      "slug": "103_mid_high_fgo_fgo_バーゲスト",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4374,
+          "retrieval_rank": 6
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4234,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Chevreuse",
+      "slug": "104_mid_low_genshin_genshin_Chevreuse",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5159,
+          "retrieval_rank": 16
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5435,
+          "retrieval_rank": 7
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Cyrus",
+      "slug": "105_mid_low_genshin_genshin_Cyrus",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2322,
+          "retrieval_rank": 38
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.2988,
+          "retrieval_rank": 10
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Eide",
+      "slug": "106_mid_high_genshin_genshin_Eide",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4072,
+          "retrieval_rank": 3
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5114,
+          "retrieval_rank": 2
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Emilie",
+      "slug": "107_mid_high_genshin_genshin_Emilie",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.678,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6912,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Kaedehara Kazuha",
+      "slug": "108_mid_low_genshin_genshin_Kaedehara_Kazuha",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.5475,
+          "retrieval_rank": 1
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6528,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Kirara",
+      "slug": "109_high_female_genshin_genshin_Kirara",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6084,
+          "retrieval_rank": 5
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.6109,
+          "retrieval_rank": 6
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Kun Jun",
+      "slug": "110_low_male_genshin_genshin_Kun_Jun",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4887,
+          "retrieval_rank": 6
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.4921,
+          "retrieval_rank": 4
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Layla",
+      "slug": "111_mid_high_genshin_genshin_Layla",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3954,
+          "retrieval_rank": 30
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3646,
+          "retrieval_rank": 35
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Paimon",
+      "slug": "112_high_female_genshin_genshin_Paimon",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.4495,
+          "retrieval_rank": 22
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.5679,
+          "retrieval_rank": 3
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Timaeus",
+      "slug": "113_low_male_genshin_genshin_Timaeus",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.2678,
+          "retrieval_rank": 26
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.3303,
+          "retrieval_rank": 5
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Venti",
+      "slug": "114_mid_low_genshin_genshin_Venti",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.6151,
+          "retrieval_rank": 2
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.7478,
+          "retrieval_rank": 1
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Xianyun",
+      "slug": "115_mid_low_genshin_genshin_Xianyun",
+      "scores": {
+        "fullscale_k8": {
+          "ecapa_to_real": 0.3263,
+          "retrieval_rank": 21
+        },
+        "fullscale_k32": {
+          "ecapa_to_real": 0.383,
+          "retrieval_rank": 3
+        }
+      }
+    }
+  ]
+}

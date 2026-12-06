@@ -203,3 +203,91 @@ def test_disentangled_matryoshka_stopgrad_and_norm_calibration():
     loss.backward()
     assert torch.isfinite(loss)
     assert bank.logits[0].grad[:12].abs().sum() > 0.0
+
+
+def test_bipolar_pole_winner_gating_delta_bias_and_token_space_ortho():
+    import numpy as np
+    from exp.lib.steering_eval import (
+        apply_bipolar_delta,
+        fit_orthogonal_concepts,
+        transform_orthogonal_concepts,
+    )
+
+    # 1. Pole Winner Gating blocks simultaneous opposite-pole activation yet passes STE grad from zero init
+    x = torch.tensor([[0.9, 0.4, 0.2, 0.8, 0.5, 0.6]], requires_grad=True)
+    y = topk_ste(x, k=4, negative_slope=1.0, num_bipolar_pairs=2)
+    torch.testing.assert_close(y, torch.tensor([[0.9, 0.0, 0.0, 0.8, 0.5, 0.6]]))
+
+    z0 = torch.zeros((1, 6), requires_grad=True)
+    y0 = topk_ste(z0, k=3, negative_slope=1.0, num_bipolar_pairs=2)
+    (y0 * torch.tensor([[1.0, 2.0, -1.0, 3.0, 0.5, 0.5]])).sum().backward()
+    assert z0.grad[0, 1].item() == 2.0 and z0.grad[0, 3].item() == 3.0
+
+    # 2. DisentangledMatryoshkaBank v2: learnable delta_bias, return_raw_rms, token-space ortho
+    anchor = torch.randn(4, 16) * 0.65
+    bank = DisentangledMatryoshkaBank(
+        num_characters=4,
+        anchor_bias=anchor,
+        tokens=4,
+        features=40,
+        macro_features=12,
+        k_macro=4,
+        k_fine=6,
+        speaker_dim=16,
+        bottleneck_dim=10,
+        target_rms=0.75,
+        rms_headroom=0.25,
+        learnable_delta_bias=True,
+        num_bipolar_pairs=4,
+        seed=11,
+    )
+    assert bank.delta_bias.requires_grad and not bank.bias.requires_grad
+    with torch.no_grad():
+        for p in bank.logits:
+            p.uniform_(0.1, 1.0)
+    tc, tf, zf, rc_rms, rf_rms = bank.forward_nested([0, 1], stopgrad_coarse=True, return_raw_rms=True)
+    # No opposite pole pair (2p, 2p+1) can ever co-activate
+    for p_idx in range(4):
+        assert not ((zf[:, 2 * p_idx] > 0) & (zf[:, 2 * p_idx + 1] > 0)).any()
+    assert rc_rms.shape == (2, 4) and rf_rms.shape == (2, 4)
+    loss = (
+        tc.square().mean()
+        + tf.square().mean()
+        + 0.2 * bank.orthogonality_loss(token_space=True)
+        + 0.02 * torch.relu(rf_rms - 0.85).square().mean()
+        + 0.05 * concept_pair_alignment_loss(zf[:, :12], torch.randn(2, 4), per_sample=True).mean()
+    )
+    loss.backward()
+    assert bank.delta_bias.grad is not None and bank.delta_bias.grad.abs().sum() > 0.0
+    assert bank.proj.grad is not None and bank.dictionary.grad is not None
+
+    # 3. Sequential weighted orthogonalization eliminates cross-axis correlations
+    rng = np.random.default_rng(42)
+    n = 200
+    log_f0 = rng.normal(7.8, 0.5, size=n)
+    v_cent = 1800.0 + 400.0 * (log_f0 - 7.8) + 250.0 * (log_f0 - 7.8) ** 2 + rng.normal(0, 200, size=n)
+    v_flat = -2.2 + 0.2 * (log_f0 - 7.8) + 0.001 * (v_cent - 1800.0) + rng.normal(0, 0.3, size=n)
+    iqr_st = 4.0 + 1.5 * (log_f0 - 7.8) + rng.normal(0, 1.0, size=n)
+    rows = [
+        {"log_f0": log_f0[i], "voiced_centroid_hz": v_cent[i], "voiced_log_flatness": v_flat[i], "f0_iqr_st": iqr_st[i]}
+        for i in range(n)
+    ]
+    w = rng.uniform(0.5, 2.0, size=n)
+    fit = fit_orthogonal_concepts(rows, w)
+    z_mat, mask, raw_orth = transform_orthogonal_concepts(rows, fit, clip_z=10.0)
+    assert mask.all()
+    wn = w / w.sum()
+    # Check weighted correlation between pitch and brightness/breathiness/expressiveness is ~0
+    for j in (1, 2, 3):
+        cov = float(np.sum(wn * z_mat[:, 0] * z_mat[:, j]))
+        assert abs(cov) < 1e-4, f"Expected near-zero weighted cov with pitch for axis {j}, got {cov}"
+    # Check weighted correlation between brightness and breathiness is ~0
+    cov_bb = float(np.sum(wn * z_mat[:, 1] * z_mat[:, 2]))
+    assert abs(cov_bb) < 1e-4
+
+    # 4. Signed bipolar slider smoothly traverses negative pole -> 0 -> positive pole
+    zb = torch.tensor([0.0, 0.6, 0.0, 0.0])
+    z1 = apply_bipolar_delta(zb, 0, 1, +0.4)
+    assert abs(z1[0].item() - 0.0) < 1e-6 and abs(z1[1].item() - 0.2) < 1e-6
+    z2 = apply_bipolar_delta(zb, 0, 1, +1.0)
+    assert abs(z2[0].item() - 0.4) < 1e-6 and abs(z2[1].item() - 0.0) < 1e-6
