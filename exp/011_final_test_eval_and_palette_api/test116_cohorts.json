@@ -1,0 +1,833 @@
+{
+  "bands": [
+    "low_male",
+    "mid_low",
+    "mid_high",
+    "high_female"
+  ],
+  "test_count": 116,
+  "steering_anchors_4band": [
+    "fgo:fgo:アルジュナ",
+    "fgo:fgo:宇津見エリセ",
+    "eroge_v2:1ea0487f532def0e:a9affdff7dd49770",
+    "arknights:arknights:grabds"
+  ],
+  "steering_2d_anchors": [
+    "fgo:fgo:宇津見エリセ",
+    "eroge_v2:1ea0487f532def0e:a9affdff7dd49770"
+  ],
+  "test": [
+    {
+      "character": "arknights:arknights:asbest",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 261.16,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:astesi",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 339.91,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:baslin",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 263.18,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:chnut",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 190.49,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:demkni",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 218.34,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:doroth",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 355.88,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:estell",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 392.92,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:finlpp",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 411.19,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:glassb",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 225.64,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:grabds",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 361.83,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:gyuki",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 308.09,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:harold",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 156.84,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "arknights:arknights:jesica",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 339.47,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:lionhd",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 214.06,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:melan",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 281.63,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:melnte",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 203.19,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:meteo",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 268.76,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "arknights:arknights:nightm",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 323.81,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:otter",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 306.69,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:quartz",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 227.53,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:robrta",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 355.18,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "arknights:arknights:scave",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 177.15,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "arknights:arknights:sunbr",
+      "source": "arknights",
+      "sae_split": "test",
+      "f0_median_hz": 370.05,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:057359be608f6058:58ce37caa5717807",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 355.92,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:0b1055a61bc8ec1f",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 345.7,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:1e874a75d3355369",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 412.11,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:2c869098f16bfc48",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 303.62,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:35aced94ef330b56",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 259.59,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:6044c114d4ee40fa",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 376.81,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:70128b99045cbd29",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 333.22,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:a9affdff7dd49770",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 269.82,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:ea4eb66d000b5bed",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 392.15,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:02798a794de3d9c3",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 374.42,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:071c7bce4bba4460",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 366.5,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:722f77c556b215dc",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 365.42,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:a5d2acaad20b579d",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 385.29,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:e46c6594934fd650",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 291.74,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:6e8ba973a1b84b47",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 218.45,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:dc4fd3bab1ae0d09",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 350.73,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:388864a416975f53",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 361.08,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:eba4e40555f61fcf",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 395.0,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:50d027375aacc125",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 386.78,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:aaf1404e9d8c1c68",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 382.32,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:e3aa18390aaaa619",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 416.38,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:fdc089eb4ca155ec",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 397.99,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:363008a087792b3b",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 323.71,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:37558e42436b8a7a",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 309.99,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:76e44864a10f72c9",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 267.54,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:cb5261b71543274f",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 278.02,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:d9954a1cfa76f381",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 229.31,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:dc58528b4d2207c5",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 336.47,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:a3ccea229abd1b35",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 260.59,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:c0e107bfd511cc97",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 279.1,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:f673e90564314e8b",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 291.34,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:f753f7f9d1cd828e",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 314.26,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:1726e79886cfea26",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 380.33,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:1f17d35e304b3946",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 388.98,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:491d805af1fed130",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 442.31,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:4f254ad8890e40be",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 390.65,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:7fadaa4727281315",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 402.45,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:8588c3db24d486f1",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 385.34,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:943194569f362572",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 289.89,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:983aad53d83f8d8b",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 369.4,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:c32e073aaf865582",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 347.84,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:c365f3ce951ae132",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 378.78,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:c5b9b1c830bc99b8",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 380.23,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:cf640273ddd72230",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 310.27,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:f0783d6a1678f327",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 405.85,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:02dfb3c433effb86",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 433.71,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:3625d04db6b65a0a",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 434.39,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:3aee6be1840543d7",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 239.02,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:8fd6a4db344923e6",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 368.11,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:65bb4a32c1203eca",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 278.82,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:af56fa45325afd02",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 379.13,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:b4108067cf51fd2f",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 382.58,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:e7545d73dd2e768b",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 349.41,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:efc6ca1c8074f028",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 348.31,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:2b20f4ba6d310cb9",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 362.91,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:2f4feb4ae0c9912f",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 275.29,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:3888ec76427ee72c",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 348.71,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:a2012489f2e16a17",
+      "source": "eroge_v2",
+      "sae_split": "test",
+      "f0_median_hz": 324.74,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:アイリスフィール〔天の衣〕",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 303.89,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:アルジュナ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 156.8,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:イシュタル",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 345.31,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:オキタ・Ｊ・ソウジ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 302.05,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:カーマ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 268.02,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:ジャンヌ・ダルク・オルタ・サンタ・リリィ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 370.14,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:ジル・ド・レェ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 192.7,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:ドゥルガー",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 195.83,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:ハンス・クリスチャン・アンデルセン",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 141.93,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:ベディヴィエール",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 132.47,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:レオニダス一世",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 199.11,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:ヴァン・ゴッホ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 261.84,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:九紋竜エリザ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 410.25,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:土方歳三",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 113.41,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:妖精騎士ガウェイン",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 276.44,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:宇津見エリセ",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 211.34,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:斎藤一",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 144.5,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "fgo:fgo:杉谷善住坊",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 280.09,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "fgo:fgo:楊貴妃",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 335.65,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:清姫",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 325.16,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:牛若丸",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 305.49,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "fgo:fgo:蘭陵王",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 222.65,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "fgo:fgo:高杉晋作",
+      "source": "fgo",
+      "sae_split": "test",
+      "f0_median_hz": 172.52,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "genshin:genshin:Beidou",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 291.72,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "genshin:genshin:Charlotte",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 336.71,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "genshin:genshin:Dehya",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 204.27,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "genshin:genshin:Elemental Being: Floating Hydro Fungus",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 240.13,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "genshin:genshin:Fischl",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 310.98,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "genshin:genshin:Florian",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 162.28,
+      "f0_band": "low_male"
+    },
+    {
+      "character": "genshin:genshin:Idyia",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 341.55,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "genshin:genshin:Mika",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 249.24,
+      "f0_band": "mid_high"
+    },
+    {
+      "character": "genshin:genshin:Noelle",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 391.79,
+      "f0_band": "high_female"
+    },
+    {
+      "character": "genshin:genshin:Teppei",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 196.71,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "genshin:genshin:Yanfei",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 234.33,
+      "f0_band": "mid_low"
+    },
+    {
+      "character": "genshin:genshin:Yoimiya",
+      "source": "genshin",
+      "sae_split": "test",
+      "f0_median_hz": 326.83,
+      "f0_band": "high_female"
+    }
+  ]
+}

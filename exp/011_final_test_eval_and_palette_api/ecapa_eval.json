@@ -1,0 +1,4239 @@
+{
+  "evaluated_characters": 116,
+  "gallery_size": 116,
+  "dense_reference": null,
+  "mean_ecapa": {
+    "native_1clip": {
+      "ecapa_to_real": 0.5464,
+      "ecapa_median": 0.5543,
+      "top1_accuracy": 0.3621,
+      "top5_accuracy": 0.569,
+      "top10_accuracy": 0.6983,
+      "median_rank": 4.0,
+      "mean_z_margin": 2.0469
+    },
+    "oracle_multiclip_k32": {
+      "ecapa_to_real": 0.5307,
+      "ecapa_median": 0.5452,
+      "top1_accuracy": 0.2586,
+      "top5_accuracy": 0.5431,
+      "top10_accuracy": 0.6293,
+      "median_rank": 4.0,
+      "mean_z_margin": 1.8109
+    },
+    "zs_1clip_k8": {
+      "ecapa_to_real": 0.4181,
+      "ecapa_median": 0.4156,
+      "top1_accuracy": 0.0603,
+      "top5_accuracy": 0.2586,
+      "top10_accuracy": 0.3534,
+      "median_rank": 22.0,
+      "mean_z_margin": 1.0095
+    },
+    "zs_1clip_k32": {
+      "ecapa_to_real": 0.4597,
+      "ecapa_median": 0.4683,
+      "top1_accuracy": 0.1121,
+      "top5_accuracy": 0.319,
+      "top10_accuracy": 0.4914,
+      "median_rank": 12.0,
+      "mean_z_margin": 1.3372
+    },
+    "zs_ttr_1clip_k32": {
+      "ecapa_to_real": 0.466,
+      "ecapa_median": 0.4792,
+      "top1_accuracy": 0.1207,
+      "top5_accuracy": 0.3621,
+      "top10_accuracy": 0.4397,
+      "median_rank": 14.0,
+      "mean_z_margin": 1.2998
+    },
+    "zs_3clip_k32": {
+      "ecapa_to_real": 0.4617,
+      "ecapa_median": 0.4747,
+      "top1_accuracy": 0.0948,
+      "top5_accuracy": 0.319,
+      "top10_accuracy": 0.4569,
+      "median_rank": 13.5,
+      "mean_z_margin": 1.3008
+    }
+  },
+  "cases": [
+    {
+      "character": "arknights:arknights:asbest",
+      "slug": "000_mid_high_arknights_arknights_asbest",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6352,
+          "retrieval_rank": 1,
+          "z_margin": 4.0717
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4196,
+          "retrieval_rank": 3,
+          "z_margin": 2.5538
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3679,
+          "retrieval_rank": 25,
+          "z_margin": 0.8605
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2483,
+          "retrieval_rank": 27,
+          "z_margin": 0.6574
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3358,
+          "retrieval_rank": 19,
+          "z_margin": 0.9856
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2771,
+          "retrieval_rank": 22,
+          "z_margin": 0.9758
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:astesi",
+      "slug": "001_high_female_arknights_arknights_astesi",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6606,
+          "retrieval_rank": 1,
+          "z_margin": 2.1109
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7047,
+          "retrieval_rank": 1,
+          "z_margin": 2.1518
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5221,
+          "retrieval_rank": 25,
+          "z_margin": 0.9222
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6493,
+          "retrieval_rank": 4,
+          "z_margin": 1.6094
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6271,
+          "retrieval_rank": 4,
+          "z_margin": 1.5591
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6712,
+          "retrieval_rank": 5,
+          "z_margin": 1.617
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:baslin",
+      "slug": "002_mid_high_arknights_arknights_baslin",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5156,
+          "retrieval_rank": 1,
+          "z_margin": 2.9483
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5328,
+          "retrieval_rank": 15,
+          "z_margin": 1.2353
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.497,
+          "retrieval_rank": 6,
+          "z_margin": 1.8606
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3909,
+          "retrieval_rank": 8,
+          "z_margin": 1.7041
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4857,
+          "retrieval_rank": 4,
+          "z_margin": 1.9713
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4453,
+          "retrieval_rank": 13,
+          "z_margin": 1.2662
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:chnut",
+      "slug": "003_mid_low_arknights_arknights_chnut",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6473,
+          "retrieval_rank": 1,
+          "z_margin": 5.1642
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6193,
+          "retrieval_rank": 1,
+          "z_margin": 4.6588
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5634,
+          "retrieval_rank": 2,
+          "z_margin": 3.4151
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4136,
+          "retrieval_rank": 2,
+          "z_margin": 3.0309
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4253,
+          "retrieval_rank": 2,
+          "z_margin": 3.1509
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3857,
+          "retrieval_rank": 4,
+          "z_margin": 2.3848
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:demkni",
+      "slug": "004_mid_low_arknights_arknights_demkni",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4159,
+          "retrieval_rank": 6,
+          "z_margin": 1.8638
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4004,
+          "retrieval_rank": 31,
+          "z_margin": 0.6794
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.1892,
+          "retrieval_rank": 78,
+          "z_margin": -0.5098
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2774,
+          "retrieval_rank": 34,
+          "z_margin": 0.5754
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2831,
+          "retrieval_rank": 45,
+          "z_margin": 0.2505
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2696,
+          "retrieval_rank": 50,
+          "z_margin": 0.1938
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:doroth",
+      "slug": "005_high_female_arknights_arknights_doroth",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7533,
+          "retrieval_rank": 1,
+          "z_margin": 2.6596
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7277,
+          "retrieval_rank": 1,
+          "z_margin": 2.214
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5958,
+          "retrieval_rank": 4,
+          "z_margin": 1.6096
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6472,
+          "retrieval_rank": 1,
+          "z_margin": 2.2125
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6355,
+          "retrieval_rank": 1,
+          "z_margin": 2.1866
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6489,
+          "retrieval_rank": 1,
+          "z_margin": 2.1423
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:estell",
+      "slug": "006_high_female_arknights_arknights_estell",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5129,
+          "retrieval_rank": 29,
+          "z_margin": 0.742
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5287,
+          "retrieval_rank": 12,
+          "z_margin": 1.3567
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2671,
+          "retrieval_rank": 84,
+          "z_margin": -0.59
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3511,
+          "retrieval_rank": 60,
+          "z_margin": 0.1688
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3921,
+          "retrieval_rank": 58,
+          "z_margin": 0.168
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4157,
+          "retrieval_rank": 52,
+          "z_margin": 0.2733
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:finlpp",
+      "slug": "007_high_female_arknights_arknights_finlpp",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5829,
+          "retrieval_rank": 8,
+          "z_margin": 1.427
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.565,
+          "retrieval_rank": 1,
+          "z_margin": 1.9278
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3603,
+          "retrieval_rank": 36,
+          "z_margin": 0.5244
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5995,
+          "retrieval_rank": 1,
+          "z_margin": 1.9552
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5989,
+          "retrieval_rank": 4,
+          "z_margin": 1.6949
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6048,
+          "retrieval_rank": 2,
+          "z_margin": 1.8425
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:glassb",
+      "slug": "008_mid_low_arknights_arknights_glassb",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7019,
+          "retrieval_rank": 2,
+          "z_margin": 2.2467
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5485,
+          "retrieval_rank": 20,
+          "z_margin": 1.0671
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5541,
+          "retrieval_rank": 13,
+          "z_margin": 1.2349
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6621,
+          "retrieval_rank": 6,
+          "z_margin": 1.527
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6679,
+          "retrieval_rank": 9,
+          "z_margin": 1.4629
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6196,
+          "retrieval_rank": 13,
+          "z_margin": 1.2884
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:grabds",
+      "slug": "009_high_female_arknights_arknights_grabds",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4762,
+          "retrieval_rank": 28,
+          "z_margin": 0.8955
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5405,
+          "retrieval_rank": 23,
+          "z_margin": 1.0263
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3945,
+          "retrieval_rank": 43,
+          "z_margin": 0.5367
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3558,
+          "retrieval_rank": 51,
+          "z_margin": 0.3089
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3453,
+          "retrieval_rank": 47,
+          "z_margin": 0.4328
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4549,
+          "retrieval_rank": 30,
+          "z_margin": 0.8807
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:gyuki",
+      "slug": "010_high_female_arknights_arknights_gyuki",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5029,
+          "retrieval_rank": 1,
+          "z_margin": 1.8073
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4707,
+          "retrieval_rank": 37,
+          "z_margin": 0.6097
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4161,
+          "retrieval_rank": 46,
+          "z_margin": 0.4521
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4083,
+          "retrieval_rank": 30,
+          "z_margin": 0.6684
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3395,
+          "retrieval_rank": 66,
+          "z_margin": -0.0933
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4042,
+          "retrieval_rank": 29,
+          "z_margin": 0.8399
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:harold",
+      "slug": "011_low_male_arknights_arknights_harold",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4646,
+          "retrieval_rank": 1,
+          "z_margin": 4.186
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3961,
+          "retrieval_rank": 2,
+          "z_margin": 2.7215
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3945,
+          "retrieval_rank": 5,
+          "z_margin": 2.6387
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3801,
+          "retrieval_rank": 6,
+          "z_margin": 2.7477
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3849,
+          "retrieval_rank": 7,
+          "z_margin": 2.4064
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3349,
+          "retrieval_rank": 6,
+          "z_margin": 2.3617
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:jesica",
+      "slug": "012_high_female_arknights_arknights_jesica",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5573,
+          "retrieval_rank": 12,
+          "z_margin": 1.1092
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6151,
+          "retrieval_rank": 3,
+          "z_margin": 1.5532
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3955,
+          "retrieval_rank": 21,
+          "z_margin": 0.9797
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4937,
+          "retrieval_rank": 23,
+          "z_margin": 0.9498
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4408,
+          "retrieval_rank": 41,
+          "z_margin": 0.5685
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.504,
+          "retrieval_rank": 22,
+          "z_margin": 0.9811
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:lionhd",
+      "slug": "013_mid_low_arknights_arknights_lionhd",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6235,
+          "retrieval_rank": 1,
+          "z_margin": 4.7818
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6645,
+          "retrieval_rank": 1,
+          "z_margin": 5.0243
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4414,
+          "retrieval_rank": 9,
+          "z_margin": 1.4537
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4696,
+          "retrieval_rank": 14,
+          "z_margin": 1.3614
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4807,
+          "retrieval_rank": 16,
+          "z_margin": 1.2549
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5627,
+          "retrieval_rank": 1,
+          "z_margin": 2.9578
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:melan",
+      "slug": "014_mid_high_arknights_arknights_melan",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6382,
+          "retrieval_rank": 3,
+          "z_margin": 1.6484
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5496,
+          "retrieval_rank": 23,
+          "z_margin": 0.9953
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5476,
+          "retrieval_rank": 5,
+          "z_margin": 1.6067
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5975,
+          "retrieval_rank": 6,
+          "z_margin": 1.5249
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5606,
+          "retrieval_rank": 15,
+          "z_margin": 1.2763
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.557,
+          "retrieval_rank": 17,
+          "z_margin": 1.2465
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:melnte",
+      "slug": "015_mid_low_arknights_arknights_melnte",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.8192,
+          "retrieval_rank": 1,
+          "z_margin": 2.7423
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7844,
+          "retrieval_rank": 1,
+          "z_margin": 2.4108
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6255,
+          "retrieval_rank": 5,
+          "z_margin": 1.608
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6383,
+          "retrieval_rank": 2,
+          "z_margin": 1.8593
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6782,
+          "retrieval_rank": 1,
+          "z_margin": 1.9852
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6504,
+          "retrieval_rank": 3,
+          "z_margin": 1.8142
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:meteo",
+      "slug": "016_mid_high_arknights_arknights_meteo",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5604,
+          "retrieval_rank": 4,
+          "z_margin": 1.6828
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6454,
+          "retrieval_rank": 1,
+          "z_margin": 2.5667
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3564,
+          "retrieval_rank": 17,
+          "z_margin": 1.1727
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5826,
+          "retrieval_rank": 1,
+          "z_margin": 2.1796
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6559,
+          "retrieval_rank": 1,
+          "z_margin": 2.3526
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6534,
+          "retrieval_rank": 2,
+          "z_margin": 2.1379
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:nightm",
+      "slug": "017_high_female_arknights_arknights_nightm",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4555,
+          "retrieval_rank": 9,
+          "z_margin": 1.2321
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6625,
+          "retrieval_rank": 3,
+          "z_margin": 1.7784
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4933,
+          "retrieval_rank": 10,
+          "z_margin": 1.5452
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4042,
+          "retrieval_rank": 17,
+          "z_margin": 1.0186
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4108,
+          "retrieval_rank": 18,
+          "z_margin": 1.1149
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4297,
+          "retrieval_rank": 32,
+          "z_margin": 0.7594
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:otter",
+      "slug": "018_high_female_arknights_arknights_otter",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.579,
+          "retrieval_rank": 1,
+          "z_margin": 2.2192
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6112,
+          "retrieval_rank": 2,
+          "z_margin": 2.3714
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3335,
+          "retrieval_rank": 66,
+          "z_margin": -0.2131
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4598,
+          "retrieval_rank": 24,
+          "z_margin": 0.9281
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4141,
+          "retrieval_rank": 36,
+          "z_margin": 0.6824
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4537,
+          "retrieval_rank": 39,
+          "z_margin": 0.6089
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:quartz",
+      "slug": "019_mid_low_arknights_arknights_quartz",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5209,
+          "retrieval_rank": 2,
+          "z_margin": 2.5033
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6634,
+          "retrieval_rank": 1,
+          "z_margin": 3.53
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.472,
+          "retrieval_rank": 6,
+          "z_margin": 1.9485
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5059,
+          "retrieval_rank": 3,
+          "z_margin": 1.9525
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5415,
+          "retrieval_rank": 3,
+          "z_margin": 1.8878
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5184,
+          "retrieval_rank": 3,
+          "z_margin": 2.1915
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:robrta",
+      "slug": "020_high_female_arknights_arknights_robrta",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4881,
+          "retrieval_rank": 27,
+          "z_margin": 0.8597
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5448,
+          "retrieval_rank": 2,
+          "z_margin": 1.9907
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.486,
+          "retrieval_rank": 26,
+          "z_margin": 0.936
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.488,
+          "retrieval_rank": 14,
+          "z_margin": 1.1079
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5179,
+          "retrieval_rank": 7,
+          "z_margin": 1.3372
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5297,
+          "retrieval_rank": 16,
+          "z_margin": 1.1953
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:scave",
+      "slug": "021_mid_low_arknights_arknights_scave",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7216,
+          "retrieval_rank": 1,
+          "z_margin": 2.9765
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5822,
+          "retrieval_rank": 3,
+          "z_margin": 1.8813
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4437,
+          "retrieval_rank": 8,
+          "z_margin": 1.9812
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4788,
+          "retrieval_rank": 4,
+          "z_margin": 2.2616
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4519,
+          "retrieval_rank": 4,
+          "z_margin": 2.1839
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4689,
+          "retrieval_rank": 8,
+          "z_margin": 2.2547
+        }
+      }
+    },
+    {
+      "character": "arknights:arknights:sunbr",
+      "slug": "022_high_female_arknights_arknights_sunbr",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5375,
+          "retrieval_rank": 5,
+          "z_margin": 1.7007
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5611,
+          "retrieval_rank": 13,
+          "z_margin": 1.2432
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3907,
+          "retrieval_rank": 47,
+          "z_margin": 0.2715
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5234,
+          "retrieval_rank": 16,
+          "z_margin": 1.1442
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5367,
+          "retrieval_rank": 23,
+          "z_margin": 0.9827
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6377,
+          "retrieval_rank": 5,
+          "z_margin": 1.8174
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:057359be608f6058:58ce37caa5717807",
+      "slug": "023_high_female_eroge_v2_057359be608f6058_58ce37caa5717807",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5116,
+          "retrieval_rank": 21,
+          "z_margin": 0.9594
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4474,
+          "retrieval_rank": 32,
+          "z_margin": 0.8113
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4152,
+          "retrieval_rank": 54,
+          "z_margin": 0.3042
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4278,
+          "retrieval_rank": 31,
+          "z_margin": 0.6311
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4708,
+          "retrieval_rank": 35,
+          "z_margin": 0.6969
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4566,
+          "retrieval_rank": 35,
+          "z_margin": 0.7189
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:0b1055a61bc8ec1f",
+      "slug": "024_high_female_eroge_v2_1ea0487f532def0e_0b1055a61bc8ec1f",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4779,
+          "retrieval_rank": 19,
+          "z_margin": 1.1208
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5456,
+          "retrieval_rank": 15,
+          "z_margin": 1.3108
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5676,
+          "retrieval_rank": 8,
+          "z_margin": 1.4544
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5636,
+          "retrieval_rank": 10,
+          "z_margin": 1.3207
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5517,
+          "retrieval_rank": 14,
+          "z_margin": 1.198
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4999,
+          "retrieval_rank": 30,
+          "z_margin": 0.8558
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:1e874a75d3355369",
+      "slug": "025_high_female_eroge_v2_1ea0487f532def0e_1e874a75d3355369",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7283,
+          "retrieval_rank": 2,
+          "z_margin": 2.4646
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.67,
+          "retrieval_rank": 2,
+          "z_margin": 2.3918
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6452,
+          "retrieval_rank": 5,
+          "z_margin": 1.9857
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.631,
+          "retrieval_rank": 4,
+          "z_margin": 2.102
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5618,
+          "retrieval_rank": 9,
+          "z_margin": 1.4871
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6215,
+          "retrieval_rank": 7,
+          "z_margin": 1.6827
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:2c869098f16bfc48",
+      "slug": "026_high_female_eroge_v2_1ea0487f532def0e_2c869098f16bfc48",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6256,
+          "retrieval_rank": 1,
+          "z_margin": 3.6914
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5137,
+          "retrieval_rank": 2,
+          "z_margin": 2.7724
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.416,
+          "retrieval_rank": 5,
+          "z_margin": 2.4526
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5127,
+          "retrieval_rank": 1,
+          "z_margin": 2.8216
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4987,
+          "retrieval_rank": 2,
+          "z_margin": 2.7563
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5069,
+          "retrieval_rank": 2,
+          "z_margin": 2.6253
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:35aced94ef330b56",
+      "slug": "027_mid_high_eroge_v2_1ea0487f532def0e_35aced94ef330b56",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4142,
+          "retrieval_rank": 7,
+          "z_margin": 1.9978
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3452,
+          "retrieval_rank": 9,
+          "z_margin": 1.5814
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.263,
+          "retrieval_rank": 51,
+          "z_margin": 0.1285
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2546,
+          "retrieval_rank": 42,
+          "z_margin": 0.3094
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2638,
+          "retrieval_rank": 59,
+          "z_margin": -0.137
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.257,
+          "retrieval_rank": 66,
+          "z_margin": -0.2832
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:6044c114d4ee40fa",
+      "slug": "028_high_female_eroge_v2_1ea0487f532def0e_6044c114d4ee40fa",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4733,
+          "retrieval_rank": 30,
+          "z_margin": 0.745
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4675,
+          "retrieval_rank": 41,
+          "z_margin": 0.5569
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3092,
+          "retrieval_rank": 71,
+          "z_margin": -0.2835
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2124,
+          "retrieval_rank": 90,
+          "z_margin": -0.8116
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2273,
+          "retrieval_rank": 80,
+          "z_margin": -0.5389
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2609,
+          "retrieval_rank": 85,
+          "z_margin": -0.6435
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:70128b99045cbd29",
+      "slug": "029_high_female_eroge_v2_1ea0487f532def0e_70128b99045cbd29",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5154,
+          "retrieval_rank": 7,
+          "z_margin": 1.7735
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5914,
+          "retrieval_rank": 1,
+          "z_margin": 2.272
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4484,
+          "retrieval_rank": 42,
+          "z_margin": 0.5511
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4998,
+          "retrieval_rank": 10,
+          "z_margin": 1.4858
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4757,
+          "retrieval_rank": 15,
+          "z_margin": 1.3131
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5985,
+          "retrieval_rank": 7,
+          "z_margin": 1.4964
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:a9affdff7dd49770",
+      "slug": "030_mid_high_eroge_v2_1ea0487f532def0e_a9affdff7dd49770",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5605,
+          "retrieval_rank": 4,
+          "z_margin": 1.6479
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6576,
+          "retrieval_rank": 2,
+          "z_margin": 1.7569
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4457,
+          "retrieval_rank": 22,
+          "z_margin": 0.8823
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6466,
+          "retrieval_rank": 4,
+          "z_margin": 1.6935
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6315,
+          "retrieval_rank": 6,
+          "z_margin": 1.6631
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5873,
+          "retrieval_rank": 5,
+          "z_margin": 1.6507
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:1ea0487f532def0e:ea4eb66d000b5bed",
+      "slug": "031_high_female_eroge_v2_1ea0487f532def0e_ea4eb66d000b5bed",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5507,
+          "retrieval_rank": 9,
+          "z_margin": 1.3056
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.58,
+          "retrieval_rank": 4,
+          "z_margin": 1.7003
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3557,
+          "retrieval_rank": 62,
+          "z_margin": -0.0154
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4739,
+          "retrieval_rank": 39,
+          "z_margin": 0.5908
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5077,
+          "retrieval_rank": 26,
+          "z_margin": 0.9249
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3877,
+          "retrieval_rank": 49,
+          "z_margin": 0.2361
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:02798a794de3d9c3",
+      "slug": "032_high_female_eroge_v2_24e86b68849938bd_02798a794de3d9c3",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4927,
+          "retrieval_rank": 23,
+          "z_margin": 0.8987
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4286,
+          "retrieval_rank": 37,
+          "z_margin": 0.5814
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2982,
+          "retrieval_rank": 70,
+          "z_margin": -0.2561
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3848,
+          "retrieval_rank": 59,
+          "z_margin": 0.1412
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4091,
+          "retrieval_rank": 59,
+          "z_margin": 0.1826
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3803,
+          "retrieval_rank": 52,
+          "z_margin": 0.2615
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:071c7bce4bba4460",
+      "slug": "033_high_female_eroge_v2_24e86b68849938bd_071c7bce4bba4460",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5987,
+          "retrieval_rank": 3,
+          "z_margin": 2.2245
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.547,
+          "retrieval_rank": 15,
+          "z_margin": 1.2279
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3741,
+          "retrieval_rank": 63,
+          "z_margin": 0.1311
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4265,
+          "retrieval_rank": 30,
+          "z_margin": 0.7054
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4408,
+          "retrieval_rank": 36,
+          "z_margin": 0.6302
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3597,
+          "retrieval_rank": 61,
+          "z_margin": 0.1418
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:722f77c556b215dc",
+      "slug": "034_high_female_eroge_v2_24e86b68849938bd_722f77c556b215dc",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4326,
+          "retrieval_rank": 31,
+          "z_margin": 0.7317
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4256,
+          "retrieval_rank": 64,
+          "z_margin": 0.0523
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.1698,
+          "retrieval_rank": 100,
+          "z_margin": -1.1125
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2953,
+          "retrieval_rank": 80,
+          "z_margin": -0.5032
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3142,
+          "retrieval_rank": 72,
+          "z_margin": -0.3527
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.323,
+          "retrieval_rank": 78,
+          "z_margin": -0.4341
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:a5d2acaad20b579d",
+      "slug": "035_high_female_eroge_v2_24e86b68849938bd_a5d2acaad20b579d",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5846,
+          "retrieval_rank": 1,
+          "z_margin": 2.4964
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5398,
+          "retrieval_rank": 1,
+          "z_margin": 2.335
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2861,
+          "retrieval_rank": 41,
+          "z_margin": 0.4174
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3275,
+          "retrieval_rank": 63,
+          "z_margin": -0.0927
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4778,
+          "retrieval_rank": 13,
+          "z_margin": 1.0678
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2903,
+          "retrieval_rank": 64,
+          "z_margin": -0.1179
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:24e86b68849938bd:e46c6594934fd650",
+      "slug": "036_mid_high_eroge_v2_24e86b68849938bd_e46c6594934fd650",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6227,
+          "retrieval_rank": 4,
+          "z_margin": 1.6187
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.489,
+          "retrieval_rank": 26,
+          "z_margin": 0.8761
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3401,
+          "retrieval_rank": 31,
+          "z_margin": 0.6437
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3899,
+          "retrieval_rank": 18,
+          "z_margin": 1.1526
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4506,
+          "retrieval_rank": 13,
+          "z_margin": 1.4632
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4741,
+          "retrieval_rank": 22,
+          "z_margin": 1.0356
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:6e8ba973a1b84b47",
+      "slug": "037_mid_low_eroge_v2_4876dfcda25470a4_6e8ba973a1b84b47",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.3155,
+          "retrieval_rank": 55,
+          "z_margin": 0.1491
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3797,
+          "retrieval_rank": 47,
+          "z_margin": 0.3027
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2464,
+          "retrieval_rank": 69,
+          "z_margin": -0.2845
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3296,
+          "retrieval_rank": 55,
+          "z_margin": 0.1218
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3414,
+          "retrieval_rank": 64,
+          "z_margin": -0.0316
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3242,
+          "retrieval_rank": 66,
+          "z_margin": -0.0409
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:4876dfcda25470a4:dc4fd3bab1ae0d09",
+      "slug": "038_high_female_eroge_v2_4876dfcda25470a4_dc4fd3bab1ae0d09",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.404,
+          "retrieval_rank": 12,
+          "z_margin": 1.2865
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3751,
+          "retrieval_rank": 60,
+          "z_margin": 0.1802
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3083,
+          "retrieval_rank": 79,
+          "z_margin": -0.3399
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3611,
+          "retrieval_rank": 43,
+          "z_margin": 0.4895
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3876,
+          "retrieval_rank": 34,
+          "z_margin": 0.6293
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3753,
+          "retrieval_rank": 38,
+          "z_margin": 0.5207
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:388864a416975f53",
+      "slug": "039_high_female_eroge_v2_61c45157c67656de_388864a416975f53",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6048,
+          "retrieval_rank": 4,
+          "z_margin": 1.8672
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.586,
+          "retrieval_rank": 2,
+          "z_margin": 2.0608
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3614,
+          "retrieval_rank": 61,
+          "z_margin": 0.1433
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3376,
+          "retrieval_rank": 64,
+          "z_margin": -0.0046
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2381,
+          "retrieval_rank": 75,
+          "z_margin": -0.2616
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4061,
+          "retrieval_rank": 27,
+          "z_margin": 0.7845
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:61c45157c67656de:eba4e40555f61fcf",
+      "slug": "040_high_female_eroge_v2_61c45157c67656de_eba4e40555f61fcf",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7348,
+          "retrieval_rank": 1,
+          "z_margin": 1.9382
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6426,
+          "retrieval_rank": 6,
+          "z_margin": 1.42
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4347,
+          "retrieval_rank": 45,
+          "z_margin": 0.5717
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3534,
+          "retrieval_rank": 53,
+          "z_margin": 0.2385
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3616,
+          "retrieval_rank": 49,
+          "z_margin": 0.3095
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4534,
+          "retrieval_rank": 20,
+          "z_margin": 1.0513
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:50d027375aacc125",
+      "slug": "041_high_female_eroge_v2_894e2ffbefc25311_50d027375aacc125",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.2958,
+          "retrieval_rank": 60,
+          "z_margin": -0.0719
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4318,
+          "retrieval_rank": 31,
+          "z_margin": 0.822
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4556,
+          "retrieval_rank": 21,
+          "z_margin": 1.0017
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.28,
+          "retrieval_rank": 66,
+          "z_margin": -0.1182
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2587,
+          "retrieval_rank": 74,
+          "z_margin": -0.2614
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.0551,
+          "retrieval_rank": 109,
+          "z_margin": -1.6809
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:aaf1404e9d8c1c68",
+      "slug": "042_high_female_eroge_v2_894e2ffbefc25311_aaf1404e9d8c1c68",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.2195,
+          "retrieval_rank": 71,
+          "z_margin": -0.2617
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.0539,
+          "retrieval_rank": 105,
+          "z_margin": -1.4252
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.1069,
+          "retrieval_rank": 104,
+          "z_margin": -1.3825
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.1735,
+          "retrieval_rank": 97,
+          "z_margin": -1.0142
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.122,
+          "retrieval_rank": 103,
+          "z_margin": -1.3047
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.1987,
+          "retrieval_rank": 87,
+          "z_margin": -0.7526
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:e3aa18390aaaa619",
+      "slug": "043_high_female_eroge_v2_894e2ffbefc25311_e3aa18390aaaa619",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4981,
+          "retrieval_rank": 9,
+          "z_margin": 1.5526
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3667,
+          "retrieval_rank": 32,
+          "z_margin": 0.5599
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.1135,
+          "retrieval_rank": 107,
+          "z_margin": -1.4578
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3673,
+          "retrieval_rank": 58,
+          "z_margin": 0.0846
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2223,
+          "retrieval_rank": 92,
+          "z_margin": -0.9189
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3305,
+          "retrieval_rank": 44,
+          "z_margin": 0.312
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:894e2ffbefc25311:fdc089eb4ca155ec",
+      "slug": "044_high_female_eroge_v2_894e2ffbefc25311_fdc089eb4ca155ec",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4126,
+          "retrieval_rank": 27,
+          "z_margin": 0.7921
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3168,
+          "retrieval_rank": 50,
+          "z_margin": 0.1822
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2469,
+          "retrieval_rank": 82,
+          "z_margin": -0.5918
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2775,
+          "retrieval_rank": 72,
+          "z_margin": -0.3762
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2658,
+          "retrieval_rank": 64,
+          "z_margin": -0.1245
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.169,
+          "retrieval_rank": 99,
+          "z_margin": -1.145
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:363008a087792b3b",
+      "slug": "045_high_female_eroge_v2_9df947323460a648_363008a087792b3b",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.804,
+          "retrieval_rank": 1,
+          "z_margin": 2.9028
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7493,
+          "retrieval_rank": 1,
+          "z_margin": 2.896
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6773,
+          "retrieval_rank": 1,
+          "z_margin": 2.1385
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.7415,
+          "retrieval_rank": 1,
+          "z_margin": 2.6415
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.7325,
+          "retrieval_rank": 1,
+          "z_margin": 3.0393
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.7952,
+          "retrieval_rank": 1,
+          "z_margin": 2.9585
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:37558e42436b8a7a",
+      "slug": "046_high_female_eroge_v2_9df947323460a648_37558e42436b8a7a",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.64,
+          "retrieval_rank": 6,
+          "z_margin": 1.5421
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7235,
+          "retrieval_rank": 1,
+          "z_margin": 1.9929
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5363,
+          "retrieval_rank": 12,
+          "z_margin": 1.3011
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6016,
+          "retrieval_rank": 6,
+          "z_margin": 1.3373
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6359,
+          "retrieval_rank": 1,
+          "z_margin": 1.9481
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6079,
+          "retrieval_rank": 7,
+          "z_margin": 1.3434
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:76e44864a10f72c9",
+      "slug": "047_mid_high_eroge_v2_9df947323460a648_76e44864a10f72c9",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5514,
+          "retrieval_rank": 2,
+          "z_margin": 2.3011
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4424,
+          "retrieval_rank": 8,
+          "z_margin": 1.7858
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4769,
+          "retrieval_rank": 38,
+          "z_margin": 0.7422
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5238,
+          "retrieval_rank": 7,
+          "z_margin": 1.5937
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5621,
+          "retrieval_rank": 4,
+          "z_margin": 1.5235
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5097,
+          "retrieval_rank": 10,
+          "z_margin": 1.3914
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:cb5261b71543274f",
+      "slug": "048_mid_high_eroge_v2_9df947323460a648_cb5261b71543274f",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.47,
+          "retrieval_rank": 22,
+          "z_margin": 0.9184
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4909,
+          "retrieval_rank": 25,
+          "z_margin": 0.9293
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5223,
+          "retrieval_rank": 28,
+          "z_margin": 0.877
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5169,
+          "retrieval_rank": 21,
+          "z_margin": 0.9556
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5201,
+          "retrieval_rank": 28,
+          "z_margin": 0.9006
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5092,
+          "retrieval_rank": 24,
+          "z_margin": 0.9197
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:d9954a1cfa76f381",
+      "slug": "049_mid_low_eroge_v2_9df947323460a648_d9954a1cfa76f381",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6075,
+          "retrieval_rank": 7,
+          "z_margin": 1.5004
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5839,
+          "retrieval_rank": 8,
+          "z_margin": 1.4725
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4421,
+          "retrieval_rank": 22,
+          "z_margin": 0.9514
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.335,
+          "retrieval_rank": 41,
+          "z_margin": 0.4981
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4533,
+          "retrieval_rank": 33,
+          "z_margin": 0.7696
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4608,
+          "retrieval_rank": 34,
+          "z_margin": 0.7449
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:9df947323460a648:dc58528b4d2207c5",
+      "slug": "050_high_female_eroge_v2_9df947323460a648_dc58528b4d2207c5",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4285,
+          "retrieval_rank": 22,
+          "z_margin": 0.9865
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6343,
+          "retrieval_rank": 3,
+          "z_margin": 1.6335
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3681,
+          "retrieval_rank": 42,
+          "z_margin": 0.4253
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4335,
+          "retrieval_rank": 16,
+          "z_margin": 1.1309
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4937,
+          "retrieval_rank": 23,
+          "z_margin": 0.9654
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5199,
+          "retrieval_rank": 9,
+          "z_margin": 1.4849
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:a3ccea229abd1b35",
+      "slug": "051_mid_high_eroge_v2_ac6f1daa96b2871c_a3ccea229abd1b35",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6108,
+          "retrieval_rank": 2,
+          "z_margin": 2.8282
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.743,
+          "retrieval_rank": 1,
+          "z_margin": 4.7449
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5223,
+          "retrieval_rank": 2,
+          "z_margin": 2.3482
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6345,
+          "retrieval_rank": 1,
+          "z_margin": 3.4367
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6288,
+          "retrieval_rank": 1,
+          "z_margin": 3.1091
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.7785,
+          "retrieval_rank": 1,
+          "z_margin": 5.1472
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:c0e107bfd511cc97",
+      "slug": "052_mid_high_eroge_v2_ac6f1daa96b2871c_c0e107bfd511cc97",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5241,
+          "retrieval_rank": 3,
+          "z_margin": 2.1248
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4622,
+          "retrieval_rank": 4,
+          "z_margin": 1.7647
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3106,
+          "retrieval_rank": 88,
+          "z_margin": -0.5347
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3492,
+          "retrieval_rank": 35,
+          "z_margin": 0.4985
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3987,
+          "retrieval_rank": 44,
+          "z_margin": 0.3484
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.229,
+          "retrieval_rank": 56,
+          "z_margin": 0.0145
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:f673e90564314e8b",
+      "slug": "053_mid_high_eroge_v2_ac6f1daa96b2871c_f673e90564314e8b",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.474,
+          "retrieval_rank": 27,
+          "z_margin": 0.9025
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7188,
+          "retrieval_rank": 1,
+          "z_margin": 3.5215
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5719,
+          "retrieval_rank": 3,
+          "z_margin": 1.9514
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5696,
+          "retrieval_rank": 3,
+          "z_margin": 1.7689
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5573,
+          "retrieval_rank": 4,
+          "z_margin": 1.5859
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6449,
+          "retrieval_rank": 2,
+          "z_margin": 2.5362
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:ac6f1daa96b2871c:f753f7f9d1cd828e",
+      "slug": "054_high_female_eroge_v2_ac6f1daa96b2871c_f753f7f9d1cd828e",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6692,
+          "retrieval_rank": 1,
+          "z_margin": 2.3835
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5751,
+          "retrieval_rank": 9,
+          "z_margin": 1.4718
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6019,
+          "retrieval_rank": 12,
+          "z_margin": 1.398
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6036,
+          "retrieval_rank": 2,
+          "z_margin": 1.9389
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6326,
+          "retrieval_rank": 2,
+          "z_margin": 1.8674
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6187,
+          "retrieval_rank": 11,
+          "z_margin": 1.2628
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:1726e79886cfea26",
+      "slug": "055_high_female_eroge_v2_bd37d986b3cc90dd_1726e79886cfea26",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5985,
+          "retrieval_rank": 3,
+          "z_margin": 1.8822
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5957,
+          "retrieval_rank": 4,
+          "z_margin": 1.6606
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3471,
+          "retrieval_rank": 50,
+          "z_margin": 0.285
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5926,
+          "retrieval_rank": 10,
+          "z_margin": 1.4617
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5965,
+          "retrieval_rank": 11,
+          "z_margin": 1.3689
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5737,
+          "retrieval_rank": 6,
+          "z_margin": 1.5408
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:1f17d35e304b3946",
+      "slug": "056_high_female_eroge_v2_bd37d986b3cc90dd_1f17d35e304b3946",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.2246,
+          "retrieval_rank": 26,
+          "z_margin": 0.7548
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.2642,
+          "retrieval_rank": 13,
+          "z_margin": 1.2084
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2224,
+          "retrieval_rank": 90,
+          "z_margin": -0.7626
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2286,
+          "retrieval_rank": 20,
+          "z_margin": 0.9471
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2816,
+          "retrieval_rank": 14,
+          "z_margin": 1.201
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2515,
+          "retrieval_rank": 49,
+          "z_margin": 0.1649
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:491d805af1fed130",
+      "slug": "057_high_female_eroge_v2_bd37d986b3cc90dd_491d805af1fed130",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4116,
+          "retrieval_rank": 31,
+          "z_margin": 0.7283
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4577,
+          "retrieval_rank": 25,
+          "z_margin": 0.7785
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2458,
+          "retrieval_rank": 83,
+          "z_margin": -0.6785
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2835,
+          "retrieval_rank": 75,
+          "z_margin": -0.2842
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2612,
+          "retrieval_rank": 77,
+          "z_margin": -0.458
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.347,
+          "retrieval_rank": 56,
+          "z_margin": 0.155
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:4f254ad8890e40be",
+      "slug": "058_high_female_eroge_v2_bd37d986b3cc90dd_4f254ad8890e40be",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4067,
+          "retrieval_rank": 55,
+          "z_margin": 0.2302
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3985,
+          "retrieval_rank": 62,
+          "z_margin": 0.2244
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.397,
+          "retrieval_rank": 48,
+          "z_margin": 0.3262
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4928,
+          "retrieval_rank": 44,
+          "z_margin": 0.5351
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4644,
+          "retrieval_rank": 50,
+          "z_margin": 0.3655
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3518,
+          "retrieval_rank": 65,
+          "z_margin": 0.0243
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:7fadaa4727281315",
+      "slug": "059_high_female_eroge_v2_bd37d986b3cc90dd_7fadaa4727281315",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.1906,
+          "retrieval_rank": 96,
+          "z_margin": -0.8426
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.2257,
+          "retrieval_rank": 89,
+          "z_margin": -0.7779
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.1454,
+          "retrieval_rank": 105,
+          "z_margin": -1.3441
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3358,
+          "retrieval_rank": 66,
+          "z_margin": 0.0574
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2296,
+          "retrieval_rank": 86,
+          "z_margin": -0.679
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2393,
+          "retrieval_rank": 85,
+          "z_margin": -0.6889
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:8588c3db24d486f1",
+      "slug": "060_high_female_eroge_v2_bd37d986b3cc90dd_8588c3db24d486f1",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.1709,
+          "retrieval_rank": 82,
+          "z_margin": -0.5195
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.2837,
+          "retrieval_rank": 76,
+          "z_margin": -0.3934
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3185,
+          "retrieval_rank": 68,
+          "z_margin": -0.1317
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3272,
+          "retrieval_rank": 69,
+          "z_margin": -0.0401
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3132,
+          "retrieval_rank": 72,
+          "z_margin": -0.1788
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2632,
+          "retrieval_rank": 78,
+          "z_margin": -0.5348
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:943194569f362572",
+      "slug": "061_mid_high_eroge_v2_bd37d986b3cc90dd_943194569f362572",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5944,
+          "retrieval_rank": 1,
+          "z_margin": 2.7414
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5064,
+          "retrieval_rank": 3,
+          "z_margin": 1.9433
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3289,
+          "retrieval_rank": 16,
+          "z_margin": 1.1944
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.429,
+          "retrieval_rank": 6,
+          "z_margin": 1.9459
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4741,
+          "retrieval_rank": 2,
+          "z_margin": 2.2419
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4186,
+          "retrieval_rank": 5,
+          "z_margin": 2.089
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:983aad53d83f8d8b",
+      "slug": "062_high_female_eroge_v2_bd37d986b3cc90dd_983aad53d83f8d8b",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5032,
+          "retrieval_rank": 23,
+          "z_margin": 0.9528
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5607,
+          "retrieval_rank": 8,
+          "z_margin": 1.2716
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5354,
+          "retrieval_rank": 12,
+          "z_margin": 1.3408
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6075,
+          "retrieval_rank": 9,
+          "z_margin": 1.2272
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6358,
+          "retrieval_rank": 1,
+          "z_margin": 1.7391
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4989,
+          "retrieval_rank": 23,
+          "z_margin": 0.959
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:c32e073aaf865582",
+      "slug": "063_high_female_eroge_v2_bd37d986b3cc90dd_c32e073aaf865582",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7071,
+          "retrieval_rank": 1,
+          "z_margin": 2.5877
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7083,
+          "retrieval_rank": 1,
+          "z_margin": 2.8217
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4433,
+          "retrieval_rank": 22,
+          "z_margin": 0.9243
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5505,
+          "retrieval_rank": 8,
+          "z_margin": 1.7624
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6054,
+          "retrieval_rank": 3,
+          "z_margin": 2.0421
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5664,
+          "retrieval_rank": 8,
+          "z_margin": 1.2779
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:c365f3ce951ae132",
+      "slug": "064_high_female_eroge_v2_bd37d986b3cc90dd_c365f3ce951ae132",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.2392,
+          "retrieval_rank": 59,
+          "z_margin": -0.0684
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.1716,
+          "retrieval_rank": 71,
+          "z_margin": -0.2653
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3989,
+          "retrieval_rank": 45,
+          "z_margin": 0.3211
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2757,
+          "retrieval_rank": 54,
+          "z_margin": 0.0631
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2768,
+          "retrieval_rank": 58,
+          "z_margin": -0.0398
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2001,
+          "retrieval_rank": 73,
+          "z_margin": -0.3531
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:c5b9b1c830bc99b8",
+      "slug": "065_high_female_eroge_v2_bd37d986b3cc90dd_c5b9b1c830bc99b8",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4307,
+          "retrieval_rank": 47,
+          "z_margin": 0.3865
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4717,
+          "retrieval_rank": 16,
+          "z_margin": 1.1464
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4005,
+          "retrieval_rank": 58,
+          "z_margin": 0.1632
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3675,
+          "retrieval_rank": 57,
+          "z_margin": 0.1355
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3586,
+          "retrieval_rank": 65,
+          "z_margin": 0.0072
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3628,
+          "retrieval_rank": 53,
+          "z_margin": 0.2287
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:cf640273ddd72230",
+      "slug": "066_high_female_eroge_v2_bd37d986b3cc90dd_cf640273ddd72230",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.3262,
+          "retrieval_rank": 74,
+          "z_margin": -0.3061
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3123,
+          "retrieval_rank": 49,
+          "z_margin": 0.1747
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2661,
+          "retrieval_rank": 82,
+          "z_margin": -0.6412
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3395,
+          "retrieval_rank": 68,
+          "z_margin": -0.136
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3394,
+          "retrieval_rank": 70,
+          "z_margin": -0.1866
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3848,
+          "retrieval_rank": 62,
+          "z_margin": 0.1723
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:bd37d986b3cc90dd:f0783d6a1678f327",
+      "slug": "067_high_female_eroge_v2_bd37d986b3cc90dd_f0783d6a1678f327",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.3952,
+          "retrieval_rank": 35,
+          "z_margin": 0.5854
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3534,
+          "retrieval_rank": 34,
+          "z_margin": 0.6508
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3993,
+          "retrieval_rank": 55,
+          "z_margin": 0.144
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4057,
+          "retrieval_rank": 51,
+          "z_margin": 0.3755
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4913,
+          "retrieval_rank": 21,
+          "z_margin": 0.9002
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4382,
+          "retrieval_rank": 22,
+          "z_margin": 0.8913
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:02dfb3c433effb86",
+      "slug": "068_high_female_eroge_v2_d0beff0f0b90ccba_02dfb3c433effb86",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6967,
+          "retrieval_rank": 1,
+          "z_margin": 2.0854
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6823,
+          "retrieval_rank": 1,
+          "z_margin": 1.935
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3914,
+          "retrieval_rank": 42,
+          "z_margin": 0.4238
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5861,
+          "retrieval_rank": 17,
+          "z_margin": 1.1064
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5991,
+          "retrieval_rank": 13,
+          "z_margin": 1.2035
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4777,
+          "retrieval_rank": 19,
+          "z_margin": 1.0549
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:3625d04db6b65a0a",
+      "slug": "069_high_female_eroge_v2_d0beff0f0b90ccba_3625d04db6b65a0a",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5446,
+          "retrieval_rank": 9,
+          "z_margin": 1.3644
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4418,
+          "retrieval_rank": 37,
+          "z_margin": 0.5859
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3221,
+          "retrieval_rank": 60,
+          "z_margin": 0.0188
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3963,
+          "retrieval_rank": 47,
+          "z_margin": 0.4038
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4025,
+          "retrieval_rank": 43,
+          "z_margin": 0.4982
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3424,
+          "retrieval_rank": 56,
+          "z_margin": 0.2211
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:3aee6be1840543d7",
+      "slug": "070_mid_high_eroge_v2_d0beff0f0b90ccba_3aee6be1840543d7",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6384,
+          "retrieval_rank": 1,
+          "z_margin": 2.2293
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6186,
+          "retrieval_rank": 5,
+          "z_margin": 1.5746
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4381,
+          "retrieval_rank": 28,
+          "z_margin": 0.8517
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5961,
+          "retrieval_rank": 20,
+          "z_margin": 1.166
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5945,
+          "retrieval_rank": 18,
+          "z_margin": 1.1785
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5608,
+          "retrieval_rank": 28,
+          "z_margin": 0.8899
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:d0beff0f0b90ccba:8fd6a4db344923e6",
+      "slug": "071_high_female_eroge_v2_d0beff0f0b90ccba_8fd6a4db344923e6",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5029,
+          "retrieval_rank": 22,
+          "z_margin": 1.0582
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5019,
+          "retrieval_rank": 5,
+          "z_margin": 1.5153
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4244,
+          "retrieval_rank": 27,
+          "z_margin": 0.8665
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5058,
+          "retrieval_rank": 16,
+          "z_margin": 1.1206
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5074,
+          "retrieval_rank": 23,
+          "z_margin": 1.0298
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.527,
+          "retrieval_rank": 14,
+          "z_margin": 1.1584
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:65bb4a32c1203eca",
+      "slug": "072_mid_high_eroge_v2_e359c757b0a24e75_65bb4a32c1203eca",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.8406,
+          "retrieval_rank": 1,
+          "z_margin": 3.0869
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7329,
+          "retrieval_rank": 1,
+          "z_margin": 2.6144
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5454,
+          "retrieval_rank": 13,
+          "z_margin": 1.231
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6416,
+          "retrieval_rank": 4,
+          "z_margin": 1.8517
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6176,
+          "retrieval_rank": 3,
+          "z_margin": 1.9987
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5956,
+          "retrieval_rank": 4,
+          "z_margin": 1.8011
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:af56fa45325afd02",
+      "slug": "073_high_female_eroge_v2_e359c757b0a24e75_af56fa45325afd02",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5636,
+          "retrieval_rank": 16,
+          "z_margin": 1.0342
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4365,
+          "retrieval_rank": 35,
+          "z_margin": 0.7278
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4879,
+          "retrieval_rank": 25,
+          "z_margin": 0.968
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3551,
+          "retrieval_rank": 50,
+          "z_margin": 0.3632
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4006,
+          "retrieval_rank": 33,
+          "z_margin": 0.7733
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3662,
+          "retrieval_rank": 53,
+          "z_margin": 0.3106
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:b4108067cf51fd2f",
+      "slug": "074_high_female_eroge_v2_e359c757b0a24e75_b4108067cf51fd2f",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7509,
+          "retrieval_rank": 1,
+          "z_margin": 3.1532
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6462,
+          "retrieval_rank": 2,
+          "z_margin": 1.9145
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6132,
+          "retrieval_rank": 5,
+          "z_margin": 1.6576
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5092,
+          "retrieval_rank": 3,
+          "z_margin": 1.7624
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5102,
+          "retrieval_rank": 10,
+          "z_margin": 1.4183
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4914,
+          "retrieval_rank": 11,
+          "z_margin": 1.3673
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:e7545d73dd2e768b",
+      "slug": "075_high_female_eroge_v2_e359c757b0a24e75_e7545d73dd2e768b",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7393,
+          "retrieval_rank": 1,
+          "z_margin": 2.6309
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7087,
+          "retrieval_rank": 1,
+          "z_margin": 2.5093
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6317,
+          "retrieval_rank": 5,
+          "z_margin": 1.4753
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6731,
+          "retrieval_rank": 1,
+          "z_margin": 2.2721
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6895,
+          "retrieval_rank": 1,
+          "z_margin": 2.3445
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6717,
+          "retrieval_rank": 1,
+          "z_margin": 2.2777
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:e359c757b0a24e75:efc6ca1c8074f028",
+      "slug": "076_high_female_eroge_v2_e359c757b0a24e75_efc6ca1c8074f028",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6904,
+          "retrieval_rank": 1,
+          "z_margin": 2.1971
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6512,
+          "retrieval_rank": 4,
+          "z_margin": 1.792
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3509,
+          "retrieval_rank": 55,
+          "z_margin": 0.0623
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5241,
+          "retrieval_rank": 6,
+          "z_margin": 1.4898
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5774,
+          "retrieval_rank": 5,
+          "z_margin": 1.6834
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5588,
+          "retrieval_rank": 4,
+          "z_margin": 1.699
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:2b20f4ba6d310cb9",
+      "slug": "077_high_female_eroge_v2_fddac1cea440db46_2b20f4ba6d310cb9",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5637,
+          "retrieval_rank": 3,
+          "z_margin": 1.7893
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5841,
+          "retrieval_rank": 1,
+          "z_margin": 1.9757
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4528,
+          "retrieval_rank": 30,
+          "z_margin": 0.7744
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6096,
+          "retrieval_rank": 7,
+          "z_margin": 1.3193
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5004,
+          "retrieval_rank": 22,
+          "z_margin": 0.916
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5608,
+          "retrieval_rank": 15,
+          "z_margin": 1.0896
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:2f4feb4ae0c9912f",
+      "slug": "078_mid_high_eroge_v2_fddac1cea440db46_2f4feb4ae0c9912f",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6022,
+          "retrieval_rank": 8,
+          "z_margin": 1.5976
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6244,
+          "retrieval_rank": 2,
+          "z_margin": 1.807
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.371,
+          "retrieval_rank": 25,
+          "z_margin": 0.8639
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.245,
+          "retrieval_rank": 52,
+          "z_margin": 0.1079
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.1882,
+          "retrieval_rank": 69,
+          "z_margin": -0.2873
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2485,
+          "retrieval_rank": 55,
+          "z_margin": 0.1449
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:3888ec76427ee72c",
+      "slug": "079_high_female_eroge_v2_fddac1cea440db46_3888ec76427ee72c",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.3887,
+          "retrieval_rank": 56,
+          "z_margin": 0.2559
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.2104,
+          "retrieval_rank": 84,
+          "z_margin": -0.5524
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.015,
+          "retrieval_rank": 108,
+          "z_margin": -1.3474
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.0688,
+          "retrieval_rank": 103,
+          "z_margin": -1.0895
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.0606,
+          "retrieval_rank": 102,
+          "z_margin": -1.0273
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.1638,
+          "retrieval_rank": 80,
+          "z_margin": -0.5101
+        }
+      }
+    },
+    {
+      "character": "eroge_v2:fddac1cea440db46:a2012489f2e16a17",
+      "slug": "080_high_female_eroge_v2_fddac1cea440db46_a2012489f2e16a17",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5768,
+          "retrieval_rank": 6,
+          "z_margin": 1.3354
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5191,
+          "retrieval_rank": 9,
+          "z_margin": 1.2415
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.2869,
+          "retrieval_rank": 25,
+          "z_margin": 0.7458
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4725,
+          "retrieval_rank": 9,
+          "z_margin": 1.5588
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6152,
+          "retrieval_rank": 1,
+          "z_margin": 2.4512
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4065,
+          "retrieval_rank": 18,
+          "z_margin": 1.1406
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アイリスフィール〔天の衣〕",
+      "slug": "081_high_female_fgo_fgo_アイリスフィール_天の衣",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.3419,
+          "retrieval_rank": 21,
+          "z_margin": 0.9125
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3828,
+          "retrieval_rank": 11,
+          "z_margin": 1.5238
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3445,
+          "retrieval_rank": 23,
+          "z_margin": 0.8845
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3274,
+          "retrieval_rank": 22,
+          "z_margin": 0.9161
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3453,
+          "retrieval_rank": 16,
+          "z_margin": 1.0792
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3752,
+          "retrieval_rank": 20,
+          "z_margin": 1.0347
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:アルジュナ",
+      "slug": "082_low_male_fgo_fgo_アルジュナ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5167,
+          "retrieval_rank": 1,
+          "z_margin": 3.0754
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6698,
+          "retrieval_rank": 1,
+          "z_margin": 5.7193
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4111,
+          "retrieval_rank": 1,
+          "z_margin": 3.2124
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2946,
+          "retrieval_rank": 66,
+          "z_margin": -0.1665
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2687,
+          "retrieval_rank": 82,
+          "z_margin": -0.5048
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5586,
+          "retrieval_rank": 1,
+          "z_margin": 4.0125
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:イシュタル",
+      "slug": "083_high_female_fgo_fgo_イシュタル",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5492,
+          "retrieval_rank": 17,
+          "z_margin": 1.1741
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7286,
+          "retrieval_rank": 1,
+          "z_margin": 2.644
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5284,
+          "retrieval_rank": 10,
+          "z_margin": 1.3586
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5047,
+          "retrieval_rank": 3,
+          "z_margin": 1.5708
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.501,
+          "retrieval_rank": 15,
+          "z_margin": 1.1937
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6044,
+          "retrieval_rank": 5,
+          "z_margin": 1.7695
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:オキタ・Ｊ・ソウジ",
+      "slug": "084_high_female_fgo_fgo_オキタ・_・ソウジ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4876,
+          "retrieval_rank": 4,
+          "z_margin": 1.7803
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5591,
+          "retrieval_rank": 13,
+          "z_margin": 1.2137
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5303,
+          "retrieval_rank": 2,
+          "z_margin": 2.4569
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5547,
+          "retrieval_rank": 2,
+          "z_margin": 2.0913
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5637,
+          "retrieval_rank": 2,
+          "z_margin": 2.1823
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5852,
+          "retrieval_rank": 1,
+          "z_margin": 2.511
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:カーマ",
+      "slug": "085_mid_high_fgo_fgo_カーマ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7534,
+          "retrieval_rank": 1,
+          "z_margin": 2.261
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4505,
+          "retrieval_rank": 14,
+          "z_margin": 1.1347
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6203,
+          "retrieval_rank": 4,
+          "z_margin": 1.4862
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.712,
+          "retrieval_rank": 1,
+          "z_margin": 1.9766
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.7135,
+          "retrieval_rank": 2,
+          "z_margin": 1.895
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6942,
+          "retrieval_rank": 1,
+          "z_margin": 1.8551
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ジャンヌ・ダルク・オルタ・サンタ・リリィ",
+      "slug": "086_high_female_fgo_fgo_ジャンヌ・ダルク・オルタ・サンタ・リリィ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6657,
+          "retrieval_rank": 1,
+          "z_margin": 2.2534
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.7027,
+          "retrieval_rank": 1,
+          "z_margin": 2.1209
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5528,
+          "retrieval_rank": 5,
+          "z_margin": 1.4449
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.609,
+          "retrieval_rank": 2,
+          "z_margin": 1.8108
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5989,
+          "retrieval_rank": 5,
+          "z_margin": 1.5361
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6018,
+          "retrieval_rank": 10,
+          "z_margin": 1.3399
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ジル・ド・レェ",
+      "slug": "087_mid_low_fgo_fgo_ジル・ド・レェ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5679,
+          "retrieval_rank": 1,
+          "z_margin": 5.8287
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5252,
+          "retrieval_rank": 2,
+          "z_margin": 5.7572
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3957,
+          "retrieval_rank": 3,
+          "z_margin": 3.8527
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5564,
+          "retrieval_rank": 1,
+          "z_margin": 5.8995
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4937,
+          "retrieval_rank": 1,
+          "z_margin": 6.0002
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4239,
+          "retrieval_rank": 2,
+          "z_margin": 4.1982
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ドゥルガー",
+      "slug": "088_mid_low_fgo_fgo_ドゥルガー",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.402,
+          "retrieval_rank": 11,
+          "z_margin": 1.5001
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.355,
+          "retrieval_rank": 28,
+          "z_margin": 0.6377
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3261,
+          "retrieval_rank": 17,
+          "z_margin": 0.9782
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3305,
+          "retrieval_rank": 8,
+          "z_margin": 1.7531
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4066,
+          "retrieval_rank": 10,
+          "z_margin": 1.4604
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3731,
+          "retrieval_rank": 14,
+          "z_margin": 1.3469
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ハンス・クリスチャン・アンデルセン",
+      "slug": "089_low_male_fgo_fgo_ハンス・クリスチャン・アンデルセン",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.666,
+          "retrieval_rank": 1,
+          "z_margin": 5.515
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6225,
+          "retrieval_rank": 1,
+          "z_margin": 4.8416
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.364,
+          "retrieval_rank": 4,
+          "z_margin": 2.9891
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4582,
+          "retrieval_rank": 2,
+          "z_margin": 3.9685
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4884,
+          "retrieval_rank": 2,
+          "z_margin": 3.8005
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3992,
+          "retrieval_rank": 5,
+          "z_margin": 1.9771
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ベディヴィエール",
+      "slug": "090_low_male_fgo_fgo_ベディヴィエール",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5061,
+          "retrieval_rank": 2,
+          "z_margin": 3.3115
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3741,
+          "retrieval_rank": 11,
+          "z_margin": 1.4744
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3571,
+          "retrieval_rank": 7,
+          "z_margin": 1.5995
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4461,
+          "retrieval_rank": 2,
+          "z_margin": 2.4687
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4075,
+          "retrieval_rank": 4,
+          "z_margin": 2.0147
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3636,
+          "retrieval_rank": 10,
+          "z_margin": 1.5944
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:レオニダス一世",
+      "slug": "091_mid_low_fgo_fgo_レオニダス一世",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4233,
+          "retrieval_rank": 1,
+          "z_margin": 3.4613
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5013,
+          "retrieval_rank": 1,
+          "z_margin": 4.664
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4588,
+          "retrieval_rank": 2,
+          "z_margin": 3.075
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4165,
+          "retrieval_rank": 2,
+          "z_margin": 3.5041
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3957,
+          "retrieval_rank": 4,
+          "z_margin": 2.4618
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.3132,
+          "retrieval_rank": 5,
+          "z_margin": 1.8576
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:ヴァン・ゴッホ",
+      "slug": "092_mid_high_fgo_fgo_ヴァン・ゴッホ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5609,
+          "retrieval_rank": 4,
+          "z_margin": 1.6064
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5312,
+          "retrieval_rank": 4,
+          "z_margin": 1.717
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5042,
+          "retrieval_rank": 26,
+          "z_margin": 0.9205
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5116,
+          "retrieval_rank": 5,
+          "z_margin": 1.6791
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5104,
+          "retrieval_rank": 4,
+          "z_margin": 1.6879
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5128,
+          "retrieval_rank": 10,
+          "z_margin": 1.4539
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:九紋竜エリザ",
+      "slug": "093_high_female_fgo_fgo_九紋竜エリザ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7036,
+          "retrieval_rank": 1,
+          "z_margin": 2.3294
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6909,
+          "retrieval_rank": 1,
+          "z_margin": 2.1089
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6542,
+          "retrieval_rank": 1,
+          "z_margin": 2.0023
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5885,
+          "retrieval_rank": 8,
+          "z_margin": 1.5541
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5996,
+          "retrieval_rank": 7,
+          "z_margin": 1.6532
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.6398,
+          "retrieval_rank": 3,
+          "z_margin": 1.8208
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:土方歳三",
+      "slug": "094_low_male_fgo_fgo_土方歳三",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6603,
+          "retrieval_rank": 1,
+          "z_margin": 6.7362
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6026,
+          "retrieval_rank": 1,
+          "z_margin": 5.7934
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4244,
+          "retrieval_rank": 1,
+          "z_margin": 3.3565
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5183,
+          "retrieval_rank": 1,
+          "z_margin": 4.466
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4767,
+          "retrieval_rank": 1,
+          "z_margin": 3.5682
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5255,
+          "retrieval_rank": 1,
+          "z_margin": 4.4237
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:妖精騎士ガウェイン",
+      "slug": "095_mid_high_fgo_fgo_妖精騎士ガウェイン",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6796,
+          "retrieval_rank": 1,
+          "z_margin": 4.5586
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.46,
+          "retrieval_rank": 9,
+          "z_margin": 1.4192
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4059,
+          "retrieval_rank": 18,
+          "z_margin": 1.1234
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4383,
+          "retrieval_rank": 5,
+          "z_margin": 2.3747
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5249,
+          "retrieval_rank": 5,
+          "z_margin": 2.2305
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.48,
+          "retrieval_rank": 2,
+          "z_margin": 2.4434
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:宇津見エリセ",
+      "slug": "096_mid_low_fgo_fgo_宇津見エリセ",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6468,
+          "retrieval_rank": 5,
+          "z_margin": 1.5616
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6709,
+          "retrieval_rank": 4,
+          "z_margin": 1.8738
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5798,
+          "retrieval_rank": 10,
+          "z_margin": 1.3561
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5845,
+          "retrieval_rank": 21,
+          "z_margin": 1.1021
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6053,
+          "retrieval_rank": 12,
+          "z_margin": 1.3453
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5489,
+          "retrieval_rank": 9,
+          "z_margin": 1.4878
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:斎藤一",
+      "slug": "097_low_male_fgo_fgo_斎藤一",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5513,
+          "retrieval_rank": 1,
+          "z_margin": 3.4664
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5113,
+          "retrieval_rank": 2,
+          "z_margin": 3.1447
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5528,
+          "retrieval_rank": 1,
+          "z_margin": 3.418
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.496,
+          "retrieval_rank": 2,
+          "z_margin": 2.9735
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4837,
+          "retrieval_rank": 3,
+          "z_margin": 2.7586
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4912,
+          "retrieval_rank": 2,
+          "z_margin": 2.7273
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:杉谷善住坊",
+      "slug": "098_mid_high_fgo_fgo_杉谷善住坊",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5667,
+          "retrieval_rank": 1,
+          "z_margin": 1.9689
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4889,
+          "retrieval_rank": 29,
+          "z_margin": 0.7725
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.1394,
+          "retrieval_rank": 67,
+          "z_margin": -0.2998
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5343,
+          "retrieval_rank": 8,
+          "z_margin": 1.5589
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4205,
+          "retrieval_rank": 17,
+          "z_margin": 1.0867
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5296,
+          "retrieval_rank": 5,
+          "z_margin": 1.7405
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:楊貴妃",
+      "slug": "099_high_female_fgo_fgo_楊貴妃",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4464,
+          "retrieval_rank": 34,
+          "z_margin": 0.7063
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5913,
+          "retrieval_rank": 3,
+          "z_margin": 1.5672
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3821,
+          "retrieval_rank": 36,
+          "z_margin": 0.5713
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4655,
+          "retrieval_rank": 36,
+          "z_margin": 0.731
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3891,
+          "retrieval_rank": 41,
+          "z_margin": 0.5699
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.522,
+          "retrieval_rank": 23,
+          "z_margin": 1.0465
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:清姫",
+      "slug": "100_high_female_fgo_fgo_清姫",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5352,
+          "retrieval_rank": 9,
+          "z_margin": 1.3855
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5401,
+          "retrieval_rank": 4,
+          "z_margin": 1.4172
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4689,
+          "retrieval_rank": 19,
+          "z_margin": 1.1115
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.251,
+          "retrieval_rank": 75,
+          "z_margin": -0.4389
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.44,
+          "retrieval_rank": 32,
+          "z_margin": 0.6811
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4413,
+          "retrieval_rank": 23,
+          "z_margin": 0.8799
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:牛若丸",
+      "slug": "101_high_female_fgo_fgo_牛若丸",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4142,
+          "retrieval_rank": 6,
+          "z_margin": 2.0835
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3043,
+          "retrieval_rank": 37,
+          "z_margin": 0.6075
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3746,
+          "retrieval_rank": 27,
+          "z_margin": 0.8534
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.2812,
+          "retrieval_rank": 45,
+          "z_margin": 0.3415
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3578,
+          "retrieval_rank": 21,
+          "z_margin": 1.0172
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.307,
+          "retrieval_rank": 49,
+          "z_margin": 0.2408
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:蘭陵王",
+      "slug": "102_mid_low_fgo_fgo_蘭陵王",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4852,
+          "retrieval_rank": 2,
+          "z_margin": 3.0882
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4367,
+          "retrieval_rank": 8,
+          "z_margin": 2.1442
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3009,
+          "retrieval_rank": 22,
+          "z_margin": 0.8547
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3925,
+          "retrieval_rank": 12,
+          "z_margin": 1.3034
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.3658,
+          "retrieval_rank": 21,
+          "z_margin": 0.9459
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4055,
+          "retrieval_rank": 10,
+          "z_margin": 1.58
+        }
+      }
+    },
+    {
+      "character": "fgo:fgo:高杉晋作",
+      "slug": "103_low_male_fgo_fgo_高杉晋作",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4884,
+          "retrieval_rank": 2,
+          "z_margin": 3.3303
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.3961,
+          "retrieval_rank": 6,
+          "z_margin": 1.905
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3052,
+          "retrieval_rank": 10,
+          "z_margin": 1.3374
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3073,
+          "retrieval_rank": 14,
+          "z_margin": 1.2275
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.2872,
+          "retrieval_rank": 15,
+          "z_margin": 1.0
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.2796,
+          "retrieval_rank": 20,
+          "z_margin": 0.8105
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Beidou",
+      "slug": "104_mid_high_genshin_genshin_Beidou",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6545,
+          "retrieval_rank": 1,
+          "z_margin": 5.208
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6426,
+          "retrieval_rank": 1,
+          "z_margin": 3.5514
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5203,
+          "retrieval_rank": 2,
+          "z_margin": 2.3331
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6736,
+          "retrieval_rank": 1,
+          "z_margin": 4.6462
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6783,
+          "retrieval_rank": 1,
+          "z_margin": 4.7471
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.596,
+          "retrieval_rank": 1,
+          "z_margin": 3.8162
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Charlotte",
+      "slug": "105_high_female_genshin_genshin_Charlotte",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4203,
+          "retrieval_rank": 20,
+          "z_margin": 1.1235
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5737,
+          "retrieval_rank": 11,
+          "z_margin": 1.4439
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.6205,
+          "retrieval_rank": 1,
+          "z_margin": 2.0386
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.7062,
+          "retrieval_rank": 1,
+          "z_margin": 2.2403
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6907,
+          "retrieval_rank": 1,
+          "z_margin": 2.1614
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.553,
+          "retrieval_rank": 8,
+          "z_margin": 1.5257
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Dehya",
+      "slug": "106_mid_low_genshin_genshin_Dehya",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6284,
+          "retrieval_rank": 1,
+          "z_margin": 3.8374
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6137,
+          "retrieval_rank": 1,
+          "z_margin": 3.9984
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5775,
+          "retrieval_rank": 2,
+          "z_margin": 2.8009
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5032,
+          "retrieval_rank": 3,
+          "z_margin": 2.5607
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4958,
+          "retrieval_rank": 2,
+          "z_margin": 2.7533
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5345,
+          "retrieval_rank": 3,
+          "z_margin": 2.8953
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Elemental Being: Floating Hydro Fungus",
+      "slug": "107_mid_high_genshin_genshin_Elemental_Being_Floating_Hydro_Fungus",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4448,
+          "retrieval_rank": 4,
+          "z_margin": 2.3268
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4067,
+          "retrieval_rank": 27,
+          "z_margin": 0.8951
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4196,
+          "retrieval_rank": 11,
+          "z_margin": 1.4916
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4669,
+          "retrieval_rank": 12,
+          "z_margin": 1.2929
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4871,
+          "retrieval_rank": 17,
+          "z_margin": 1.1206
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4288,
+          "retrieval_rank": 18,
+          "z_margin": 1.1196
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Fischl",
+      "slug": "108_high_female_genshin_genshin_Fischl",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6232,
+          "retrieval_rank": 2,
+          "z_margin": 1.9048
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6075,
+          "retrieval_rank": 4,
+          "z_margin": 1.6294
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.3798,
+          "retrieval_rank": 40,
+          "z_margin": 0.4588
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4574,
+          "retrieval_rank": 13,
+          "z_margin": 1.1792
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4602,
+          "retrieval_rank": 16,
+          "z_margin": 1.0841
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4614,
+          "retrieval_rank": 22,
+          "z_margin": 0.9201
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Florian",
+      "slug": "109_low_male_genshin_genshin_Florian",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.4776,
+          "retrieval_rank": 2,
+          "z_margin": 3.0696
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.4924,
+          "retrieval_rank": 2,
+          "z_margin": 3.2394
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4688,
+          "retrieval_rank": 2,
+          "z_margin": 3.3195
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4948,
+          "retrieval_rank": 2,
+          "z_margin": 3.5063
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4674,
+          "retrieval_rank": 2,
+          "z_margin": 2.9697
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4905,
+          "retrieval_rank": 2,
+          "z_margin": 3.5678
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Idyia",
+      "slug": "110_high_female_genshin_genshin_Idyia",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5734,
+          "retrieval_rank": 6,
+          "z_margin": 1.6059
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6444,
+          "retrieval_rank": 2,
+          "z_margin": 1.9788
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4436,
+          "retrieval_rank": 22,
+          "z_margin": 0.9516
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5661,
+          "retrieval_rank": 13,
+          "z_margin": 1.301
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5462,
+          "retrieval_rank": 12,
+          "z_margin": 1.2759
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5461,
+          "retrieval_rank": 13,
+          "z_margin": 1.2068
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Mika",
+      "slug": "111_mid_high_genshin_genshin_Mika",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.5923,
+          "retrieval_rank": 1,
+          "z_margin": 4.035
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5196,
+          "retrieval_rank": 3,
+          "z_margin": 2.8332
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.4076,
+          "retrieval_rank": 5,
+          "z_margin": 2.1667
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.3733,
+          "retrieval_rank": 7,
+          "z_margin": 1.756
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.4115,
+          "retrieval_rank": 9,
+          "z_margin": 1.6711
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4684,
+          "retrieval_rank": 2,
+          "z_margin": 2.7829
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Noelle",
+      "slug": "112_high_female_genshin_genshin_Noelle",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7671,
+          "retrieval_rank": 1,
+          "z_margin": 2.6043
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6808,
+          "retrieval_rank": 1,
+          "z_margin": 2.0193
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5935,
+          "retrieval_rank": 1,
+          "z_margin": 1.8707
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5551,
+          "retrieval_rank": 4,
+          "z_margin": 1.6111
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5345,
+          "retrieval_rank": 4,
+          "z_margin": 1.548
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5184,
+          "retrieval_rank": 8,
+          "z_margin": 1.3777
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Teppei",
+      "slug": "113_mid_low_genshin_genshin_Teppei",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.692,
+          "retrieval_rank": 1,
+          "z_margin": 5.4876
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.5411,
+          "retrieval_rank": 2,
+          "z_margin": 3.1715
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5492,
+          "retrieval_rank": 2,
+          "z_margin": 3.1945
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.5857,
+          "retrieval_rank": 1,
+          "z_margin": 4.2821
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6025,
+          "retrieval_rank": 1,
+          "z_margin": 4.2172
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5862,
+          "retrieval_rank": 1,
+          "z_margin": 4.3984
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Yanfei",
+      "slug": "114_mid_low_genshin_genshin_Yanfei",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.6505,
+          "retrieval_rank": 1,
+          "z_margin": 3.7488
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6042,
+          "retrieval_rank": 1,
+          "z_margin": 2.6886
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5062,
+          "retrieval_rank": 2,
+          "z_margin": 2.4659
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.4573,
+          "retrieval_rank": 6,
+          "z_margin": 2.1347
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.5177,
+          "retrieval_rank": 5,
+          "z_margin": 2.4665
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.4753,
+          "retrieval_rank": 4,
+          "z_margin": 2.4367
+        }
+      }
+    },
+    {
+      "character": "genshin:genshin:Yoimiya",
+      "slug": "115_high_female_genshin_genshin_Yoimiya",
+      "scores": {
+        "native_1clip": {
+          "ecapa_to_real": 0.7159,
+          "retrieval_rank": 1,
+          "z_margin": 2.7705
+        },
+        "oracle_multiclip_k32": {
+          "ecapa_to_real": 0.6053,
+          "retrieval_rank": 2,
+          "z_margin": 2.2433
+        },
+        "zs_1clip_k8": {
+          "ecapa_to_real": 0.5102,
+          "retrieval_rank": 7,
+          "z_margin": 1.5477
+        },
+        "zs_1clip_k32": {
+          "ecapa_to_real": 0.6283,
+          "retrieval_rank": 2,
+          "z_margin": 2.2365
+        },
+        "zs_ttr_1clip_k32": {
+          "ecapa_to_real": 0.6193,
+          "retrieval_rank": 2,
+          "z_margin": 2.3481
+        },
+        "zs_3clip_k32": {
+          "ecapa_to_real": 0.5632,
+          "retrieval_rank": 2,
+          "z_margin": 2.0176
+        }
+      }
+    }
+  ]
+}

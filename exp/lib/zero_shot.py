@@ -722,25 +722,8 @@ class ProbeTVDRefiner:
 
             spk_mask_all = torch.ones((total_states, self.decoder.tokens), device=device, dtype=torch.bool)
             spk_mask_p = torch.ones((self.num_probes, self.decoder.tokens), device=device, dtype=torch.bool)
-            v0 = velocity(
-                self.teacher,
-                xt_all,
-                t_vec,
-                text_all,
-                tmask_all,
-                tok_f0.to(dtype).expand(total_states, -1, -1),
-                spk_mask_all,
-                lmask_all,
-            ).float()
-            d0 = duration_log_frames(
-                self.teacher,
-                self.probe_text_state,
-                self.probe_text_mask,
-                tok_f0.to(dtype).expand(self.num_probes, -1, -1),
-                spk_mask_p,
-                self.probe_dur_feats,
-            ).float()
-            best_obj = float((F.mse_loss(v0, v_target_all) + 0.05 * F.mse_loss(d0, d_target)).item())
+            # Step-0 objective is evaluated identically inside step_i == 0 (du == 0) to avoid a duplicate DiT pass.
+            best_obj = float("inf")
             best_state = {
                 "z_full": z_f0[0].detach().clone(),
                 "tokens_coarse": tok_c0[0].detach().clone(),
@@ -828,7 +811,7 @@ class ProbeTVDRefiner:
                     "z_full": z_f[0].detach().clone(),
                     "tokens_coarse": tok_c[0].detach().clone(),
                     "tokens_full": tok_f[0].detach().clone(),
-                    "best_step": step_i + 1,
+                    "best_step": step_i,
                 }
 
             l_c = concept_pair_alignment_loss(z_f[:, : self.decoder.macro_features], c_target, c_valid)

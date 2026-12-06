@@ -148,3 +148,45 @@ def test_antisymmetric_bipolar_head_deadzone_and_listwise_support_ce():
     assert torch.isfinite(ce) and ce.item() > 0.0
     (ce + s_bip.square().mean() + um_mix.square().mean()).backward()
     assert enc.ac_theta.grad is not None and enc.bipolar_eta.grad is not None
+
+
+def test_voice_code_serialization_and_bipolar_steering(tmp_path):
+    from exp.lib.palette_api import VoiceCode, compute_bipolar_unit_steps, steer_voice_code
+
+    decoder = FrozenPaletteDecoder(
+        dictionary=torch.randn(80, 32),
+        proj=torch.randn(8, 32, 64) * 0.1,
+        effective_bias=torch.randn(8, 64) * 0.65,
+        macro_features=16,
+        k_macro=4,
+        k_fine=8,
+        num_bipolar_pairs=4,
+    )
+    z_joint = torch.randn(32, 80)
+    steps = compute_bipolar_unit_steps(z_joint)
+    assert set(steps.keys()) == {"pitch", "brightness", "breathiness", "expressiveness"}
+    assert all(0.28 <= v <= 0.55 for v in steps.values())
+
+    z_base = torch.zeros(80)
+    z_base[0] = 0.3
+    z_base[3] = 0.2
+    z_base[20] = 0.4
+    tok_f = decoder.decode_sparse(z_base[None])[0]
+    tok_c = decoder.decode_sparse(torch.cat([z_base[:16], torch.zeros(64)])[None])[0]
+    vc = VoiceCode(z_full=z_base, tokens_coarse=tok_c, tokens_full=tok_f, mode="fast", elapsed_ms=3.2, num_clips=1)
+
+    steered = steer_voice_code(vc, decoder, steps, pitch=-1.5, brightness=+1.0, breathiness=+0.5)
+    assert abs(float(vc.z_full[0].item()) - 0.3) < 1e-6
+    assert float(vc.z_full[1].item()) == 0.0
+    for p in range(4):
+        assert not (steered.z_full[2 * p] > 0 and steered.z_full[2 * p + 1] > 0)
+    assert steered.steering["pitch"] == -1.5
+    assert steered.steering["brightness"] == 1.0
+
+    out = tmp_path / "voice.safetensors"
+    steered.save(out)
+    loaded = VoiceCode.load(out)
+    assert torch.allclose(loaded.z_full, steered.z_full)
+    assert torch.allclose(loaded.tokens_full, steered.tokens_full)
+    assert loaded.steering == steered.steering
+    assert loaded.mode == "fast"

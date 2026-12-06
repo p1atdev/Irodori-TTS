@@ -370,15 +370,31 @@ def evaluate_bipolar_axis(
 ) -> dict:
     """Evaluate a signed bipolar pair slider symmetrically across `alphas = (-2, -1, 0, +1, +2)`."""
     cases = []
-    rhos, span_deltas, d_pos1, d_neg1 = [], [], [], []
+    rhos, rhos_raw, span_deltas, d_pos1, d_neg1 = [], [], [], [], []
     leak_f0_1x, leak_bright_1x, leak_breath_1x, leak_expr_1x = [], [], [], []
+    raw_key_map = {
+        0: "pitch",
+        1: "raw_voiced_centroid_hz",
+        2: "raw_voiced_log_flatness",
+        3: "raw_f0_iqr_st",
+    }
 
     for a_i, char in enumerate(anchor_names):
         slug = char.split(":")[-1]
         z_base = anchor_z[a_i]
         renders = []
         vals: dict[float, dict[str, list[float]]] = {
-            a: {"f0_hz": [], "pitch": [], "voiced_brightness": [], "voiced_breathiness": [], "pitch_expressiveness": [], "voiced_ratio": []}
+            a: {
+                "f0_hz": [],
+                "pitch": [],
+                "voiced_brightness": [],
+                "voiced_breathiness": [],
+                "pitch_expressiveness": [],
+                "raw_voiced_centroid_hz": [],
+                "raw_voiced_log_flatness": [],
+                "raw_f0_iqr_st": [],
+                "voiced_ratio": [],
+            }
             for a in alphas
         }
 
@@ -412,6 +428,12 @@ def evaluate_bipolar_axis(
 
                     if math.isfinite(va["f0_hz"]):
                         vals[alpha]["f0_hz"].append(va["f0_hz"])
+                    if math.isfinite(va["voiced_centroid_hz"]):
+                        vals[alpha]["raw_voiced_centroid_hz"].append(float(va["voiced_centroid_hz"]))
+                    if math.isfinite(va["voiced_log_flatness"]):
+                        vals[alpha]["raw_voiced_log_flatness"].append(float(va["voiced_log_flatness"]))
+                    if math.isfinite(va["f0_iqr_st"]):
+                        vals[alpha]["raw_f0_iqr_st"].append(float(va["f0_iqr_st"]))
                     for k_i, cname in enumerate(CONCEPT_NAMES):
                         if math.isfinite(orth[k_i]):
                             vals[alpha][cname].append(float(orth[k_i]))
@@ -440,11 +462,22 @@ def evaluate_bipolar_axis(
                 "voiced_brightness": round(float(np.mean(vb["voiced_brightness"])), 1) if vb["voiced_brightness"] else None,
                 "voiced_breathiness": round(float(np.mean(vb["voiced_breathiness"])), 4) if vb["voiced_breathiness"] else None,
                 "pitch_expressiveness": round(float(np.mean(vb["pitch_expressiveness"])), 2) if vb["pitch_expressiveness"] else None,
+                "raw_voiced_centroid_hz": round(float(np.mean(vb["raw_voiced_centroid_hz"])), 1) if vb["raw_voiced_centroid_hz"] else None,
+                "raw_voiced_log_flatness": round(float(np.mean(vb["raw_voiced_log_flatness"])), 4) if vb["raw_voiced_log_flatness"] else None,
+                "raw_f0_iqr_st": round(float(np.mean(vb["raw_f0_iqr_st"])), 2) if vb["raw_f0_iqr_st"] else None,
                 "voiced_ratio": round(float(np.mean(vb["voiced_ratio"])), 3),
             }
 
         t_name = CONCEPT_NAMES[target_axis_idx]
+        raw_t_name = raw_key_map[target_axis_idx]
         series = [curve[f"{a:+.1f}"][t_name] for a in alphas]
+        raw_series = [curve[f"{a:+.1f}"][raw_t_name] for a in alphas]
+        if all(v is not None and math.isfinite(v) for v in raw_series):
+            rho_raw, _ = spearmanr(alphas, raw_series)
+            rho_raw = float(rho_raw) if np.isfinite(rho_raw) else 0.0
+            rhos_raw.append(rho_raw)
+        else:
+            rho_raw = None
         if all(v is not None and math.isfinite(v) for v in series):
             rho, _ = spearmanr(alphas, series)
             rho = float(rho) if np.isfinite(rho) else 0.0
@@ -484,6 +517,7 @@ def evaluate_bipolar_axis(
                 "character": char,
                 "base_signed_s": round(float(z_base[pos_idx].item() - z_base[neg_idx].item()), 4),
                 "spearman_full": round(rho, 4) if rho is not None else None,
+                "spearman_raw": round(rho_raw, 4) if rho_raw is not None else None,
                 "span_neg2_to_pos2": round(span, 3) if span is not None else None,
                 "delta_0_to_pos1": round(dp1, 3) if dp1 is not None else None,
                 "delta_0_to_neg1": round(dn1, 3) if dn1 is not None else None,
@@ -506,6 +540,7 @@ def evaluate_bipolar_axis(
         "target_concept": CONCEPT_NAMES[target_axis_idx],
         "unit": unit_map[target_axis_idx],
         "mean_spearman_full": round(float(np.mean(rhos)), 4) if rhos else None,
+        "mean_spearman_raw": round(float(np.mean(rhos_raw)), 4) if rhos_raw else None,
         "mean_span_neg2_to_pos2": round(float(np.mean(span_deltas)), 3) if span_deltas else None,
         "mean_delta_0_to_pos1": round(float(np.mean(d_pos1)), 3) if d_pos1 else None,
         "mean_delta_0_to_neg1": round(float(np.mean(d_neg1)), 3) if d_neg1 else None,

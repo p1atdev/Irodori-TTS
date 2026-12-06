@@ -98,6 +98,9 @@ def score_synthesis_eval(
     gallery_mat = torch.stack(gallery_vecs, dim=0)  # (G, D)
     top1_hits: dict[str, int] = {c: 0 for c in cond_names}
     top5_hits: dict[str, int] = {c: 0 for c in cond_names}
+    top10_hits: dict[str, int] = {c: 0 for c in cond_names}
+    agg_ranks: dict[str, list[int]] = {c: [] for c in cond_names}
+    agg_zmarg: dict[str, list[float]] = {c: [] for c in cond_names}
 
     for case in data["cases"]:
         g_idx = char_to_gidx[case["character"]]
@@ -110,12 +113,26 @@ def score_synthesis_eval(
             sims = gallery_mat @ emb
             c_real = float(sims[g_idx].item())
             rank = int((sims > c_real).sum().item()) + 1
+            dist_mask = torch.ones(sims.shape[0], dtype=torch.bool)
+            dist_mask[g_idx] = False
+            dist_sims = sims[dist_mask]
+            dist_mu = float(dist_sims.mean().item())
+            dist_sd = max(float(dist_sims.std(unbiased=False).item()), 1e-6)
+            z_margin = (c_real - dist_mu) / dist_sd
             if rank == 1:
                 top1_hits[cond] += 1
             if rank <= 5:
                 top5_hits[cond] += 1
+            if rank <= 10:
+                top10_hits[cond] += 1
             agg_real[cond].append(c_real)
-            entry = {"ecapa_to_real": round(c_real, 4), "retrieval_rank": rank}
+            agg_ranks[cond].append(rank)
+            agg_zmarg[cond].append(z_margin)
+            entry = {
+                "ecapa_to_real": round(c_real, 4),
+                "retrieval_rank": rank,
+                "z_margin": round(z_margin, 4),
+            }
             if dense_emb is not None:
                 c_dense = float(torch.dot(emb, dense_emb).item())
                 agg_dense[cond].append(c_dense)
@@ -126,10 +143,18 @@ def score_synthesis_eval(
     n = len(data["cases"])
     mean_ecapa = {}
     for cond in cond_names:
+        s_real = sorted(agg_real[cond])
+        s_rank = sorted(agg_ranks[cond])
+        med_real = s_real[n // 2] if n % 2 == 1 else 0.5 * (s_real[n // 2 - 1] + s_real[n // 2])
+        med_rank = s_rank[n // 2] if n % 2 == 1 else 0.5 * (s_rank[n // 2 - 1] + s_rank[n // 2])
         summary_row = {
             "ecapa_to_real": round(sum(agg_real[cond]) / n, 4),
+            "ecapa_median": round(med_real, 4),
             "top1_accuracy": round(top1_hits[cond] / n, 4),
             "top5_accuracy": round(top5_hits[cond] / n, 4),
+            "top10_accuracy": round(top10_hits[cond] / n, 4),
+            "median_rank": round(med_rank, 1),
+            "mean_z_margin": round(sum(agg_zmarg[cond]) / n, 4),
         }
         if dense_key is not None:
             summary_row["ecapa_to_dense"] = round(sum(agg_dense[cond]) / n, 4)

@@ -1,0 +1,24 @@
+{
+  "name": "011_final_test_eval_and_palette_api",
+  "seed": 20261207,
+  "ssd_test_cache_dir": "/home/plat/.cache/irodori-palette/exp011_test_cache",
+  "dictionary_exp": "008_fullscale_disentangled_dictionary",
+  "encoder_exp": "010_calibrated_zero_shot_and_ttr",
+  "locked_protocol": {
+    "split": "test",
+    "zero_post_unseal_tuning": true,
+    "gallery_clips_per_char": 3,
+    "gallery_target_duration_s": 5.0,
+    "primary_clip_target_duration_s": 5.0,
+    "multiclip_count": 3,
+    "bootstrap_resamples": 2000,
+    "steering_anchors_per_band": 1
+  },
+  "synthesis": {
+    "text": "今日はよく晴れていますね。準備ができたら、一緒に出かけましょう。",
+    "seed": 42,
+    "steps": 32,
+    "cfg_scale": 3.0,
+    "max_seconds": 12.0
+  }
+}
