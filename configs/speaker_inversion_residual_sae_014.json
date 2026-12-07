@@ -1,0 +1,63 @@
+{
+  "name": "014_speaker_inversion_residual",
+  "stage": "speaker_inversion_residual_distill",
+  "input": {
+    "run": "outputs/speaker_inversion/007_full_1160_2000_20261106",
+    "bank": "best.bank.safetensors",
+    "bank_sha256": "9efa52a6da20ddf83459461e784d450ba4b1bddb4b851cb95ce2e5999275d088",
+    "tensor_key": "embeddings",
+    "split_manifests": {
+      "train": "exports/best/sae_train.jsonl",
+      "validation": "exports/best/sae_validation.jsonl",
+      "test": "exports/best/sae_test.jsonl"
+    },
+    "sample_unit": "character",
+    "center": "fixed_train_mean_of_per_character_token_residuals",
+    "scale": "none",
+    "dataset": "data/speaker_inversion/dataset_v1"
+  },
+  "model": {
+    "num_tokens": 8,
+    "dim": 768,
+    "features": 1024,
+    "k": 32,
+    "topk_scope": "global_per_character",
+    "activation": "relu",
+    "decoder_row_norm": "unit_l2",
+    "encoder_decoder_tied": false,
+    "preserve_token_mean": true
+  },
+  "train": {
+    "seed": 20261107,
+    "precision": "fp32",
+    "objective": "embedding_mse_plus_teacher_velocity_mse",
+    "auxk_weight": 0.0,
+    "optimizer": "RAdamScheduleFree",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "sampling": "shuffle_characters_without_replacement_per_epoch",
+    "max_steps": 2000,
+    "eval_every_steps": 200,
+    "selection_metric": "validation/teacher_mse",
+    "wandb_project": "irodori-palette",
+    "wandb_step_metric": "step",
+    "velocity_weight": 4.0,
+    "velocity_batch_size": 8,
+    "log_every_steps": 25
+  },
+  "evaluation": {
+    "selection_utterance_split": "validation",
+    "selection_utterances_per_character": 1,
+    "final_utterance_split": "test",
+    "baselines": [
+      "original_embedding",
+      "matched_residual_embedding_mse_only",
+      "prior_full_embedding_distilled",
+      "original_mean_with_fixed_train_residual",
+      "original_residual_with_prior_mean"
+    ],
+    "prior_checkpoint": "outputs/speaker_inversion/011_sae_velocity_distill/best.safetensors",
+    "prior_sha256": "fe5ef97022a84d3d9b655cf4d80fc353e41de1165ea3cddd68f5069b28cb3d67"
+  }
+}

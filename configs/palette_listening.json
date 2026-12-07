@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "steps": 32,
+  "cfg_scale": 3.0,
+  "max_seconds": 20,
+  "texts": [
+    "今日は少し早く着いたので、ここで待っていました。準備ができたら、一緒に出かけましょう。",
+    "えっ、本当にこれを私に？ありがとう。こんなにうれしい知らせが届くなんて、思ってもみませんでした。"
+  ],
+  "characters": [
+    {"sample_id": "eroge_v2_468394bf92a05541", "label": "eroge_v2 / キャラ02ec11986d545125"},
+    {"sample_id": "arknights_208340e18c13c4df", "label": "Arknights / char_003_kalts"},
+    {"sample_id": "fgo_44fd4249465ea6a4", "label": "FGO / エミヤ〔アサシン〕"},
+    {"sample_id": "genshin_21d2e1f6ce751958", "label": "Genshin / Chiori"}
+  ]
+}

@@ -1,0 +1,27 @@
+stage: resampler
+model:
+  dim: 768
+  num_tokens: 4
+  depth: 2
+  heads: 12
+train:
+  seed: 20261106
+  precision: bf16
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  learning_rate: 0.0001
+  weight_decay: 0.0
+  max_steps: 20000
+  gradient_clip: 1.0
+  duration_weight: 0.1
+  summary_weight: 0.1
+  gradient_checkpointing: false
+  eval_every: 100
+  save_every: 1000
+  save_best: true
+  best_metric: loss
+  eval_batches: 4
+  log_every: 10
+  wandb: true
+  wandb_project: irodori-palette
+  wandb_name: 003_resampler_4tokens

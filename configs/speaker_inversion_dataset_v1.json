@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "seed": 20261106,
+  "target_characters": 1200,
+  "minimum_characters": 1000,
+  "minimum_clips": 20,
+  "maximum_clips": 50,
+  "candidate_clips_per_character": 60,
+  "backup_characters_per_source": 20,
+  "preferred_characters": {"eroge_v2": 600, "arknights": 200, "fgo": 200, "genshin": 200},
+  "metadata_shards": {"eroge_v2": 64, "genshin": 32},
+  "min_seconds": 2.0,
+  "max_seconds": 20.0,
+  "minimum_rms": 0.00001,
+  "maximum_peak_exclusive": 0.999999,
+  "utterance_split_ratios": [0.8, 0.1, 0.1],
+  "sae_character_split_ratios": [0.8, 0.1, 0.1],
+  "speaker_tokens": 8,
+  "future_sae": {"features": 512, "k": 8},
+  "caption_policy": "Preserve supplied captions; use Japanese scene titles for Arknights; otherwise leave absent. Do not infer emotion labels."
+}

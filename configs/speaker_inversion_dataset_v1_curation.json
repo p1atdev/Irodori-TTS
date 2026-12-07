@@ -1,0 +1,14 @@
+{
+  "character_aliases": {
+    "genshin:genshin:Cloud Retainer": "genshin:genshin:Xianyun"
+  },
+  "alias_evidence": {
+    "genshin:genshin:Cloud Retainer": "https://www.hoyoverse.com/en-us/news/122237"
+  },
+  "exclude_characters": {
+    "genshin:genshin:#{REALNAME[ID(1)|HOSTONLY(true)]}": "Unresolved player-name template; not a stable character identity.",
+    "fgo:fgo:ジェームズ・モリアーティ": "The existing Japanese-name merge contains two different voice actors (土师孝也 and 伊东健人); exclude this mixed voice group from the one-embedding pilot dataset."
+  },
+  "exclude_text_characters": ["{", "}", "<", ">"],
+  "text_exclusion_reason": "Unresolved game placeholders, markup or malformed transcript. Do not guess the spoken replacement."
+}

@@ -1937,7 +1937,9 @@ class TextToLatentRFDiT(nn.Module):
                 query_len=x.shape[1],
                 attention_dtype=x.dtype,
             )
-        use_checkpoint = self.gradient_checkpointing and self.training and context_kv_cache is None
+        # Frozen Palette teachers stay in eval mode, but the student conditioning
+        # still needs gradients through the DiT. Teacher no_grad passes skip this.
+        use_checkpoint = self.gradient_checkpointing and torch.is_grad_enabled() and context_kv_cache is None
         store_every = max(0, int(self.gradient_checkpointing_store_every))
         for i, block in enumerate(self.blocks):
             context_kv = context_kv_cache[i] if context_kv_cache is not None else None

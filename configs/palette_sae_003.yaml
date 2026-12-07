@@ -1,0 +1,32 @@
+stage: sae
+model:
+  dim: 768
+  num_tokens: 4
+  features: 8192
+  k: 16
+train:
+  seed: 20261106
+  precision: bf16
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  learning_rate: 0.0002
+  weight_decay: 0.0
+  max_steps: 5000
+  gradient_clip: 1.0
+  duration_weight: 0.1
+  summary_weight: 0.1
+  # True FM: x_t=(1-t)*pseudo_x0+t*noise, target velocity=noise-pseudo_x0.
+  fm_weight: 1.0
+  auxk_weight: 0.03125
+  auxk_k: 512
+  auxk_dead_after_samples: 1920
+  gradient_checkpointing: false
+  eval_every: 100
+  save_every: 1000
+  save_best: true
+  best_metric: loss
+  eval_batches: 16
+  log_every: 10
+  wandb: true
+  wandb_project: irodori-palette
+  wandb_name: 003_sae_8192_k16_fm

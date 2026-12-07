@@ -1,0 +1,41 @@
+{
+  "name": "006_16char_2000",
+  "seed": 20261106,
+  "tokens": 8,
+  "speaker_dim": 768,
+  "init_std": 0.02,
+  "learning_rate": 0.01,
+  "weight_decay": 0.0,
+  "characters_per_batch": 4,
+  "utterances_per_character": 2,
+  "updates_per_character": 2000,
+  "gradient_clip": 1.0,
+  "duration_weight": 0.1,
+  "duration_huber_delta": 0.1,
+  "precision": "bf16",
+  "deterministic": true,
+  "gradient_checkpointing": false,
+  "tensor_cache_mib": 512,
+  "eval_every_updates": 100,
+  "eval_batch_size": 8,
+  "eval_timesteps": [
+    0.15,
+    0.35,
+    0.65,
+    0.85
+  ],
+  "save_every_steps": 400,
+  "log_every_steps": 50,
+  "wandb_project": "irodori-palette",
+  "future_sae": {
+    "features": 512,
+    "k": 8
+  },
+  "snapshot_updates": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+  ]
+}

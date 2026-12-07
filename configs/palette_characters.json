@@ -1,0 +1,13 @@
+{
+  "aliases": {
+    "genshin": {
+      "The Knave": "Arlecchino",
+      "Scaramouche": "Wanderer",
+      "The Balladeer": "Wanderer",
+      "Tartaglia": "Childe"
+    }
+  },
+  "exclude_labels": {
+    "genshin": ["", "Unknown", "unknown", "???", "?", "Traveler", "Traveller", "Bandit", "Man", "Woman", "Child", "Boy", "Girl", "Guard", "Soldier", "Villager", "Merchant", "Adventurer", "Treasure Hoarder", "Fatui", "Narrator", "Everyone", "All", "Crowd", "Male Voice", "Female Voice", "Mysterious Voice", "Abyss Herald", "Agent", "Mercantile Believer", "Scornful Audience Member", "Shrine Maiden", "Toy Guard"]
+  }
+}

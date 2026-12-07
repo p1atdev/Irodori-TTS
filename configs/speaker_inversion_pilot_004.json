@@ -1,0 +1,31 @@
+{
+  "name": "004_amiya_8tokens",
+  "source": "deepghs/arknights_voices_jp",
+  "source_revision": "d534a29504354d9c5abddf7e8f60059b79922ffd",
+  "metadata": "data/palette/dataset/metadata/arknights/table.parquet",
+  "character_id": "char_002_amiya",
+  "character_name": "アーミヤ（アークナイツ）",
+  "min_seconds": 2,
+  "max_seconds": 20,
+  "validation_clips": 4,
+  "test_clips": 4,
+  "caption_policy": "source_voice_title",
+  "seed": 20261106,
+  "tokens": 8,
+  "init_std": 0.02,
+  "learning_rate": 0.01,
+  "batch_size": 8,
+  "steps": 500,
+  "eval_every": 100,
+  "duration_weight": 0.1,
+  "duration_huber_delta": 0.1,
+  "gradient_clip": 1.0,
+  "wandb_project": "irodori-palette",
+  "generation_steps": 32,
+  "cfg_scale": 3.0,
+  "novel_texts": [
+    "ドクター、今日はよく晴れていますね。少しだけ外を歩いてみませんか？",
+    "準備ができたら出発しましょう。みなさんの帰りを、ここで待っています。"
+  ],
+  "future_sae": {"features": 512, "k": 8}
+}

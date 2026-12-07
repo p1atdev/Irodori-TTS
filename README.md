@@ -1,5 +1,9 @@
 # Irodori-TTS
 
+Palette の参照音声データ準備、SSDキャッシュ、Resampler／SAE学習の手順は [docs/palette.md](docs/palette.md) を参照してください。
+
+SAE特徴の可視化・強度編集・音声生成には `UV_CACHE_DIR="$PWD/.cache/uv" uv run --no-sync python gradio_app_palette.py` を使います。起動先は http://127.0.0.1:7862 。[操作方法](docs/palette.md#sae特徴編集webui)も参照してください。
+
 [![Model](https://img.shields.io/badge/Model-HuggingFace-yellow)](https://huggingface.co/Aratako/Irodori-TTS-v4.1-Small)
 [![Demo](https://img.shields.io/badge/Demo-HuggingFace%20Space-blue)](https://huggingface.co/spaces/Aratako/Irodori-TTS-v4.1-Small-Demo)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)

@@ -1,0 +1,25 @@
+stage: sae
+model:
+  dim: 768
+  num_tokens: 8
+  features: 16384
+  k: 64
+train:
+  seed: 20261106
+  precision: bf16
+  batch_size: 16
+  gradient_accumulation_steps: 1
+  learning_rate: 0.0002
+  weight_decay: 0.0
+  max_steps: 5000
+  gradient_clip: 1.0
+  duration_weight: 0.1
+  summary_weight: 0.1
+  gradient_checkpointing: false
+  eval_every: 100
+  save_every: 1000
+  eval_batches: 16
+  log_every: 10
+  wandb: true
+  wandb_project: irodori-palette
+  wandb_name: 001_sae
