@@ -1,0 +1,1763 @@
+{
+  "experiment": "003_refined_bottleneck_and_knn_mixup_flow",
+  "best_prior": "P2_gmm_t1.0",
+  "pareto_scoring": {
+    "P2_gmm_t1.0": {
+      "utt_gap": 0.436,
+      "proto1": 0.9844,
+      "min_band": 0.1875,
+      "fail": 0.0,
+      "top1_ecapa_mean": 0.3663,
+      "top1_ecapa_max": 0.6403,
+      "nov_penalty": 0.0,
+      "pareto_score": 0.6821
+    },
+    "P3a_flow_smooth020_t1.0": {
+      "utt_gap": 0.4306,
+      "proto1": 0.9688,
+      "min_band": 0.125,
+      "fail": 0.0,
+      "top1_ecapa_mean": 0.6997,
+      "top1_ecapa_max": 0.8516,
+      "nov_penalty": 0.3954,
+      "pareto_score": 0.2774
+    },
+    "P3b_flow_smooth050_t1.0": {
+      "utt_gap": 0.4026,
+      "proto1": 0.9844,
+      "min_band": 0.125,
+      "fail": 0.0,
+      "top1_ecapa_mean": 0.5394,
+      "top1_ecapa_max": 0.8409,
+      "nov_penalty": 0.1496,
+      "pareto_score": 0.4992
+    },
+    "P3c_knn_mixup_flow_t0.9": {
+      "utt_gap": 0.4428,
+      "proto1": 1.0,
+      "min_band": 0.1875,
+      "fail": 0.0,
+      "top1_ecapa_mean": 0.6359,
+      "top1_ecapa_max": 0.8298,
+      "nov_penalty": 0.2888,
+      "pareto_score": 0.4041
+    },
+    "P3c_knn_mixup_flow_t1.0": {
+      "utt_gap": 0.4371,
+      "proto1": 0.9844,
+      "min_band": 0.1875,
+      "fail": 0.0,
+      "top1_ecapa_mean": 0.6609,
+      "top1_ecapa_max": 0.8179,
+      "nov_penalty": 0.3203,
+      "pareto_score": 0.3629
+    }
+  },
+  "adapter_sizes_mb": {
+    "decoder_only_mb": 98.336,
+    "decoder_and_codes_mb": 98.602,
+    "priors_mb": {
+      "P2_gmm_t1.0": 0.013,
+      "P3a_flow_smooth020_t1.0": 12.256,
+      "P3b_flow_smooth050_t1.0": 3.535,
+      "P3c_knn_mixup_flow_t0.9": 3.535,
+      "P3c_knn_mixup_flow_t1.0": 3.535
+    },
+    "best_prior_mb": 0.013,
+    "inference_total_mb": 98.349
+  },
+  "recon_chars": [
+    {
+      "char_idx": 779,
+      "character_group": "fgo:fgo:坂田金時",
+      "slug": "fgo__fgo__坂田金時",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 135.06
+    },
+    {
+      "char_idx": 871,
+      "character_group": "genshin:genshin:Kamisato Ayato",
+      "slug": "genshin__genshin__Kamisato Ayato",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 137.62
+    },
+    {
+      "char_idx": 33,
+      "character_group": "arknights:arknights:char_009_12fce",
+      "slug": "arknights__arknights__char_009_12fce",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 99.5
+    },
+    {
+      "char_idx": 165,
+      "character_group": "arknights:arknights:thorns",
+      "slug": "arknights__arknights__thorns",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 135.76
+    },
+    {
+      "char_idx": 915,
+      "character_group": "genshin:genshin:Wanderer",
+      "slug": "genshin__genshin__Wanderer",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 204.74
+    },
+    {
+      "char_idx": 163,
+      "character_group": "arknights:arknights:takila",
+      "slug": "arknights__arknights__takila",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 196.53
+    },
+    {
+      "char_idx": 841,
+      "character_group": "genshin:genshin:Childe",
+      "slug": "genshin__genshin__Childe",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 195.58
+    },
+    {
+      "char_idx": 750,
+      "character_group": "fgo:fgo:マーリン",
+      "slug": "fgo__fgo__マーリン",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 171.22
+    },
+    {
+      "char_idx": 66,
+      "character_group": "arknights:arknights:greyy",
+      "slug": "arknights__arknights__greyy",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 262.49
+    },
+    {
+      "char_idx": 242,
+      "character_group": "eroge_v2:1ea0487f532def0e:fc91195b99e734e1",
+      "slug": "eroge_v2__1ea0487f532def0e__fc91195b99e734e1",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 256.56
+    },
+    {
+      "char_idx": 314,
+      "character_group": "eroge_v2:4876dfcda25470a4:c878e8aed3ca3010",
+      "slug": "eroge_v2__4876dfcda25470a4__c878e8aed3ca3010",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 273.81
+    },
+    {
+      "char_idx": 237,
+      "character_group": "eroge_v2:1ea0487f532def0e:e9971561c9d6effe",
+      "slug": "eroge_v2__1ea0487f532def0e__e9971561c9d6effe",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 269.48
+    },
+    {
+      "char_idx": 497,
+      "character_group": "eroge_v2:bd37d986b3cc90dd:299b0800797bad95",
+      "slug": "eroge_v2__bd37d986b3cc90dd__299b0800797bad95",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 367.04
+    },
+    {
+      "char_idx": 620,
+      "character_group": "eroge_v2:fddac1cea440db46:569208004a74cf8a",
+      "slug": "eroge_v2__fddac1cea440db46__569208004a74cf8a",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 418.06
+    },
+    {
+      "char_idx": 637,
+      "character_group": "eroge_v2:fddac1cea440db46:cc772f130d281c65",
+      "slug": "eroge_v2__fddac1cea440db46__cc772f130d281c65",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 304.85
+    },
+    {
+      "char_idx": 541,
+      "character_group": "eroge_v2:d0beff0f0b90ccba:9738321258f80f06",
+      "slug": "eroge_v2__d0beff0f0b90ccba__9738321258f80f06",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 349.24
+    }
+  ],
+  "conditions": {
+    "stage1_train_recon": {
+      "condition": "stage1_train_recon",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.844,
+        "mean_sec_per_char": 0.1791,
+        "mean_voiced_fraction": 0.7504
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 208.0,
+        "f0_iqr_hz": 129.8,
+        "f0_min_hz": 105.4,
+        "f0_max_hz": 391.2,
+        "f0_band_ratios": {
+          "<160Hz": 0.3125,
+          "160-220Hz": 0.25,
+          "220-280Hz": 0.125,
+          ">280Hz": 0.3125
+        },
+        "per_seed_f0_hz": [
+          152.1,
+          148.9,
+          105.4,
+          116.5,
+          199.1,
+          198.9,
+          172.2,
+          154.7,
+          294.0,
+          216.9,
+          280.5,
+          347.9,
+          263.0,
+          346.1,
+          240.1,
+          391.2
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9506,
+        "same_seed_cos_std": 0.0292,
+        "same_seed_cos_min": 0.8168,
+        "cross_utt_cos_mean": 0.8583,
+        "cross_utt_diff_text_cos_mean": 0.8557,
+        "utt_consistency_diversity_gap": 0.0949,
+        "cross_seed_cos_mean": 0.8915,
+        "cross_seed_proto_cos_mean": 0.8915,
+        "cross_seed_cos_max": 0.9559,
+        "cross_seed_cos_p95": 0.9424,
+        "cross_seed_nn_cos_mean": 0.9425,
+        "consistency_diversity_gap": 0.0591,
+        "retrieval_seed_proto_top1": 0.9688,
+        "retrieval_seed_proto_top3": 0.9844,
+        "retrieval_utt_top1": 0.9844,
+        "retrieval_utt_top3": 1.0
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.6211,
+        "same_seed_cos_std": 0.1439,
+        "same_seed_cos_min": 0.275,
+        "cross_utt_cos_mean": 0.2248,
+        "cross_utt_diff_text_cos_mean": 0.2138,
+        "utt_consistency_diversity_gap": 0.4073,
+        "cross_seed_cos_mean": 0.3137,
+        "cross_seed_proto_cos_mean": 0.3137,
+        "cross_seed_cos_max": 0.7247,
+        "cross_seed_cos_p95": 0.6221,
+        "cross_seed_nn_cos_mean": 0.6051,
+        "consistency_diversity_gap": 0.3074,
+        "retrieval_seed_proto_top1": 0.9688,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.8594,
+        "retrieval_utt_top3": 0.9688
+      },
+      "ecapa_error": null
+    },
+    "P2_gmm_t1.0": {
+      "condition": "P2_gmm_t1.0",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.829,
+        "mean_sec_per_char": 0.1788,
+        "mean_voiced_fraction": 0.7558
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 224.2,
+        "f0_iqr_hz": 94.8,
+        "f0_min_hz": 108.6,
+        "f0_max_hz": 329.1,
+        "f0_band_ratios": {
+          "<160Hz": 0.25,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.375,
+          ">280Hz": 0.1875
+        },
+        "per_seed_f0_hz": [
+          127.2,
+          121.4,
+          234.4,
+          181.4,
+          329.1,
+          231.5,
+          225.3,
+          223.2,
+          289.2,
+          182.5,
+          275.1,
+          160.3,
+          300.4,
+          238.6,
+          108.6,
+          130.6
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9557,
+        "same_seed_cos_std": 0.0174,
+        "same_seed_cos_min": 0.8946,
+        "cross_utt_cos_mean": 0.8735,
+        "cross_utt_diff_text_cos_mean": 0.8709,
+        "utt_consistency_diversity_gap": 0.0848,
+        "cross_seed_cos_mean": 0.9035,
+        "cross_seed_proto_cos_mean": 0.9035,
+        "cross_seed_cos_max": 0.9844,
+        "cross_seed_cos_p95": 0.9585,
+        "cross_seed_nn_cos_mean": 0.9582,
+        "consistency_diversity_gap": 0.0522,
+        "retrieval_seed_proto_top1": 1.0,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.9219,
+        "retrieval_utt_top3": 1.0
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.6639,
+        "same_seed_cos_std": 0.1229,
+        "same_seed_cos_min": 0.3669,
+        "cross_utt_cos_mean": 0.2369,
+        "cross_utt_diff_text_cos_mean": 0.2279,
+        "utt_consistency_diversity_gap": 0.436,
+        "cross_seed_cos_mean": 0.3177,
+        "cross_seed_proto_cos_mean": 0.3177,
+        "cross_seed_cos_max": 0.7369,
+        "cross_seed_cos_p95": 0.6035,
+        "cross_seed_nn_cos_mean": 0.6288,
+        "consistency_diversity_gap": 0.3462,
+        "retrieval_seed_proto_top1": 0.9844,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.9375,
+        "retrieval_utt_top3": 0.9844
+      },
+      "ecapa_error": null
+    },
+    "P3a_flow_smooth020_t1.0": {
+      "condition": "P3a_flow_smooth020_t1.0",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.631,
+        "mean_sec_per_char": 0.1723,
+        "mean_voiced_fraction": 0.745
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 176.1,
+        "f0_iqr_hz": 97.8,
+        "f0_min_hz": 120.0,
+        "f0_max_hz": 349.1,
+        "f0_band_ratios": {
+          "<160Hz": 0.3125,
+          "160-220Hz": 0.375,
+          "220-280Hz": 0.125,
+          ">280Hz": 0.1875
+        },
+        "per_seed_f0_hz": [
+          143.9,
+          135.7,
+          177.6,
+          174.3,
+          244.4,
+          143.0,
+          120.0,
+          165.8,
+          240.5,
+          301.7,
+          217.1,
+          311.2,
+          349.1,
+          201.8,
+          174.6,
+          131.5
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9561,
+        "same_seed_cos_std": 0.0148,
+        "same_seed_cos_min": 0.915,
+        "cross_utt_cos_mean": 0.8601,
+        "cross_utt_diff_text_cos_mean": 0.8572,
+        "utt_consistency_diversity_gap": 0.0989,
+        "cross_seed_cos_mean": 0.8894,
+        "cross_seed_proto_cos_mean": 0.8894,
+        "cross_seed_cos_max": 0.9611,
+        "cross_seed_cos_p95": 0.9378,
+        "cross_seed_nn_cos_mean": 0.9411,
+        "consistency_diversity_gap": 0.0668,
+        "retrieval_seed_proto_top1": 1.0,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 1.0,
+        "retrieval_utt_top3": 1.0
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.6364,
+        "same_seed_cos_std": 0.1445,
+        "same_seed_cos_min": 0.2109,
+        "cross_utt_cos_mean": 0.2166,
+        "cross_utt_diff_text_cos_mean": 0.2058,
+        "utt_consistency_diversity_gap": 0.4306,
+        "cross_seed_cos_mean": 0.298,
+        "cross_seed_proto_cos_mean": 0.298,
+        "cross_seed_cos_max": 0.6544,
+        "cross_seed_cos_p95": 0.5271,
+        "cross_seed_nn_cos_mean": 0.5513,
+        "consistency_diversity_gap": 0.3384,
+        "retrieval_seed_proto_top1": 0.9688,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.9531,
+        "retrieval_utt_top3": 0.9844
+      },
+      "ecapa_error": null
+    },
+    "P3b_flow_smooth050_t1.0": {
+      "condition": "P3b_flow_smooth050_t1.0",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.707,
+        "mean_sec_per_char": 0.1749,
+        "mean_voiced_fraction": 0.7407
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 216.9,
+        "f0_iqr_hz": 85.8,
+        "f0_min_hz": 121.4,
+        "f0_max_hz": 350.1,
+        "f0_band_ratios": {
+          "<160Hz": 0.25,
+          "160-220Hz": 0.25,
+          "220-280Hz": 0.375,
+          ">280Hz": 0.125
+        },
+        "per_seed_f0_hz": [
+          140.9,
+          259.1,
+          134.3,
+          197.5,
+          261.3,
+          145.6,
+          121.4,
+          183.3,
+          210.4,
+          350.1,
+          223.3,
+          300.5,
+          241.8,
+          237.6,
+          275.6,
+          210.0
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9525,
+        "same_seed_cos_std": 0.0155,
+        "same_seed_cos_min": 0.9094,
+        "cross_utt_cos_mean": 0.8671,
+        "cross_utt_diff_text_cos_mean": 0.8641,
+        "utt_consistency_diversity_gap": 0.0883,
+        "cross_seed_cos_mean": 0.8991,
+        "cross_seed_proto_cos_mean": 0.8991,
+        "cross_seed_cos_max": 0.9608,
+        "cross_seed_cos_p95": 0.952,
+        "cross_seed_nn_cos_mean": 0.9463,
+        "consistency_diversity_gap": 0.0534,
+        "retrieval_seed_proto_top1": 1.0,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 1.0,
+        "retrieval_utt_top3": 1.0
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.6154,
+        "same_seed_cos_std": 0.1337,
+        "same_seed_cos_min": 0.2881,
+        "cross_utt_cos_mean": 0.2267,
+        "cross_utt_diff_text_cos_mean": 0.2128,
+        "utt_consistency_diversity_gap": 0.4026,
+        "cross_seed_cos_mean": 0.3201,
+        "cross_seed_proto_cos_mean": 0.3201,
+        "cross_seed_cos_max": 0.6743,
+        "cross_seed_cos_p95": 0.5957,
+        "cross_seed_nn_cos_mean": 0.5896,
+        "consistency_diversity_gap": 0.2953,
+        "retrieval_seed_proto_top1": 0.9844,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.9531,
+        "retrieval_utt_top3": 1.0
+      },
+      "ecapa_error": null
+    },
+    "P3c_knn_mixup_flow_t0.9": {
+      "condition": "P3c_knn_mixup_flow_t0.9",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.735,
+        "mean_sec_per_char": 0.1758,
+        "mean_voiced_fraction": 0.7422
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 209.6,
+        "f0_iqr_hz": 144.0,
+        "f0_min_hz": 104.1,
+        "f0_max_hz": 387.0,
+        "f0_band_ratios": {
+          "<160Hz": 0.3125,
+          "160-220Hz": 0.25,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.25
+        },
+        "per_seed_f0_hz": [
+          144.5,
+          301.2,
+          170.6,
+          104.1,
+          245.0,
+          120.8,
+          107.7,
+          172.5,
+          233.7,
+          387.0,
+          218.4,
+          301.9,
+          368.6,
+          200.8,
+          279.6,
+          130.5
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9487,
+        "same_seed_cos_std": 0.0269,
+        "same_seed_cos_min": 0.8463,
+        "cross_utt_cos_mean": 0.8632,
+        "cross_utt_diff_text_cos_mean": 0.8607,
+        "utt_consistency_diversity_gap": 0.088,
+        "cross_seed_cos_mean": 0.8978,
+        "cross_seed_proto_cos_mean": 0.8978,
+        "cross_seed_cos_max": 0.9674,
+        "cross_seed_cos_p95": 0.9546,
+        "cross_seed_nn_cos_mean": 0.9544,
+        "consistency_diversity_gap": 0.0509,
+        "retrieval_seed_proto_top1": 0.9688,
+        "retrieval_seed_proto_top3": 0.9844,
+        "retrieval_utt_top1": 0.9531,
+        "retrieval_utt_top3": 0.9688
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.6557,
+        "same_seed_cos_std": 0.1395,
+        "same_seed_cos_min": 0.2358,
+        "cross_utt_cos_mean": 0.2211,
+        "cross_utt_diff_text_cos_mean": 0.2129,
+        "utt_consistency_diversity_gap": 0.4428,
+        "cross_seed_cos_mean": 0.2991,
+        "cross_seed_proto_cos_mean": 0.2991,
+        "cross_seed_cos_max": 0.6649,
+        "cross_seed_cos_p95": 0.5821,
+        "cross_seed_nn_cos_mean": 0.5869,
+        "consistency_diversity_gap": 0.3566,
+        "retrieval_seed_proto_top1": 1.0,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.9844,
+        "retrieval_utt_top3": 1.0
+      },
+      "ecapa_error": null
+    },
+    "P3c_knn_mixup_flow_t1.0": {
+      "condition": "P3c_knn_mixup_flow_t1.0",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.701,
+        "mean_sec_per_char": 0.1746,
+        "mean_voiced_fraction": 0.7449
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 209.4,
+        "f0_iqr_hz": 111.5,
+        "f0_min_hz": 103.6,
+        "f0_max_hz": 388.2,
+        "f0_band_ratios": {
+          "<160Hz": 0.3125,
+          "160-220Hz": 0.25,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.1875
+        },
+        "per_seed_f0_hz": [
+          142.8,
+          290.0,
+          167.9,
+          104.5,
+          242.1,
+          126.2,
+          103.6,
+          172.5,
+          236.6,
+          388.2,
+          218.9,
+          293.1,
+          229.0,
+          199.8,
+          279.7,
+          131.5
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9516,
+        "same_seed_cos_std": 0.0217,
+        "same_seed_cos_min": 0.8551,
+        "cross_utt_cos_mean": 0.8646,
+        "cross_utt_diff_text_cos_mean": 0.8619,
+        "utt_consistency_diversity_gap": 0.0897,
+        "cross_seed_cos_mean": 0.8973,
+        "cross_seed_proto_cos_mean": 0.8973,
+        "cross_seed_cos_max": 0.9687,
+        "cross_seed_cos_p95": 0.9573,
+        "cross_seed_nn_cos_mean": 0.9547,
+        "consistency_diversity_gap": 0.0543,
+        "retrieval_seed_proto_top1": 0.9688,
+        "retrieval_seed_proto_top3": 0.9844,
+        "retrieval_utt_top1": 0.9688,
+        "retrieval_utt_top3": 0.9844
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.6602,
+        "same_seed_cos_std": 0.1393,
+        "same_seed_cos_min": 0.2444,
+        "cross_utt_cos_mean": 0.2335,
+        "cross_utt_diff_text_cos_mean": 0.2231,
+        "utt_consistency_diversity_gap": 0.4371,
+        "cross_seed_cos_mean": 0.3145,
+        "cross_seed_proto_cos_mean": 0.3145,
+        "cross_seed_cos_max": 0.687,
+        "cross_seed_cos_p95": 0.5716,
+        "cross_seed_nn_cos_mean": 0.5958,
+        "consistency_diversity_gap": 0.3457,
+        "retrieval_seed_proto_top1": 0.9844,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.9688,
+        "retrieval_utt_top3": 0.9844
+      },
+      "ecapa_error": null
+    }
+  },
+  "novelty_comparison": {
+    "P2_gmm_t1.0": {
+      "prior": "P2_gmm_t1.0",
+      "num_seeds": 16,
+      "train_to_train_nn1_dist_mean": 2.9429,
+      "seed_to_train_nn1_dist_mean": 3.5781,
+      "seed_to_train_nn1_dist_min": 2.7807,
+      "seed_to_train_nn1_over_nn2_mean": 0.9836,
+      "nearest_train_top1_ecapa_cos_mean": 0.3663,
+      "nearest_train_top1_ecapa_cos_max": 0.6403,
+      "nearest_train_top3_ecapa_cos_mean": 0.4777,
+      "nearest_train_top3_ecapa_cos_max": 0.7822
+    },
+    "P3a_flow_smooth020_t1.0": {
+      "prior": "P3a_flow_smooth020_t1.0",
+      "num_seeds": 16,
+      "train_to_train_nn1_dist_mean": 2.9429,
+      "seed_to_train_nn1_dist_mean": 0.8595,
+      "seed_to_train_nn1_dist_min": 0.4808,
+      "seed_to_train_nn1_over_nn2_mean": 0.2936,
+      "nearest_train_top1_ecapa_cos_mean": 0.6997,
+      "nearest_train_top1_ecapa_cos_max": 0.8516,
+      "nearest_train_top3_ecapa_cos_mean": 0.731,
+      "nearest_train_top3_ecapa_cos_max": 0.8516
+    },
+    "P3b_flow_smooth050_t1.0": {
+      "prior": "P3b_flow_smooth050_t1.0",
+      "num_seeds": 16,
+      "train_to_train_nn1_dist_mean": 2.9429,
+      "seed_to_train_nn1_dist_mean": 2.6115,
+      "seed_to_train_nn1_dist_min": 1.2221,
+      "seed_to_train_nn1_over_nn2_mean": 0.7676,
+      "nearest_train_top1_ecapa_cos_mean": 0.5394,
+      "nearest_train_top1_ecapa_cos_max": 0.8409,
+      "nearest_train_top3_ecapa_cos_mean": 0.6546,
+      "nearest_train_top3_ecapa_cos_max": 0.8409
+    },
+    "P3c_knn_mixup_flow_t0.9": {
+      "prior": "P3c_knn_mixup_flow_t0.9",
+      "num_seeds": 16,
+      "train_to_train_nn1_dist_mean": 2.9429,
+      "seed_to_train_nn1_dist_mean": 1.8851,
+      "seed_to_train_nn1_dist_min": 0.6467,
+      "seed_to_train_nn1_over_nn2_mean": 0.7074,
+      "nearest_train_top1_ecapa_cos_mean": 0.6359,
+      "nearest_train_top1_ecapa_cos_max": 0.8298,
+      "nearest_train_top3_ecapa_cos_mean": 0.7093,
+      "nearest_train_top3_ecapa_cos_max": 0.8298
+    },
+    "P3c_knn_mixup_flow_t1.0": {
+      "prior": "P3c_knn_mixup_flow_t1.0",
+      "num_seeds": 16,
+      "train_to_train_nn1_dist_mean": 2.9429,
+      "seed_to_train_nn1_dist_mean": 1.9684,
+      "seed_to_train_nn1_dist_min": 0.6888,
+      "seed_to_train_nn1_over_nn2_mean": 0.7136,
+      "nearest_train_top1_ecapa_cos_mean": 0.6609,
+      "nearest_train_top1_ecapa_cos_max": 0.8179,
+      "nearest_train_top3_ecapa_cos_mean": 0.6943,
+      "nearest_train_top3_ecapa_cos_max": 0.8179
+    }
+  },
+  "novelty_per_seed_best": {
+    "prior": "P2_gmm_t1.0",
+    "num_seeds": 16,
+    "train_to_train_nn1_dist_mean": 2.9429,
+    "seed_to_train_nn1_dist_mean": 3.5781,
+    "seed_to_train_nn1_dist_min": 2.7807,
+    "seed_to_train_nn1_over_nn2_mean": 0.9836,
+    "nearest_train_top1_ecapa_cos_mean": 0.3663,
+    "nearest_train_top1_ecapa_cos_max": 0.6403,
+    "nearest_train_top3_ecapa_cos_mean": 0.4777,
+    "nearest_train_top3_ecapa_cos_max": 0.7822,
+    "per_seed": [
+      {
+        "seed": 42,
+        "nn1_dist": 3.1288,
+        "nn2_dist": 3.1571,
+        "nn1_over_nn2": 0.991,
+        "top1_nn_ecapa_cos": 0.244,
+        "max_top3_nn_ecapa_cos": 0.244,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:女教皇ヨハンナ",
+            "latent_dist": 3.1288,
+            "ecapa_cos": 0.244
+          },
+          {
+            "character_group": "eroge_v2:61c45157c67656de:d2859d8b16ac2d97",
+            "latent_dist": 3.1571,
+            "ecapa_cos": 0.2111
+          },
+          {
+            "character_group": "fgo:fgo:エリザベート・バートリー〔シンデレラ〕",
+            "latent_dist": 3.2842,
+            "ecapa_cos": 0.2019
+          }
+        ]
+      },
+      {
+        "seed": 123,
+        "nn1_dist": 3.8658,
+        "nn2_dist": 3.8809,
+        "nn1_over_nn2": 0.9961,
+        "top1_nn_ecapa_cos": 0.134,
+        "max_top3_nn_ecapa_cos": 0.5831,
+        "top3": [
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:f1cbe4afbda72dbb",
+            "latent_dist": 3.8658,
+            "ecapa_cos": 0.134
+          },
+          {
+            "character_group": "fgo:fgo:ジークフリート",
+            "latent_dist": 3.8809,
+            "ecapa_cos": 0.5831
+          },
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:659359a23722e81f",
+            "latent_dist": 3.9216,
+            "ecapa_cos": 0.1895
+          }
+        ]
+      },
+      {
+        "seed": 256,
+        "nn1_dist": 4.1343,
+        "nn2_dist": 4.1474,
+        "nn1_over_nn2": 0.9968,
+        "top1_nn_ecapa_cos": 0.4912,
+        "max_top3_nn_ecapa_cos": 0.4912,
+        "top3": [
+          {
+            "character_group": "genshin:genshin:Viramdra",
+            "latent_dist": 4.1343,
+            "ecapa_cos": 0.4912
+          },
+          {
+            "character_group": "eroge_v2:61c45157c67656de:427cc4dd5665bf48",
+            "latent_dist": 4.1474,
+            "ecapa_cos": 0.0586
+          },
+          {
+            "character_group": "arknights:arknights:kafka",
+            "latent_dist": 4.2448,
+            "ecapa_cos": 0.1486
+          }
+        ]
+      },
+      {
+        "seed": 512,
+        "nn1_dist": 3.9878,
+        "nn2_dist": 4.0149,
+        "nn1_over_nn2": 0.9932,
+        "top1_nn_ecapa_cos": 0.0749,
+        "max_top3_nn_ecapa_cos": 0.1878,
+        "top3": [
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:ea3837fb7bfb0190",
+            "latent_dist": 3.9878,
+            "ecapa_cos": 0.0749
+          },
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:046aaeafd8f85cc4",
+            "latent_dist": 4.0149,
+            "ecapa_cos": 0.117
+          },
+          {
+            "character_group": "fgo:fgo:蒼崎青子",
+            "latent_dist": 4.058,
+            "ecapa_cos": 0.1878
+          }
+        ]
+      },
+      {
+        "seed": 777,
+        "nn1_dist": 3.371,
+        "nn2_dist": 3.3997,
+        "nn1_over_nn2": 0.9916,
+        "top1_nn_ecapa_cos": 0.4738,
+        "max_top3_nn_ecapa_cos": 0.4928,
+        "top3": [
+          {
+            "character_group": "eroge_v2:fddac1cea440db46:91af9b0a57ec9f08",
+            "latent_dist": 3.371,
+            "ecapa_cos": 0.4738
+          },
+          {
+            "character_group": "eroge_v2:e359c757b0a24e75:8e8b278454d0a811",
+            "latent_dist": 3.3997,
+            "ecapa_cos": 0.4928
+          },
+          {
+            "character_group": "arknights:arknights:mgllan",
+            "latent_dist": 3.5117,
+            "ecapa_cos": 0.4705
+          }
+        ]
+      },
+      {
+        "seed": 1024,
+        "nn1_dist": 3.6098,
+        "nn2_dist": 3.636,
+        "nn1_over_nn2": 0.9928,
+        "top1_nn_ecapa_cos": 0.4852,
+        "max_top3_nn_ecapa_cos": 0.4852,
+        "top3": [
+          {
+            "character_group": "arknights:arknights:lunacu",
+            "latent_dist": 3.6098,
+            "ecapa_cos": 0.4852
+          },
+          {
+            "character_group": "eroge_v2:894e2ffbefc25311:1d7b06d158b6d4a9",
+            "latent_dist": 3.636,
+            "ecapa_cos": 0.1318
+          },
+          {
+            "character_group": "eroge_v2:61c45157c67656de:d737cf5633fe7393",
+            "latent_dist": 3.7049,
+            "ecapa_cos": 0.2457
+          }
+        ]
+      },
+      {
+        "seed": 1337,
+        "nn1_dist": 3.7104,
+        "nn2_dist": 3.7131,
+        "nn1_over_nn2": 0.9993,
+        "top1_nn_ecapa_cos": 0.1594,
+        "max_top3_nn_ecapa_cos": 0.4492,
+        "top3": [
+          {
+            "character_group": "eroge_v2:894e2ffbefc25311:3ce4e47e61a306b5",
+            "latent_dist": 3.7104,
+            "ecapa_cos": 0.1594
+          },
+          {
+            "character_group": "eroge_v2:bd37d986b3cc90dd:a27718c1ae663f2c",
+            "latent_dist": 3.7131,
+            "ecapa_cos": 0.0805
+          },
+          {
+            "character_group": "fgo:fgo:マルタ",
+            "latent_dist": 3.8443,
+            "ecapa_cos": 0.4492
+          }
+        ]
+      },
+      {
+        "seed": 2025,
+        "nn1_dist": 3.6228,
+        "nn2_dist": 3.6525,
+        "nn1_over_nn2": 0.9919,
+        "top1_nn_ecapa_cos": 0.5814,
+        "max_top3_nn_ecapa_cos": 0.5814,
+        "top3": [
+          {
+            "character_group": "genshin:genshin:Chongyun",
+            "latent_dist": 3.6228,
+            "ecapa_cos": 0.5814
+          },
+          {
+            "character_group": "eroge_v2:894e2ffbefc25311:ffe8b0efac27146d",
+            "latent_dist": 3.6525,
+            "ecapa_cos": 0.0232
+          },
+          {
+            "character_group": "arknights:arknights:shu",
+            "latent_dist": 3.7083,
+            "ecapa_cos": 0.3567
+          }
+        ]
+      },
+      {
+        "seed": 3141,
+        "nn1_dist": 3.0928,
+        "nn2_dist": 3.2437,
+        "nn1_over_nn2": 0.9535,
+        "top1_nn_ecapa_cos": 0.5872,
+        "max_top3_nn_ecapa_cos": 0.5872,
+        "top3": [
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:8cf63795f0cd009f",
+            "latent_dist": 3.0928,
+            "ecapa_cos": 0.5872
+          },
+          {
+            "character_group": "eroge_v2:894e2ffbefc25311:3ce4e47e61a306b5",
+            "latent_dist": 3.2437,
+            "ecapa_cos": 0.3591
+          },
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:fae3328023f934f7",
+            "latent_dist": 3.2499,
+            "ecapa_cos": 0.3662
+          }
+        ]
+      },
+      {
+        "seed": 4096,
+        "nn1_dist": 3.9308,
+        "nn2_dist": 3.9767,
+        "nn1_over_nn2": 0.9885,
+        "top1_nn_ecapa_cos": 0.6403,
+        "max_top3_nn_ecapa_cos": 0.6403,
+        "top3": [
+          {
+            "character_group": "genshin:genshin:Dvorak",
+            "latent_dist": 3.9308,
+            "ecapa_cos": 0.6403
+          },
+          {
+            "character_group": "genshin:genshin:Setaria",
+            "latent_dist": 3.9767,
+            "ecapa_cos": 0.2334
+          },
+          {
+            "character_group": "genshin:genshin:Smiley Yanxiao",
+            "latent_dist": 4.022,
+            "ecapa_cos": 0.5207
+          }
+        ]
+      },
+      {
+        "seed": 5555,
+        "nn1_dist": 2.7807,
+        "nn2_dist": 2.8572,
+        "nn1_over_nn2": 0.9732,
+        "top1_nn_ecapa_cos": 0.2242,
+        "max_top3_nn_ecapa_cos": 0.287,
+        "top3": [
+          {
+            "character_group": "eroge_v2:812ee18f5982490a:bc2a12f7cc0fe5de",
+            "latent_dist": 2.7807,
+            "ecapa_cos": 0.2242
+          },
+          {
+            "character_group": "eroge_v2:812ee18f5982490a:a736be0d2b9c98ab",
+            "latent_dist": 2.8572,
+            "ecapa_cos": 0.1716
+          },
+          {
+            "character_group": "eroge_v2:bd37d986b3cc90dd:47913d211cd09959",
+            "latent_dist": 2.893,
+            "ecapa_cos": 0.287
+          }
+        ]
+      },
+      {
+        "seed": 6789,
+        "nn1_dist": 3.6997,
+        "nn2_dist": 3.7416,
+        "nn1_over_nn2": 0.9888,
+        "top1_nn_ecapa_cos": 0.094,
+        "max_top3_nn_ecapa_cos": 0.2434,
+        "top3": [
+          {
+            "character_group": "eroge_v2:1ea0487f532def0e:f506ac2aba4282f5",
+            "latent_dist": 3.6997,
+            "ecapa_cos": 0.094
+          },
+          {
+            "character_group": "eroge_v2:1ea0487f532def0e:41a32268e7f7b990",
+            "latent_dist": 3.7416,
+            "ecapa_cos": 0.1074
+          },
+          {
+            "character_group": "genshin:genshin:Navia",
+            "latent_dist": 3.7576,
+            "ecapa_cos": 0.2434
+          }
+        ]
+      },
+      {
+        "seed": 7777,
+        "nn1_dist": 3.5825,
+        "nn2_dist": 3.705,
+        "nn1_over_nn2": 0.9669,
+        "top1_nn_ecapa_cos": 0.6284,
+        "max_top3_nn_ecapa_cos": 0.7822,
+        "top3": [
+          {
+            "character_group": "arknights:arknights:myrtle",
+            "latent_dist": 3.5825,
+            "ecapa_cos": 0.6284
+          },
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:8cf63795f0cd009f",
+            "latent_dist": 3.705,
+            "ecapa_cos": 0.4975
+          },
+          {
+            "character_group": "genshin:genshin:Chiori",
+            "latent_dist": 3.7174,
+            "ecapa_cos": 0.7822
+          }
+        ]
+      },
+      {
+        "seed": 8192,
+        "nn1_dist": 2.933,
+        "nn2_dist": 3.0954,
+        "nn1_over_nn2": 0.9475,
+        "top1_nn_ecapa_cos": 0.4024,
+        "max_top3_nn_ecapa_cos": 0.5858,
+        "top3": [
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:290704e603f783c8",
+            "latent_dist": 2.933,
+            "ecapa_cos": 0.4024
+          },
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:2b1502f49b0c34c4",
+            "latent_dist": 3.0954,
+            "ecapa_cos": 0.5858
+          },
+          {
+            "character_group": "eroge_v2:894e2ffbefc25311:3c968428de658df9",
+            "latent_dist": 3.12,
+            "ecapa_cos": 0.2983
+          }
+        ]
+      },
+      {
+        "seed": 9001,
+        "nn1_dist": 4.0783,
+        "nn2_dist": 4.1371,
+        "nn1_over_nn2": 0.9858,
+        "top1_nn_ecapa_cos": 0.5539,
+        "max_top3_nn_ecapa_cos": 0.5539,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:アレッサンドロ・ディ・カリオストロ",
+            "latent_dist": 4.0783,
+            "ecapa_cos": 0.5539
+          },
+          {
+            "character_group": "eroge_v2:1ea0487f532def0e:5469759deecd7715",
+            "latent_dist": 4.1371,
+            "ecapa_cos": 0.02
+          },
+          {
+            "character_group": "fgo:fgo:妖精騎士トリスタン",
+            "latent_dist": 4.204,
+            "ecapa_cos": 0.0603
+          }
+        ]
+      },
+      {
+        "seed": 9999,
+        "nn1_dist": 3.7216,
+        "nn2_dist": 3.7976,
+        "nn1_over_nn2": 0.98,
+        "top1_nn_ecapa_cos": 0.0861,
+        "max_top3_nn_ecapa_cos": 0.4482,
+        "top3": [
+          {
+            "character_group": "eroge_v2:812ee18f5982490a:8e7be52d4842b870",
+            "latent_dist": 3.7216,
+            "ecapa_cos": 0.0861
+          },
+          {
+            "character_group": "fgo:fgo:テスカトリポカ",
+            "latent_dist": 3.7976,
+            "ecapa_cos": 0.4482
+          },
+          {
+            "character_group": "fgo:fgo:武田晴信",
+            "latent_dist": 3.8973,
+            "ecapa_cos": 0.3248
+          }
+        ]
+      }
+    ]
+  },
+  "unseen32": {
+    "seeds": [
+      100000,
+      100031
+    ],
+    "num_seeds": 32,
+    "num_texts": 2,
+    "report": {
+      "condition": "unseen32_P2_gmm_t1.0",
+      "num_seeds": 32,
+      "num_texts": 2,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.049,
+        "mean_sec_per_char": 0.192,
+        "mean_voiced_fraction": 0.6808
+      },
+      "f0": {
+        "valid_f0_seeds": 32,
+        "f0_median_hz": 286.9,
+        "f0_iqr_hz": 123.3,
+        "f0_min_hz": 134.6,
+        "f0_max_hz": 440.3,
+        "f0_band_ratios": {
+          "<160Hz": 0.0938,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.5312
+        },
+        "per_seed_f0_hz": [
+          138.2,
+          245.3,
+          288.2,
+          262.5,
+          285.7,
+          255.2,
+          194.9,
+          211.8,
+          355.2,
+          328.1,
+          326.3,
+          179.1,
+          335.0,
+          240.5,
+          190.3,
+          196.4,
+          189.7,
+          143.2,
+          401.7,
+          395.8,
+          363.9,
+          134.6,
+          288.0,
+          301.5,
+          329.9,
+          341.9,
+          221.9,
+          233.4,
+          440.3,
+          307.7,
+          369.4,
+          317.6
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.947,
+        "same_seed_cos_std": 0.018,
+        "same_seed_cos_min": 0.9056,
+        "cross_utt_cos_mean": 0.8821,
+        "cross_utt_diff_text_cos_mean": 0.8785,
+        "utt_consistency_diversity_gap": 0.0685,
+        "cross_seed_cos_mean": 0.9061,
+        "cross_seed_proto_cos_mean": 0.9061,
+        "cross_seed_cos_max": 0.9733,
+        "cross_seed_cos_p95": 0.9493,
+        "cross_seed_nn_cos_mean": 0.9514,
+        "consistency_diversity_gap": 0.0409,
+        "retrieval_seed_proto_top1": 0.9375,
+        "retrieval_seed_proto_top3": 0.9844,
+        "retrieval_utt_top1": 0.7812,
+        "retrieval_utt_top3": 0.9688
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5736,
+        "same_seed_cos_std": 0.0948,
+        "same_seed_cos_min": 0.33,
+        "cross_utt_cos_mean": 0.2594,
+        "cross_utt_diff_text_cos_mean": 0.2302,
+        "utt_consistency_diversity_gap": 0.3433,
+        "cross_seed_cos_mean": 0.3307,
+        "cross_seed_proto_cos_mean": 0.3307,
+        "cross_seed_cos_max": 0.7948,
+        "cross_seed_cos_p95": 0.6352,
+        "cross_seed_nn_cos_mean": 0.6488,
+        "consistency_diversity_gap": 0.2429,
+        "retrieval_seed_proto_top1": 0.7656,
+        "retrieval_seed_proto_top3": 0.9062,
+        "retrieval_utt_top1": 0.4219,
+        "retrieval_utt_top3": 0.75
+      },
+      "ecapa_error": null
+    },
+    "novelty": {
+      "prior": "unseen32_P2_gmm_t1.0",
+      "num_seeds": 32,
+      "train_to_train_nn1_dist_mean": 2.9429,
+      "seed_to_train_nn1_dist_mean": 3.4136,
+      "seed_to_train_nn1_dist_min": 2.7555,
+      "seed_to_train_nn1_over_nn2_mean": 0.9796,
+      "nearest_train_top1_ecapa_cos_mean": 0.3739,
+      "nearest_train_top1_ecapa_cos_max": 0.6772,
+      "nearest_train_top3_ecapa_cos_mean": 0.4404,
+      "nearest_train_top3_ecapa_cos_max": 0.716
+    },
+    "representatives": {
+      "low_f0": {
+        "seed": 100021,
+        "f0_hz": 134.6,
+        "same_cos": 0.6128,
+        "top1_ecapa_cos": 0.0875,
+        "nearest_char": "eroge_v2:24e86b68849938bd:b6bceec92bbcbe4c",
+        "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100021_text_0.wav",
+        "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100021_text_1.wav"
+      },
+      "mid_f0": {
+        "seed": 100022,
+        "f0_hz": 288.0,
+        "same_cos": 0.33,
+        "top1_ecapa_cos": 0.2418,
+        "nearest_char": "eroge_v2:bd37d986b3cc90dd:72164cfad39ff1dc",
+        "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100022_text_0.wav",
+        "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100022_text_1.wav"
+      },
+      "high_f0": {
+        "seed": 100028,
+        "f0_hz": 440.3,
+        "same_cos": 0.43,
+        "top1_ecapa_cos": 0.4918,
+        "nearest_char": "eroge_v2:fddac1cea440db46:6208a135ad5c897a",
+        "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100028_text_0.wav",
+        "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100028_text_1.wav"
+      },
+      "worst_consistency": {
+        "seed": 100022,
+        "f0_hz": 288.0,
+        "same_cos": 0.33,
+        "top1_ecapa_cos": 0.2418,
+        "nearest_char": "eroge_v2:bd37d986b3cc90dd:72164cfad39ff1dc",
+        "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100022_text_0.wav",
+        "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100022_text_1.wav"
+      },
+      "best_consistency": {
+        "seed": 100026,
+        "f0_hz": 221.9,
+        "same_cos": 0.7202,
+        "top1_ecapa_cos": 0.2384,
+        "nearest_char": "eroge_v2:bd37d986b3cc90dd:4e0cdb6c8cfa38f6",
+        "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100026_text_0.wav",
+        "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100026_text_1.wav"
+      },
+      "per_seed": [
+        {
+          "seed": 100000,
+          "f0_hz": 138.2,
+          "same_cos": 0.5978,
+          "top1_ecapa_cos": 0.1977,
+          "nearest_char": "eroge_v2:1ea0487f532def0e:00b0c0cac46d3b19",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100000_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100000_text_1.wav"
+        },
+        {
+          "seed": 100001,
+          "f0_hz": 245.3,
+          "same_cos": 0.6354,
+          "top1_ecapa_cos": 0.0722,
+          "nearest_char": "eroge_v2:4876dfcda25470a4:af1ad5575a3fa383",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100001_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100001_text_1.wav"
+        },
+        {
+          "seed": 100002,
+          "f0_hz": 288.2,
+          "same_cos": 0.5454,
+          "top1_ecapa_cos": 0.436,
+          "nearest_char": "eroge_v2:61c45157c67656de:f9eb63de209047a8",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100002_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100002_text_1.wav"
+        },
+        {
+          "seed": 100003,
+          "f0_hz": 262.5,
+          "same_cos": 0.5948,
+          "top1_ecapa_cos": 0.2658,
+          "nearest_char": "fgo:fgo:クリストファー・コロンブス",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100003_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100003_text_1.wav"
+        },
+        {
+          "seed": 100004,
+          "f0_hz": 285.7,
+          "same_cos": 0.7088,
+          "top1_ecapa_cos": 0.5039,
+          "nearest_char": "eroge_v2:ac6f1daa96b2871c:bdb19347dc195f8d",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100004_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100004_text_1.wav"
+        },
+        {
+          "seed": 100005,
+          "f0_hz": 255.2,
+          "same_cos": 0.5571,
+          "top1_ecapa_cos": 0.5308,
+          "nearest_char": "eroge_v2:1ea0487f532def0e:e11ef80728804de1",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100005_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100005_text_1.wav"
+        },
+        {
+          "seed": 100006,
+          "f0_hz": 194.9,
+          "same_cos": 0.5794,
+          "top1_ecapa_cos": 0.1549,
+          "nearest_char": "eroge_v2:057359be608f6058:b18c93ccc1739dcc",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100006_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100006_text_1.wav"
+        },
+        {
+          "seed": 100007,
+          "f0_hz": 211.8,
+          "same_cos": 0.6592,
+          "top1_ecapa_cos": 0.4805,
+          "nearest_char": "genshin:genshin:Mamoru",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100007_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100007_text_1.wav"
+        },
+        {
+          "seed": 100008,
+          "f0_hz": 355.2,
+          "same_cos": 0.4785,
+          "top1_ecapa_cos": 0.3578,
+          "nearest_char": "eroge_v2:bd37d986b3cc90dd:a27718c1ae663f2c",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100008_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100008_text_1.wav"
+        },
+        {
+          "seed": 100009,
+          "f0_hz": 328.1,
+          "same_cos": 0.7048,
+          "top1_ecapa_cos": 0.6772,
+          "nearest_char": "fgo:fgo:メカエリチャンⅡ号機",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100009_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100009_text_1.wav"
+        },
+        {
+          "seed": 100010,
+          "f0_hz": 326.3,
+          "same_cos": 0.4437,
+          "top1_ecapa_cos": 0.6387,
+          "nearest_char": "eroge_v2:4876dfcda25470a4:f0eea033d084f802",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100010_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100010_text_1.wav"
+        },
+        {
+          "seed": 100011,
+          "f0_hz": 179.1,
+          "same_cos": 0.5636,
+          "top1_ecapa_cos": 0.6042,
+          "nearest_char": "genshin:genshin:Zhongli",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100011_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100011_text_1.wav"
+        },
+        {
+          "seed": 100012,
+          "f0_hz": 335.0,
+          "same_cos": 0.5726,
+          "top1_ecapa_cos": 0.3937,
+          "nearest_char": "genshin:genshin:Yun Jin",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100012_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100012_text_1.wav"
+        },
+        {
+          "seed": 100013,
+          "f0_hz": 240.5,
+          "same_cos": 0.537,
+          "top1_ecapa_cos": 0.2644,
+          "nearest_char": "fgo:fgo:ジャック・ザ・リッパー",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100013_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100013_text_1.wav"
+        },
+        {
+          "seed": 100014,
+          "f0_hz": 190.3,
+          "same_cos": 0.5697,
+          "top1_ecapa_cos": 0.0198,
+          "nearest_char": "eroge_v2:61c45157c67656de:2c5c0f45f2bb0ef6",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100014_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100014_text_1.wav"
+        },
+        {
+          "seed": 100015,
+          "f0_hz": 196.4,
+          "same_cos": 0.7028,
+          "top1_ecapa_cos": 0.1723,
+          "nearest_char": "eroge_v2:1ea0487f532def0e:00b0c0cac46d3b19",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100015_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100015_text_1.wav"
+        },
+        {
+          "seed": 100016,
+          "f0_hz": 189.7,
+          "same_cos": 0.5404,
+          "top1_ecapa_cos": 0.2239,
+          "nearest_char": "fgo:fgo:エリザベート・バートリー〔ブレイブ〕",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100016_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100016_text_1.wav"
+        },
+        {
+          "seed": 100017,
+          "f0_hz": 143.2,
+          "same_cos": 0.6804,
+          "top1_ecapa_cos": 0.1686,
+          "nearest_char": "eroge_v2:4876dfcda25470a4:af1ad5575a3fa383",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100017_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100017_text_1.wav"
+        },
+        {
+          "seed": 100018,
+          "f0_hz": 401.7,
+          "same_cos": 0.4796,
+          "top1_ecapa_cos": 0.4145,
+          "nearest_char": "eroge_v2:fddac1cea440db46:2ba5d8216fee17f9",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100018_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100018_text_1.wav"
+        },
+        {
+          "seed": 100019,
+          "f0_hz": 395.8,
+          "same_cos": 0.62,
+          "top1_ecapa_cos": 0.4623,
+          "nearest_char": "eroge_v2:812ee18f5982490a:bc2a12f7cc0fe5de",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100019_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100019_text_1.wav"
+        },
+        {
+          "seed": 100020,
+          "f0_hz": 363.9,
+          "same_cos": 0.3775,
+          "top1_ecapa_cos": 0.3627,
+          "nearest_char": "eroge_v2:e359c757b0a24e75:11311ad9b90f2ff5",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100020_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100020_text_1.wav"
+        },
+        {
+          "seed": 100021,
+          "f0_hz": 134.6,
+          "same_cos": 0.6128,
+          "top1_ecapa_cos": 0.0875,
+          "nearest_char": "eroge_v2:24e86b68849938bd:b6bceec92bbcbe4c",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100021_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100021_text_1.wav"
+        },
+        {
+          "seed": 100022,
+          "f0_hz": 288.0,
+          "same_cos": 0.33,
+          "top1_ecapa_cos": 0.2418,
+          "nearest_char": "eroge_v2:bd37d986b3cc90dd:72164cfad39ff1dc",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100022_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100022_text_1.wav"
+        },
+        {
+          "seed": 100023,
+          "f0_hz": 301.5,
+          "same_cos": 0.702,
+          "top1_ecapa_cos": 0.6561,
+          "nearest_char": "fgo:fgo:卑弥呼",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100023_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100023_text_1.wav"
+        },
+        {
+          "seed": 100024,
+          "f0_hz": 329.9,
+          "same_cos": 0.6098,
+          "top1_ecapa_cos": 0.4508,
+          "nearest_char": "eroge_v2:894e2ffbefc25311:359a8941367d7eb7",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100024_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100024_text_1.wav"
+        },
+        {
+          "seed": 100025,
+          "f0_hz": 341.9,
+          "same_cos": 0.6258,
+          "top1_ecapa_cos": 0.5204,
+          "nearest_char": "arknights:arknights:ccheal",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100025_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100025_text_1.wav"
+        },
+        {
+          "seed": 100026,
+          "f0_hz": 221.9,
+          "same_cos": 0.7202,
+          "top1_ecapa_cos": 0.2384,
+          "nearest_char": "eroge_v2:bd37d986b3cc90dd:4e0cdb6c8cfa38f6",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100026_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100026_text_1.wav"
+        },
+        {
+          "seed": 100027,
+          "f0_hz": 233.4,
+          "same_cos": 0.6083,
+          "top1_ecapa_cos": 0.3673,
+          "nearest_char": "eroge_v2:1ea0487f532def0e:ab165d39446168b9",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100027_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100027_text_1.wav"
+        },
+        {
+          "seed": 100028,
+          "f0_hz": 440.3,
+          "same_cos": 0.43,
+          "top1_ecapa_cos": 0.4918,
+          "nearest_char": "eroge_v2:fddac1cea440db46:6208a135ad5c897a",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100028_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100028_text_1.wav"
+        },
+        {
+          "seed": 100029,
+          "f0_hz": 307.7,
+          "same_cos": 0.5306,
+          "top1_ecapa_cos": 0.3864,
+          "nearest_char": "eroge_v2:61c45157c67656de:c556f1f53385f4b3",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100029_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100029_text_1.wav"
+        },
+        {
+          "seed": 100030,
+          "f0_hz": 369.4,
+          "same_cos": 0.5089,
+          "top1_ecapa_cos": 0.6025,
+          "nearest_char": "eroge_v2:1ea0487f532def0e:6a35aac291960850",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100030_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100030_text_1.wav"
+        },
+        {
+          "seed": 100031,
+          "f0_hz": 317.6,
+          "same_cos": 0.5273,
+          "top1_ecapa_cos": 0.5212,
+          "nearest_char": "arknights:arknights:skfire",
+          "wav_0": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100031_text_0.wav",
+          "wav_1": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/unseen32_P2_gmm_t1.0/seed_100031_text_1.wav"
+        }
+      ]
+    }
+  },
+  "extension_smoke": {
+    "prior": "P2_gmm_t1.0",
+    "blend": [
+      {
+        "alpha": 0.0,
+        "seed_low": 9001,
+        "seed_high": 777,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/smoke_P2_gmm_t1.0/blend_9001_to_777_a0.0.wav",
+        "f0_median_hz": 104.4,
+        "duration_sec": 5.16,
+        "healthy": true
+      },
+      {
+        "alpha": 0.5,
+        "seed_low": 9001,
+        "seed_high": 777,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/smoke_P2_gmm_t1.0/blend_9001_to_777_a0.5.wav",
+        "f0_median_hz": 99.8,
+        "duration_sec": 5.32,
+        "healthy": true,
+        "cos_to_low": 0.6848,
+        "cos_to_high": -0.0035
+      },
+      {
+        "alpha": 1.0,
+        "seed_low": 9001,
+        "seed_high": 777,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/smoke_P2_gmm_t1.0/blend_9001_to_777_a1.0.wav",
+        "f0_median_hz": 372.4,
+        "duration_sec": 4.8,
+        "healthy": true
+      }
+    ],
+    "caption": [
+      {
+        "tag": "neutral_empty",
+        "seed": 1337,
+        "caption": "",
+        "cfg_scale_caption": 0.0,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/smoke_P2_gmm_t1.0/caption_seed_1337_neutral_empty.wav",
+        "f0_median_hz": 250.0,
+        "duration_sec": 4.88,
+        "healthy": true,
+        "cos_to_empty_caption": 1.0
+      },
+      {
+        "tag": "calm_low_slow",
+        "seed": 1337,
+        "caption": "落ち着いた低いトーンでゆっくり話す",
+        "cfg_scale_caption": 3.0,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/smoke_P2_gmm_t1.0/caption_seed_1337_calm_low_slow.wav",
+        "f0_median_hz": 242.8,
+        "duration_sec": 5.04,
+        "healthy": true,
+        "cos_to_empty_caption": 0.9518
+      },
+      {
+        "tag": "bright_energetic",
+        "seed": 1337,
+        "caption": "明るく元気いっぱいに楽しそうに話す",
+        "cfg_scale_caption": 3.0,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/003_refined_bottleneck_and_knn_mixup_flow/audio/smoke_P2_gmm_t1.0/caption_seed_1337_bright_energetic.wav",
+        "f0_median_hz": 243.0,
+        "duration_sec": 4.76,
+        "healthy": true,
+        "cos_to_empty_caption": 0.9228
+      }
+    ]
+  }
+}

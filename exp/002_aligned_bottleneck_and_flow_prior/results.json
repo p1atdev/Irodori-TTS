@@ -1,0 +1,2675 @@
+{
+  "experiment": "002_aligned_bottleneck_and_flow_prior",
+  "best_prior": "P3_f0_balanced_flow_t1.0",
+  "recon_chars": [
+    {
+      "char_idx": 779,
+      "character_group": "fgo:fgo:坂田金時",
+      "slug": "fgo__fgo__坂田金時",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 135.06
+    },
+    {
+      "char_idx": 871,
+      "character_group": "genshin:genshin:Kamisato Ayato",
+      "slug": "genshin__genshin__Kamisato Ayato",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 137.62
+    },
+    {
+      "char_idx": 33,
+      "character_group": "arknights:arknights:char_009_12fce",
+      "slug": "arknights__arknights__char_009_12fce",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 99.5
+    },
+    {
+      "char_idx": 165,
+      "character_group": "arknights:arknights:thorns",
+      "slug": "arknights__arknights__thorns",
+      "band_idx": 0,
+      "band_name": "<160Hz",
+      "train_f0_hz": 135.76
+    },
+    {
+      "char_idx": 915,
+      "character_group": "genshin:genshin:Wanderer",
+      "slug": "genshin__genshin__Wanderer",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 204.74
+    },
+    {
+      "char_idx": 163,
+      "character_group": "arknights:arknights:takila",
+      "slug": "arknights__arknights__takila",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 196.53
+    },
+    {
+      "char_idx": 841,
+      "character_group": "genshin:genshin:Childe",
+      "slug": "genshin__genshin__Childe",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 195.58
+    },
+    {
+      "char_idx": 750,
+      "character_group": "fgo:fgo:マーリン",
+      "slug": "fgo__fgo__マーリン",
+      "band_idx": 1,
+      "band_name": "160-220Hz",
+      "train_f0_hz": 171.22
+    },
+    {
+      "char_idx": 66,
+      "character_group": "arknights:arknights:greyy",
+      "slug": "arknights__arknights__greyy",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 262.49
+    },
+    {
+      "char_idx": 242,
+      "character_group": "eroge_v2:1ea0487f532def0e:fc91195b99e734e1",
+      "slug": "eroge_v2__1ea0487f532def0e__fc91195b99e734e1",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 256.56
+    },
+    {
+      "char_idx": 314,
+      "character_group": "eroge_v2:4876dfcda25470a4:c878e8aed3ca3010",
+      "slug": "eroge_v2__4876dfcda25470a4__c878e8aed3ca3010",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 273.81
+    },
+    {
+      "char_idx": 237,
+      "character_group": "eroge_v2:1ea0487f532def0e:e9971561c9d6effe",
+      "slug": "eroge_v2__1ea0487f532def0e__e9971561c9d6effe",
+      "band_idx": 2,
+      "band_name": "220-280Hz",
+      "train_f0_hz": 269.48
+    },
+    {
+      "char_idx": 497,
+      "character_group": "eroge_v2:bd37d986b3cc90dd:299b0800797bad95",
+      "slug": "eroge_v2__bd37d986b3cc90dd__299b0800797bad95",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 367.04
+    },
+    {
+      "char_idx": 620,
+      "character_group": "eroge_v2:fddac1cea440db46:569208004a74cf8a",
+      "slug": "eroge_v2__fddac1cea440db46__569208004a74cf8a",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 418.06
+    },
+    {
+      "char_idx": 637,
+      "character_group": "eroge_v2:fddac1cea440db46:cc772f130d281c65",
+      "slug": "eroge_v2__fddac1cea440db46__cc772f130d281c65",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 304.85
+    },
+    {
+      "char_idx": 541,
+      "character_group": "eroge_v2:d0beff0f0b90ccba:9738321258f80f06",
+      "slug": "eroge_v2__d0beff0f0b90ccba__9738321258f80f06",
+      "band_idx": 3,
+      "band_name": ">280Hz",
+      "train_f0_hz": 349.24
+    }
+  ],
+  "conditions": {
+    "stage1_train_recon": {
+      "condition": "stage1_train_recon",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.793,
+        "mean_sec_per_char": 0.1778,
+        "mean_voiced_fraction": 0.739
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 206.1,
+        "f0_iqr_hz": 126.0,
+        "f0_min_hz": 114.0,
+        "f0_max_hz": 333.0,
+        "f0_band_ratios": {
+          "<160Hz": 0.3125,
+          "160-220Hz": 0.25,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.25
+        },
+        "per_seed_f0_hz": [
+          166.5,
+          139.2,
+          114.0,
+          128.3,
+          156.7,
+          193.7,
+          179.8,
+          145.3,
+          250.1,
+          250.8,
+          218.4,
+          303.0,
+          313.1,
+          301.9,
+          272.5,
+          333.0
+        ]
+      },
+      "refiner": null,
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5745,
+        "same_seed_cos_std": 0.1851,
+        "same_seed_cos_min": 0.0797,
+        "cross_utt_cos_mean": 0.2778,
+        "cross_utt_diff_text_cos_mean": 0.2646,
+        "utt_consistency_diversity_gap": 0.3099,
+        "cross_seed_cos_mean": 0.4167,
+        "cross_seed_proto_cos_mean": 0.4167,
+        "cross_seed_cos_max": 0.9052,
+        "cross_seed_cos_p95": 0.7374,
+        "cross_seed_nn_cos_mean": 0.7212,
+        "consistency_diversity_gap": 0.1579,
+        "retrieval_seed_proto_top1": 0.7031,
+        "retrieval_seed_proto_top3": 0.8438,
+        "retrieval_utt_top1": 0.5312,
+        "retrieval_utt_top3": 0.6094
+      },
+      "ecapa_error": null
+    },
+    "P1_f0_balanced_sphere": {
+      "condition": "P1_f0_balanced_sphere",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.646,
+        "mean_sec_per_char": 0.1731,
+        "mean_voiced_fraction": 0.7405
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 241.1,
+        "f0_iqr_hz": 84.5,
+        "f0_min_hz": 132.0,
+        "f0_max_hz": 301.0,
+        "f0_band_ratios": {
+          "<160Hz": 0.1875,
+          "160-220Hz": 0.25,
+          "220-280Hz": 0.375,
+          ">280Hz": 0.1875
+        },
+        "per_seed_f0_hz": [
+          266.9,
+          144.1,
+          154.6,
+          301.0,
+          263.8,
+          189.3,
+          132.0,
+          161.1,
+          264.1,
+          283.3,
+          195.4,
+          229.1,
+          265.1,
+          284.0,
+          253.1,
+          187.7
+        ]
+      },
+      "refiner": null,
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5472,
+        "same_seed_cos_std": 0.1821,
+        "same_seed_cos_min": 0.1901,
+        "cross_utt_cos_mean": 0.2688,
+        "cross_utt_diff_text_cos_mean": 0.2505,
+        "utt_consistency_diversity_gap": 0.2967,
+        "cross_seed_cos_mean": 0.4132,
+        "cross_seed_proto_cos_mean": 0.4132,
+        "cross_seed_cos_max": 0.8575,
+        "cross_seed_cos_p95": 0.7976,
+        "cross_seed_nn_cos_mean": 0.6977,
+        "consistency_diversity_gap": 0.134,
+        "retrieval_seed_proto_top1": 0.7188,
+        "retrieval_seed_proto_top3": 0.875,
+        "retrieval_utt_top1": 0.5312,
+        "retrieval_utt_top3": 0.7188
+      },
+      "ecapa_error": null
+    },
+    "P2_f0_balanced_gmm_t0.85": {
+      "condition": "P2_f0_balanced_gmm_t0.85",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.911,
+        "mean_sec_per_char": 0.1814,
+        "mean_voiced_fraction": 0.7332
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 225.4,
+        "f0_iqr_hz": 146.4,
+        "f0_min_hz": 113.2,
+        "f0_max_hz": 315.5,
+        "f0_band_ratios": {
+          "<160Hz": 0.375,
+          "160-220Hz": 0.125,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.3125
+        },
+        "per_seed_f0_hz": [
+          132.2,
+          159.1,
+          170.2,
+          197.4,
+          310.7,
+          261.0,
+          253.4,
+          294.2,
+          288.7,
+          144.1,
+          287.2,
+          113.2,
+          272.0,
+          315.5,
+          121.4,
+          131.7
+        ]
+      },
+      "refiner": null,
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.589,
+        "same_seed_cos_std": 0.1471,
+        "same_seed_cos_min": 0.1905,
+        "cross_utt_cos_mean": 0.2768,
+        "cross_utt_diff_text_cos_mean": 0.263,
+        "utt_consistency_diversity_gap": 0.3261,
+        "cross_seed_cos_mean": 0.4057,
+        "cross_seed_proto_cos_mean": 0.4057,
+        "cross_seed_cos_max": 0.9209,
+        "cross_seed_cos_p95": 0.81,
+        "cross_seed_nn_cos_mean": 0.7693,
+        "consistency_diversity_gap": 0.1833,
+        "retrieval_seed_proto_top1": 0.7031,
+        "retrieval_seed_proto_top3": 0.8594,
+        "retrieval_utt_top1": 0.4531,
+        "retrieval_utt_top3": 0.6562
+      },
+      "ecapa_error": null
+    },
+    "P2_f0_balanced_gmm_t1.0": {
+      "condition": "P2_f0_balanced_gmm_t1.0",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.896,
+        "mean_sec_per_char": 0.181,
+        "mean_voiced_fraction": 0.7304
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 226.0,
+        "f0_iqr_hz": 140.3,
+        "f0_min_hz": 114.6,
+        "f0_max_hz": 311.6,
+        "f0_band_ratios": {
+          "<160Hz": 0.4375,
+          "160-220Hz": 0.0625,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.25
+        },
+        "per_seed_f0_hz": [
+          131.9,
+          145.3,
+          142.4,
+          200.9,
+          311.6,
+          257.4,
+          251.1,
+          291.8,
+          279.5,
+          141.8,
+          286.5,
+          114.6,
+          274.7,
+          309.8,
+          129.8,
+          138.2
+        ]
+      },
+      "refiner": null,
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5846,
+        "same_seed_cos_std": 0.1601,
+        "same_seed_cos_min": 0.1384,
+        "cross_utt_cos_mean": 0.2715,
+        "cross_utt_diff_text_cos_mean": 0.2577,
+        "utt_consistency_diversity_gap": 0.3269,
+        "cross_seed_cos_mean": 0.4,
+        "cross_seed_proto_cos_mean": 0.4,
+        "cross_seed_cos_max": 0.85,
+        "cross_seed_cos_p95": 0.8066,
+        "cross_seed_nn_cos_mean": 0.7379,
+        "consistency_diversity_gap": 0.1846,
+        "retrieval_seed_proto_top1": 0.7031,
+        "retrieval_seed_proto_top3": 0.9062,
+        "retrieval_utt_top1": 0.5625,
+        "retrieval_utt_top3": 0.7188
+      },
+      "ecapa_error": null
+    },
+    "P3_f0_balanced_flow_t0.9": {
+      "condition": "P3_f0_balanced_flow_t0.9",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.949,
+        "mean_sec_per_char": 0.1824,
+        "mean_voiced_fraction": 0.7302
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 209.2,
+        "f0_iqr_hz": 105.6,
+        "f0_min_hz": 118.1,
+        "f0_max_hz": 320.0,
+        "f0_band_ratios": {
+          "<160Hz": 0.375,
+          "160-220Hz": 0.125,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.25
+        },
+        "per_seed_f0_hz": [
+          286.1,
+          230.7,
+          122.5,
+          190.3,
+          253.0,
+          228.1,
+          320.0,
+          157.4,
+          182.2,
+          291.4,
+          291.6,
+          234.0,
+          130.4,
+          150.3,
+          158.2,
+          118.1
+        ]
+      },
+      "refiner": null,
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5712,
+        "same_seed_cos_std": 0.1605,
+        "same_seed_cos_min": 0.1986,
+        "cross_utt_cos_mean": 0.252,
+        "cross_utt_diff_text_cos_mean": 0.239,
+        "utt_consistency_diversity_gap": 0.3321,
+        "cross_seed_cos_mean": 0.3768,
+        "cross_seed_proto_cos_mean": 0.3768,
+        "cross_seed_cos_max": 0.9283,
+        "cross_seed_cos_p95": 0.7806,
+        "cross_seed_nn_cos_mean": 0.729,
+        "consistency_diversity_gap": 0.1944,
+        "retrieval_seed_proto_top1": 0.7031,
+        "retrieval_seed_proto_top3": 0.9062,
+        "retrieval_utt_top1": 0.5,
+        "retrieval_utt_top3": 0.7031
+      },
+      "ecapa_error": null
+    },
+    "P3_f0_balanced_flow_t1.0": {
+      "condition": "P3_f0_balanced_flow_t1.0",
+      "num_seeds": 16,
+      "num_texts": 4,
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.909,
+        "mean_sec_per_char": 0.1811,
+        "mean_voiced_fraction": 0.7352
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 186.2,
+        "f0_iqr_hz": 83.8,
+        "f0_min_hz": 117.0,
+        "f0_max_hz": 328.5,
+        "f0_band_ratios": {
+          "<160Hz": 0.375,
+          "160-220Hz": 0.25,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.1875
+        },
+        "per_seed_f0_hz": [
+          287.7,
+          230.8,
+          117.0,
+          189.5,
+          246.0,
+          227.4,
+          328.5,
+          152.7,
+          182.8,
+          299.4,
+          150.9,
+          219.7,
+          174.6,
+          148.4,
+          150.3,
+          118.2
+        ]
+      },
+      "refiner": null,
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.585,
+        "same_seed_cos_std": 0.1716,
+        "same_seed_cos_min": 0.161,
+        "cross_utt_cos_mean": 0.2406,
+        "cross_utt_diff_text_cos_mean": 0.2291,
+        "utt_consistency_diversity_gap": 0.3559,
+        "cross_seed_cos_mean": 0.3523,
+        "cross_seed_proto_cos_mean": 0.3523,
+        "cross_seed_cos_max": 0.9361,
+        "cross_seed_cos_p95": 0.705,
+        "cross_seed_nn_cos_mean": 0.6854,
+        "consistency_diversity_gap": 0.2327,
+        "retrieval_seed_proto_top1": 0.7656,
+        "retrieval_seed_proto_top3": 0.9375,
+        "retrieval_utt_top1": 0.5938,
+        "retrieval_utt_top3": 0.7969
+      },
+      "ecapa_error": null
+    }
+  },
+  "novelty": {
+    "prior": "P3_f0_balanced_flow_t1.0",
+    "train_to_train_nn1_dist_mean": 1.7391,
+    "seed_to_train_nn1_dist_mean": 0.6092,
+    "seed_to_train_nn1_dist_min": 0.3491,
+    "seed_to_train_nn1_over_nn2_mean": 0.3798,
+    "nearest_train_top1_ecapa_cos_mean": 0.5995,
+    "nearest_train_top1_ecapa_cos_max": 0.8158,
+    "nearest_train_top3_ecapa_cos_mean": 0.6332,
+    "nearest_train_top3_ecapa_cos_max": 0.8158,
+    "per_seed": [
+      {
+        "seed": 42,
+        "nn1_dist": 1.1714,
+        "nn2_dist": 1.227,
+        "nn1_over_nn2": 0.9547,
+        "top1_nn_ecapa_cos": 0.5835,
+        "max_top3_nn_ecapa_cos": 0.5835,
+        "top3": [
+          {
+            "character_group": "eroge_v2:ac6f1daa96b2871c:bdb19347dc195f8d",
+            "latent_dist": 1.1714,
+            "ecapa_cos": 0.5835
+          },
+          {
+            "character_group": "eroge_v2:fddac1cea440db46:8018769c0731153e",
+            "latent_dist": 1.227,
+            "ecapa_cos": 0.4606
+          },
+          {
+            "character_group": "eroge_v2:d0beff0f0b90ccba:c000f2096eefb7df",
+            "latent_dist": 1.2411,
+            "ecapa_cos": 0.5119
+          }
+        ]
+      },
+      {
+        "seed": 123,
+        "nn1_dist": 0.39,
+        "nn2_dist": 2.4369,
+        "nn1_over_nn2": 0.16,
+        "top1_nn_ecapa_cos": 0.7803,
+        "max_top3_nn_ecapa_cos": 0.7803,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:トラロック",
+            "latent_dist": 0.39,
+            "ecapa_cos": 0.7803
+          },
+          {
+            "character_group": "eroge_v2:057359be608f6058:b0f75d257f5d70eb",
+            "latent_dist": 2.4369,
+            "ecapa_cos": 0.451
+          },
+          {
+            "character_group": "fgo:fgo:鈴鹿御前〔サマバケ〕",
+            "latent_dist": 2.4737,
+            "ecapa_cos": 0.4124
+          }
+        ]
+      },
+      {
+        "seed": 256,
+        "nn1_dist": 0.4722,
+        "nn2_dist": 2.058,
+        "nn1_over_nn2": 0.2295,
+        "top1_nn_ecapa_cos": 0.631,
+        "max_top3_nn_ecapa_cos": 0.631,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:アスクレピオス",
+            "latent_dist": 0.4722,
+            "ecapa_cos": 0.631
+          },
+          {
+            "character_group": "fgo:fgo:卑弥呼",
+            "latent_dist": 2.058,
+            "ecapa_cos": 0.2376
+          },
+          {
+            "character_group": "fgo:fgo:織田信勝",
+            "latent_dist": 2.2281,
+            "ecapa_cos": 0.1118
+          }
+        ]
+      },
+      {
+        "seed": 512,
+        "nn1_dist": 0.4948,
+        "nn2_dist": 1.9017,
+        "nn1_over_nn2": 0.2602,
+        "top1_nn_ecapa_cos": 0.3804,
+        "max_top3_nn_ecapa_cos": 0.3804,
+        "top3": [
+          {
+            "character_group": "genshin:genshin:Yuandai",
+            "latent_dist": 0.4948,
+            "ecapa_cos": 0.3804
+          },
+          {
+            "character_group": "eroge_v2:bb4598b5bede8b84:48bfc7a0f023d564",
+            "latent_dist": 1.9017,
+            "ecapa_cos": -0.0051
+          },
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:09f0618b1116581d",
+            "latent_dist": 2.0187,
+            "ecapa_cos": 0.2455
+          }
+        ]
+      },
+      {
+        "seed": 777,
+        "nn1_dist": 0.4202,
+        "nn2_dist": 1.8158,
+        "nn1_over_nn2": 0.2314,
+        "top1_nn_ecapa_cos": 0.5301,
+        "max_top3_nn_ecapa_cos": 0.5301,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:セタンタ",
+            "latent_dist": 0.4202,
+            "ecapa_cos": 0.5301
+          },
+          {
+            "character_group": "fgo:fgo:鈴鹿御前〔サマバケ〕",
+            "latent_dist": 1.8158,
+            "ecapa_cos": 0.4933
+          },
+          {
+            "character_group": "fgo:fgo:ロクスタ",
+            "latent_dist": 2.0406,
+            "ecapa_cos": 0.2215
+          }
+        ]
+      },
+      {
+        "seed": 1024,
+        "nn1_dist": 0.6713,
+        "nn2_dist": 1.8309,
+        "nn1_over_nn2": 0.3667,
+        "top1_nn_ecapa_cos": 0.4797,
+        "max_top3_nn_ecapa_cos": 0.4797,
+        "top3": [
+          {
+            "character_group": "eroge_v2:fddac1cea440db46:14787658edabb04f",
+            "latent_dist": 0.6713,
+            "ecapa_cos": 0.4797
+          },
+          {
+            "character_group": "eroge_v2:894e2ffbefc25311:be2e657ef3251d50",
+            "latent_dist": 1.8309,
+            "ecapa_cos": 0.208
+          },
+          {
+            "character_group": "eroge_v2:24e86b68849938bd:afbaa536aee33540",
+            "latent_dist": 2.2559,
+            "ecapa_cos": 0.2162
+          }
+        ]
+      },
+      {
+        "seed": 1337,
+        "nn1_dist": 1.0714,
+        "nn2_dist": 1.3541,
+        "nn1_over_nn2": 0.7913,
+        "top1_nn_ecapa_cos": 0.3165,
+        "max_top3_nn_ecapa_cos": 0.6873,
+        "top3": [
+          {
+            "character_group": "eroge_v2:bd37d986b3cc90dd:d97305be38449fe2",
+            "latent_dist": 1.0714,
+            "ecapa_cos": 0.3165
+          },
+          {
+            "character_group": "eroge_v2:bd37d986b3cc90dd:0caf7f235e23124f",
+            "latent_dist": 1.3541,
+            "ecapa_cos": 0.2065
+          },
+          {
+            "character_group": "fgo:fgo:ポール・バニヤン",
+            "latent_dist": 1.4369,
+            "ecapa_cos": 0.6873
+          }
+        ]
+      },
+      {
+        "seed": 2025,
+        "nn1_dist": 0.5185,
+        "nn2_dist": 1.7079,
+        "nn1_over_nn2": 0.3036,
+        "top1_nn_ecapa_cos": 0.7512,
+        "max_top3_nn_ecapa_cos": 0.7686,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:カルナ",
+            "latent_dist": 0.5185,
+            "ecapa_cos": 0.7512
+          },
+          {
+            "character_group": "fgo:fgo:カルナ〔サンタ〕",
+            "latent_dist": 1.7079,
+            "ecapa_cos": 0.7686
+          },
+          {
+            "character_group": "fgo:fgo:坂田金時",
+            "latent_dist": 1.784,
+            "ecapa_cos": 0.6482
+          }
+        ]
+      },
+      {
+        "seed": 3141,
+        "nn1_dist": 0.3794,
+        "nn2_dist": 2.4253,
+        "nn1_over_nn2": 0.1564,
+        "top1_nn_ecapa_cos": 0.644,
+        "max_top3_nn_ecapa_cos": 0.644,
+        "top3": [
+          {
+            "character_group": "genshin:genshin:Lyney",
+            "latent_dist": 0.3794,
+            "ecapa_cos": 0.644
+          },
+          {
+            "character_group": "genshin:genshin:Kaveh",
+            "latent_dist": 2.4253,
+            "ecapa_cos": 0.5033
+          },
+          {
+            "character_group": "eroge_v2:e359c757b0a24e75:bbbb74237c01da1c",
+            "latent_dist": 2.4427,
+            "ecapa_cos": 0.2146
+          }
+        ]
+      },
+      {
+        "seed": 4096,
+        "nn1_dist": 1.215,
+        "nn2_dist": 1.221,
+        "nn1_over_nn2": 0.9951,
+        "top1_nn_ecapa_cos": 0.5989,
+        "max_top3_nn_ecapa_cos": 0.7494,
+        "top3": [
+          {
+            "character_group": "eroge_v2:24e86b68849938bd:65260368cf6c1804",
+            "latent_dist": 1.215,
+            "ecapa_cos": 0.5989
+          },
+          {
+            "character_group": "eroge_v2:4876dfcda25470a4:654e4edb454cb485",
+            "latent_dist": 1.221,
+            "ecapa_cos": 0.6341
+          },
+          {
+            "character_group": "eroge_v2:e359c757b0a24e75:1ae7146655d12861",
+            "latent_dist": 1.2885,
+            "ecapa_cos": 0.7494
+          }
+        ]
+      },
+      {
+        "seed": 5555,
+        "nn1_dist": 0.3928,
+        "nn2_dist": 2.0737,
+        "nn1_over_nn2": 0.1894,
+        "top1_nn_ecapa_cos": 0.6559,
+        "max_top3_nn_ecapa_cos": 0.6559,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:フィン・マックール",
+            "latent_dist": 0.3928,
+            "ecapa_cos": 0.6559
+          },
+          {
+            "character_group": "fgo:fgo:マルタ",
+            "latent_dist": 2.0737,
+            "ecapa_cos": 0.3033
+          },
+          {
+            "character_group": "fgo:fgo:巴御前",
+            "latent_dist": 2.089,
+            "ecapa_cos": 0.1634
+          }
+        ]
+      },
+      {
+        "seed": 6789,
+        "nn1_dist": 0.4793,
+        "nn2_dist": 1.6579,
+        "nn1_over_nn2": 0.2891,
+        "top1_nn_ecapa_cos": 0.7223,
+        "max_top3_nn_ecapa_cos": 0.7223,
+        "top3": [
+          {
+            "character_group": "genshin:genshin:Lisa",
+            "latent_dist": 0.4793,
+            "ecapa_cos": 0.7223
+          },
+          {
+            "character_group": "genshin:genshin:Hu Tao",
+            "latent_dist": 1.6579,
+            "ecapa_cos": 0.5091
+          },
+          {
+            "character_group": "eroge_v2:894e2ffbefc25311:8de6c1501c5a31d8",
+            "latent_dist": 1.7387,
+            "ecapa_cos": 0.0942
+          }
+        ]
+      },
+      {
+        "seed": 7777,
+        "nn1_dist": 0.4488,
+        "nn2_dist": 1.9739,
+        "nn1_over_nn2": 0.2274,
+        "top1_nn_ecapa_cos": 0.7927,
+        "max_top3_nn_ecapa_cos": 0.7927,
+        "top3": [
+          {
+            "character_group": "eroge_v2:91cda77e5e7fc52d:bdc9e1bb012dc72e",
+            "latent_dist": 0.4488,
+            "ecapa_cos": 0.7927
+          },
+          {
+            "character_group": "genshin:genshin:Childe",
+            "latent_dist": 1.9739,
+            "ecapa_cos": 0.6204
+          },
+          {
+            "character_group": "fgo:fgo:シャルルマーニュ",
+            "latent_dist": 2.5058,
+            "ecapa_cos": 0.685
+          }
+        ]
+      },
+      {
+        "seed": 8192,
+        "nn1_dist": 0.3491,
+        "nn2_dist": 2.055,
+        "nn1_over_nn2": 0.1699,
+        "top1_nn_ecapa_cos": 0.8158,
+        "max_top3_nn_ecapa_cos": 0.8158,
+        "top3": [
+          {
+            "character_group": "fgo:fgo:カルナ〔サンタ〕",
+            "latent_dist": 0.3491,
+            "ecapa_cos": 0.8158
+          },
+          {
+            "character_group": "fgo:fgo:カルナ",
+            "latent_dist": 2.055,
+            "ecapa_cos": 0.7847
+          },
+          {
+            "character_group": "fgo:fgo:坂田金時",
+            "latent_dist": 2.4348,
+            "ecapa_cos": 0.6295
+          }
+        ]
+      },
+      {
+        "seed": 9001,
+        "nn1_dist": 0.7471,
+        "nn2_dist": 1.5071,
+        "nn1_over_nn2": 0.4957,
+        "top1_nn_ecapa_cos": 0.1482,
+        "max_top3_nn_ecapa_cos": 0.1482,
+        "top3": [
+          {
+            "character_group": "eroge_v2:fddac1cea440db46:3785926708e997a3",
+            "latent_dist": 0.7471,
+            "ecapa_cos": 0.1482
+          },
+          {
+            "character_group": "eroge_v2:fddac1cea440db46:162ec13de49c206d",
+            "latent_dist": 1.5071,
+            "ecapa_cos": 0.0807
+          },
+          {
+            "character_group": "eroge_v2:ac6f1daa96b2871c:bdb19347dc195f8d",
+            "latent_dist": 1.5115,
+            "ecapa_cos": 0.1098
+          }
+        ]
+      },
+      {
+        "seed": 9999,
+        "nn1_dist": 0.5255,
+        "nn2_dist": 2.0548,
+        "nn1_over_nn2": 0.2558,
+        "top1_nn_ecapa_cos": 0.7619,
+        "max_top3_nn_ecapa_cos": 0.7619,
+        "top3": [
+          {
+            "character_group": "eroge_v2:91cda77e5e7fc52d:46a2e8b412615fed",
+            "latent_dist": 0.5255,
+            "ecapa_cos": 0.7619
+          },
+          {
+            "character_group": "eroge_v2:1ea0487f532def0e:e465ad599a64dd52",
+            "latent_dist": 2.0548,
+            "ecapa_cos": 0.1011
+          },
+          {
+            "character_group": "eroge_v2:812ee18f5982490a:ea87bab9c123ed06",
+            "latent_dist": 2.1812,
+            "ecapa_cos": 0.1935
+          }
+        ]
+      }
+    ]
+  },
+  "novelty_comparison": {
+    "P1_f0_balanced_sphere": {
+      "prior": "P1_f0_balanced_sphere",
+      "train_to_train_nn1_dist_mean": 1.7391,
+      "seed_to_train_nn1_dist_mean": 2.154,
+      "seed_to_train_nn1_dist_min": 1.7213,
+      "seed_to_train_nn1_over_nn2_mean": 0.9604,
+      "nearest_train_top1_ecapa_cos_mean": 0.3438,
+      "nearest_train_top1_ecapa_cos_max": 0.5748,
+      "nearest_train_top3_ecapa_cos_mean": 0.4198,
+      "nearest_train_top3_ecapa_cos_max": 0.6905,
+      "per_seed": [
+        {
+          "seed": 42,
+          "nn1_dist": 2.1468,
+          "nn2_dist": 2.2522,
+          "nn1_over_nn2": 0.9532,
+          "top1_nn_ecapa_cos": 0.4331,
+          "max_top3_nn_ecapa_cos": 0.5164,
+          "top3": [
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:f1cbe4afbda72dbb",
+              "latent_dist": 2.1468,
+              "ecapa_cos": 0.4331
+            },
+            {
+              "character_group": "fgo:fgo:ガレス",
+              "latent_dist": 2.2522,
+              "ecapa_cos": 0.5164
+            },
+            {
+              "character_group": "eroge_v2:fddac1cea440db46:538064bfaff693cb",
+              "latent_dist": 2.2672,
+              "ecapa_cos": 0.4239
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "nn1_dist": 2.2827,
+          "nn2_dist": 2.3001,
+          "nn1_over_nn2": 0.9925,
+          "top1_nn_ecapa_cos": 0.1436,
+          "max_top3_nn_ecapa_cos": 0.2435,
+          "top3": [
+            {
+              "character_group": "arknights:arknights:mizuki",
+              "latent_dist": 2.2827,
+              "ecapa_cos": 0.1436
+            },
+            {
+              "character_group": "genshin:genshin:Xiao",
+              "latent_dist": 2.3001,
+              "ecapa_cos": 0.2435
+            },
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:6b580c8b30108266",
+              "latent_dist": 2.31,
+              "ecapa_cos": -0.0018
+            }
+          ]
+        },
+        {
+          "seed": 256,
+          "nn1_dist": 2.1756,
+          "nn2_dist": 2.2665,
+          "nn1_over_nn2": 0.9599,
+          "top1_nn_ecapa_cos": 0.1476,
+          "max_top3_nn_ecapa_cos": 0.2115,
+          "top3": [
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:8de6c1501c5a31d8",
+              "latent_dist": 2.1756,
+              "ecapa_cos": 0.1476
+            },
+            {
+              "character_group": "eroge_v2:61c45157c67656de:5385b196edb72d42",
+              "latent_dist": 2.2665,
+              "ecapa_cos": 0.2115
+            },
+            {
+              "character_group": "eroge_v2:1ea0487f532def0e:2da47c9cfb6aa8bd",
+              "latent_dist": 2.2784,
+              "ecapa_cos": 0.1559
+            }
+          ]
+        },
+        {
+          "seed": 512,
+          "nn1_dist": 1.7852,
+          "nn2_dist": 1.9873,
+          "nn1_over_nn2": 0.8983,
+          "top1_nn_ecapa_cos": 0.5748,
+          "max_top3_nn_ecapa_cos": 0.5748,
+          "top3": [
+            {
+              "character_group": "eroge_v2:e359c757b0a24e75:4f51888ff6109d17",
+              "latent_dist": 1.7852,
+              "ecapa_cos": 0.5748
+            },
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:11e0cff7d6a156ba",
+              "latent_dist": 1.9873,
+              "ecapa_cos": 0.4209
+            },
+            {
+              "character_group": "eroge_v2:d0beff0f0b90ccba:9738321258f80f06",
+              "latent_dist": 2.0156,
+              "ecapa_cos": 0.3113
+            }
+          ]
+        },
+        {
+          "seed": 777,
+          "nn1_dist": 2.3492,
+          "nn2_dist": 2.3691,
+          "nn1_over_nn2": 0.9916,
+          "top1_nn_ecapa_cos": 0.3163,
+          "max_top3_nn_ecapa_cos": 0.3916,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:ジャガーマン",
+              "latent_dist": 2.3492,
+              "ecapa_cos": 0.3163
+            },
+            {
+              "character_group": "eroge_v2:bd37d986b3cc90dd:2dd7bcaf4992015d",
+              "latent_dist": 2.3691,
+              "ecapa_cos": 0.1921
+            },
+            {
+              "character_group": "eroge_v2:bd37d986b3cc90dd:21af08739c6d450c",
+              "latent_dist": 2.3908,
+              "ecapa_cos": 0.3916
+            }
+          ]
+        },
+        {
+          "seed": 1024,
+          "nn1_dist": 2.3122,
+          "nn2_dist": 2.3728,
+          "nn1_over_nn2": 0.9744,
+          "top1_nn_ecapa_cos": 0.1217,
+          "max_top3_nn_ecapa_cos": 0.2603,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:エレナ・ブラヴァツキー",
+              "latent_dist": 2.3122,
+              "ecapa_cos": 0.1217
+            },
+            {
+              "character_group": "genshin:genshin:Marjorie",
+              "latent_dist": 2.3728,
+              "ecapa_cos": 0.2603
+            },
+            {
+              "character_group": "fgo:fgo:アビゲイル・ウィリアムズ〔夏〕",
+              "latent_dist": 2.3842,
+              "ecapa_cos": 0.0528
+            }
+          ]
+        },
+        {
+          "seed": 1337,
+          "nn1_dist": 2.3083,
+          "nn2_dist": 2.3864,
+          "nn1_over_nn2": 0.9672,
+          "top1_nn_ecapa_cos": 0.1835,
+          "max_top3_nn_ecapa_cos": 0.1835,
+          "top3": [
+            {
+              "character_group": "arknights:arknights:skfire",
+              "latent_dist": 2.3083,
+              "ecapa_cos": 0.1835
+            },
+            {
+              "character_group": "arknights:arknights:ardign",
+              "latent_dist": 2.3864,
+              "ecapa_cos": 0.077
+            },
+            {
+              "character_group": "arknights:arknights:myrrh",
+              "latent_dist": 2.3894,
+              "ecapa_cos": 0.1113
+            }
+          ]
+        },
+        {
+          "seed": 2025,
+          "nn1_dist": 2.1145,
+          "nn2_dist": 2.1232,
+          "nn1_over_nn2": 0.9959,
+          "top1_nn_ecapa_cos": 0.3786,
+          "max_top3_nn_ecapa_cos": 0.3786,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:メカエリチャン",
+              "latent_dist": 2.1145,
+              "ecapa_cos": 0.3786
+            },
+            {
+              "character_group": "fgo:fgo:レオナルド・ダ・ヴィンチ",
+              "latent_dist": 2.1232,
+              "ecapa_cos": 0.309
+            },
+            {
+              "character_group": "fgo:fgo:酒呑童子",
+              "latent_dist": 2.1925,
+              "ecapa_cos": 0.2349
+            }
+          ]
+        },
+        {
+          "seed": 3141,
+          "nn1_dist": 1.9721,
+          "nn2_dist": 2.0502,
+          "nn1_over_nn2": 0.9619,
+          "top1_nn_ecapa_cos": 0.4796,
+          "max_top3_nn_ecapa_cos": 0.5551,
+          "top3": [
+            {
+              "character_group": "eroge_v2:bd37d986b3cc90dd:ed03a1194ffc2c29",
+              "latent_dist": 1.9721,
+              "ecapa_cos": 0.4796
+            },
+            {
+              "character_group": "eroge_v2:ac6f1daa96b2871c:24360c4527b9c848",
+              "latent_dist": 2.0502,
+              "ecapa_cos": 0.5071
+            },
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:2b38d57a247c02bd",
+              "latent_dist": 2.0517,
+              "ecapa_cos": 0.5551
+            }
+          ]
+        },
+        {
+          "seed": 4096,
+          "nn1_dist": 1.7213,
+          "nn2_dist": 2.0096,
+          "nn1_over_nn2": 0.8565,
+          "top1_nn_ecapa_cos": 0.4593,
+          "max_top3_nn_ecapa_cos": 0.6905,
+          "top3": [
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:7137a785025d466a",
+              "latent_dist": 1.7213,
+              "ecapa_cos": 0.4593
+            },
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:617454b651666f4c",
+              "latent_dist": 2.0096,
+              "ecapa_cos": 0.6905
+            },
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:b66b08239005fd98",
+              "latent_dist": 2.0152,
+              "ecapa_cos": 0.5332
+            }
+          ]
+        },
+        {
+          "seed": 5555,
+          "nn1_dist": 2.312,
+          "nn2_dist": 2.3552,
+          "nn1_over_nn2": 0.9817,
+          "top1_nn_ecapa_cos": 0.3451,
+          "max_top3_nn_ecapa_cos": 0.3451,
+          "top3": [
+            {
+              "character_group": "eroge_v2:1ea0487f532def0e:fc91195b99e734e1",
+              "latent_dist": 2.312,
+              "ecapa_cos": 0.3451
+            },
+            {
+              "character_group": "eroge_v2:812ee18f5982490a:a736be0d2b9c98ab",
+              "latent_dist": 2.3552,
+              "ecapa_cos": 0.0909
+            },
+            {
+              "character_group": "eroge_v2:ac6f1daa96b2871c:a4cc81fabd0f0063",
+              "latent_dist": 2.4091,
+              "ecapa_cos": 0.1556
+            }
+          ]
+        },
+        {
+          "seed": 6789,
+          "nn1_dist": 2.4033,
+          "nn2_dist": 2.4046,
+          "nn1_over_nn2": 0.9995,
+          "top1_nn_ecapa_cos": 0.3648,
+          "max_top3_nn_ecapa_cos": 0.3648,
+          "top3": [
+            {
+              "character_group": "eroge_v2:61c45157c67656de:f9eb63de209047a8",
+              "latent_dist": 2.4033,
+              "ecapa_cos": 0.3648
+            },
+            {
+              "character_group": "eroge_v2:61c45157c67656de:fff1d50cb589c5f9",
+              "latent_dist": 2.4046,
+              "ecapa_cos": 0.219
+            },
+            {
+              "character_group": "eroge_v2:bb4598b5bede8b84:9b07cc9b817ee3a5",
+              "latent_dist": 2.4311,
+              "ecapa_cos": 0.2349
+            }
+          ]
+        },
+        {
+          "seed": 7777,
+          "nn1_dist": 2.0947,
+          "nn2_dist": 2.2312,
+          "nn1_over_nn2": 0.9388,
+          "top1_nn_ecapa_cos": 0.3633,
+          "max_top3_nn_ecapa_cos": 0.623,
+          "top3": [
+            {
+              "character_group": "eroge_v2:bd37d986b3cc90dd:1cd689548e3831b2",
+              "latent_dist": 2.0947,
+              "ecapa_cos": 0.3633
+            },
+            {
+              "character_group": "eroge_v2:ac6f1daa96b2871c:40cc0eabfff91808",
+              "latent_dist": 2.2312,
+              "ecapa_cos": 0.5436
+            },
+            {
+              "character_group": "genshin:genshin:Hu Tao",
+              "latent_dist": 2.2774,
+              "ecapa_cos": 0.623
+            }
+          ]
+        },
+        {
+          "seed": 8192,
+          "nn1_dist": 2.1098,
+          "nn2_dist": 2.1442,
+          "nn1_over_nn2": 0.984,
+          "top1_nn_ecapa_cos": 0.5047,
+          "max_top3_nn_ecapa_cos": 0.6052,
+          "top3": [
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:8e3f77c0f64dcf6a",
+              "latent_dist": 2.1098,
+              "ecapa_cos": 0.5047
+            },
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:8088ea3a76eb6720",
+              "latent_dist": 2.1442,
+              "ecapa_cos": 0.1982
+            },
+            {
+              "character_group": "fgo:fgo:アルトリア・キャスター",
+              "latent_dist": 2.1645,
+              "ecapa_cos": 0.6052
+            }
+          ]
+        },
+        {
+          "seed": 9001,
+          "nn1_dist": 2.1761,
+          "nn2_dist": 2.2999,
+          "nn1_over_nn2": 0.9462,
+          "top1_nn_ecapa_cos": 0.4119,
+          "max_top3_nn_ecapa_cos": 0.4119,
+          "top3": [
+            {
+              "character_group": "eroge_v2:61c45157c67656de:577b7d6eb34cf50e",
+              "latent_dist": 2.1761,
+              "ecapa_cos": 0.4119
+            },
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:c3e0d5a3b8227db3",
+              "latent_dist": 2.2999,
+              "ecapa_cos": 0.227
+            },
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:a6962ccf75de7724",
+              "latent_dist": 2.3271,
+              "ecapa_cos": 0.23
+            }
+          ]
+        },
+        {
+          "seed": 9999,
+          "nn1_dist": 2.1998,
+          "nn2_dist": 2.2814,
+          "nn1_over_nn2": 0.9642,
+          "top1_nn_ecapa_cos": 0.2728,
+          "max_top3_nn_ecapa_cos": 0.3618,
+          "top3": [
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:82bd7312a0b13de3",
+              "latent_dist": 2.1998,
+              "ecapa_cos": 0.2728
+            },
+            {
+              "character_group": "fgo:fgo:鈴鹿御前〔サマバケ〕",
+              "latent_dist": 2.2814,
+              "ecapa_cos": 0.129
+            },
+            {
+              "character_group": "fgo:fgo:ソドムズビースト／ドラコー",
+              "latent_dist": 2.321,
+              "ecapa_cos": 0.3618
+            }
+          ]
+        }
+      ]
+    },
+    "P2_f0_balanced_gmm_t1.0": {
+      "prior": "P2_f0_balanced_gmm_t1.0",
+      "train_to_train_nn1_dist_mean": 1.7391,
+      "seed_to_train_nn1_dist_mean": 2.2554,
+      "seed_to_train_nn1_dist_min": 1.5404,
+      "seed_to_train_nn1_over_nn2_mean": 0.9783,
+      "nearest_train_top1_ecapa_cos_mean": 0.3608,
+      "nearest_train_top1_ecapa_cos_max": 0.6931,
+      "nearest_train_top3_ecapa_cos_mean": 0.4396,
+      "nearest_train_top3_ecapa_cos_max": 0.729,
+      "per_seed": [
+        {
+          "seed": 42,
+          "nn1_dist": 2.1693,
+          "nn2_dist": 2.212,
+          "nn1_over_nn2": 0.9807,
+          "top1_nn_ecapa_cos": 0.271,
+          "max_top3_nn_ecapa_cos": 0.271,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:ＢＢ",
+              "latent_dist": 2.1693,
+              "ecapa_cos": 0.271
+            },
+            {
+              "character_group": "fgo:fgo:ジャンヌ・ダルク〔オルタ〕",
+              "latent_dist": 2.212,
+              "ecapa_cos": 0.2458
+            },
+            {
+              "character_group": "fgo:fgo:葛飾北斎",
+              "latent_dist": 2.2246,
+              "ecapa_cos": 0.1629
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "nn1_dist": 2.0525,
+          "nn2_dist": 2.1645,
+          "nn1_over_nn2": 0.9483,
+          "top1_nn_ecapa_cos": 0.2222,
+          "max_top3_nn_ecapa_cos": 0.2292,
+          "top3": [
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:8de6c1501c5a31d8",
+              "latent_dist": 2.0525,
+              "ecapa_cos": 0.2222
+            },
+            {
+              "character_group": "eroge_v2:9df947323460a648:50ef6888636be25f",
+              "latent_dist": 2.1645,
+              "ecapa_cos": 0.2292
+            },
+            {
+              "character_group": "fgo:fgo:玄奘三蔵",
+              "latent_dist": 2.1963,
+              "ecapa_cos": 0.1852
+            }
+          ]
+        },
+        {
+          "seed": 256,
+          "nn1_dist": 2.5462,
+          "nn2_dist": 2.5539,
+          "nn1_over_nn2": 0.997,
+          "top1_nn_ecapa_cos": -0.0091,
+          "max_top3_nn_ecapa_cos": 0.0737,
+          "top3": [
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:b66b08239005fd98",
+              "latent_dist": 2.5462,
+              "ecapa_cos": -0.0091
+            },
+            {
+              "character_group": "eroge_v2:e359c757b0a24e75:30bc92733e349336",
+              "latent_dist": 2.5539,
+              "ecapa_cos": 0.0737
+            },
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:8bbba4c7c889b838",
+              "latent_dist": 2.6139,
+              "ecapa_cos": 0.0652
+            }
+          ]
+        },
+        {
+          "seed": 512,
+          "nn1_dist": 2.7394,
+          "nn2_dist": 2.7849,
+          "nn1_over_nn2": 0.9837,
+          "top1_nn_ecapa_cos": 0.1908,
+          "max_top3_nn_ecapa_cos": 0.1908,
+          "top3": [
+            {
+              "character_group": "eroge_v2:1ea0487f532def0e:ab165d39446168b9",
+              "latent_dist": 2.7394,
+              "ecapa_cos": 0.1908
+            },
+            {
+              "character_group": "eroge_v2:1ea0487f532def0e:d9c0ac3d5b9234e2",
+              "latent_dist": 2.7849,
+              "ecapa_cos": 0.1484
+            },
+            {
+              "character_group": "eroge_v2:ac6f1daa96b2871c:40cc0eabfff91808",
+              "latent_dist": 2.7943,
+              "ecapa_cos": 0.0694
+            }
+          ]
+        },
+        {
+          "seed": 777,
+          "nn1_dist": 1.618,
+          "nn2_dist": 1.6948,
+          "nn1_over_nn2": 0.9547,
+          "top1_nn_ecapa_cos": 0.6317,
+          "max_top3_nn_ecapa_cos": 0.6317,
+          "top3": [
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:ad084cd885f331a8",
+              "latent_dist": 1.618,
+              "ecapa_cos": 0.6317
+            },
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:d44181854699cf78",
+              "latent_dist": 1.6948,
+              "ecapa_cos": 0.6106
+            },
+            {
+              "character_group": "eroge_v2:fddac1cea440db46:cb38ed8615f5e88a",
+              "latent_dist": 1.6958,
+              "ecapa_cos": 0.5209
+            }
+          ]
+        },
+        {
+          "seed": 1024,
+          "nn1_dist": 1.9579,
+          "nn2_dist": 2.0136,
+          "nn1_over_nn2": 0.9723,
+          "top1_nn_ecapa_cos": 0.3504,
+          "max_top3_nn_ecapa_cos": 0.4851,
+          "top3": [
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:1fdee2dfb9660227",
+              "latent_dist": 1.9579,
+              "ecapa_cos": 0.3504
+            },
+            {
+              "character_group": "eroge_v2:1ea0487f532def0e:20c65d80d84026da",
+              "latent_dist": 2.0136,
+              "ecapa_cos": 0.4411
+            },
+            {
+              "character_group": "genshin:genshin:Sangonomiya Kokomi",
+              "latent_dist": 2.0215,
+              "ecapa_cos": 0.4851
+            }
+          ]
+        },
+        {
+          "seed": 1337,
+          "nn1_dist": 2.3193,
+          "nn2_dist": 2.4054,
+          "nn1_over_nn2": 0.9642,
+          "top1_nn_ecapa_cos": 0.5683,
+          "max_top3_nn_ecapa_cos": 0.5683,
+          "top3": [
+            {
+              "character_group": "arknights:arknights:kafka",
+              "latent_dist": 2.3193,
+              "ecapa_cos": 0.5683
+            },
+            {
+              "character_group": "arknights:arknights:bstalk",
+              "latent_dist": 2.4054,
+              "ecapa_cos": 0.3697
+            },
+            {
+              "character_group": "arknights:arknights:flamtl",
+              "latent_dist": 2.4109,
+              "ecapa_cos": 0.5201
+            }
+          ]
+        },
+        {
+          "seed": 2025,
+          "nn1_dist": 2.4368,
+          "nn2_dist": 2.4683,
+          "nn1_over_nn2": 0.9872,
+          "top1_nn_ecapa_cos": 0.5132,
+          "max_top3_nn_ecapa_cos": 0.6015,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:フランケンシュタイン",
+              "latent_dist": 2.4368,
+              "ecapa_cos": 0.5132
+            },
+            {
+              "character_group": "fgo:fgo:アルトリア・ペンドラゴン〔リリィ〕",
+              "latent_dist": 2.4683,
+              "ecapa_cos": 0.5874
+            },
+            {
+              "character_group": "fgo:fgo:マリー・アントワネット",
+              "latent_dist": 2.4703,
+              "ecapa_cos": 0.6015
+            }
+          ]
+        },
+        {
+          "seed": 3141,
+          "nn1_dist": 1.9675,
+          "nn2_dist": 1.9788,
+          "nn1_over_nn2": 0.9943,
+          "top1_nn_ecapa_cos": 0.2773,
+          "max_top3_nn_ecapa_cos": 0.4228,
+          "top3": [
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:afbaa536aee33540",
+              "latent_dist": 1.9675,
+              "ecapa_cos": 0.2773
+            },
+            {
+              "character_group": "genshin:genshin:Qiqi",
+              "latent_dist": 1.9788,
+              "ecapa_cos": 0.3563
+            },
+            {
+              "character_group": "eroge_v2:1ea0487f532def0e:41a32268e7f7b990",
+              "latent_dist": 2.0242,
+              "ecapa_cos": 0.4228
+            }
+          ]
+        },
+        {
+          "seed": 4096,
+          "nn1_dist": 2.3932,
+          "nn2_dist": 2.5083,
+          "nn1_over_nn2": 0.9541,
+          "top1_nn_ecapa_cos": 0.1591,
+          "max_top3_nn_ecapa_cos": 0.2485,
+          "top3": [
+            {
+              "character_group": "eroge_v2:e359c757b0a24e75:81d34687e1fa382c",
+              "latent_dist": 2.3932,
+              "ecapa_cos": 0.1591
+            },
+            {
+              "character_group": "eroge_v2:61c45157c67656de:93f24c35dd6f35f9",
+              "latent_dist": 2.5083,
+              "ecapa_cos": 0.1435
+            },
+            {
+              "character_group": "eroge_v2:9df947323460a648:0b0c127e550fa24d",
+              "latent_dist": 2.5185,
+              "ecapa_cos": 0.2485
+            }
+          ]
+        },
+        {
+          "seed": 5555,
+          "nn1_dist": 1.5404,
+          "nn2_dist": 1.5512,
+          "nn1_over_nn2": 0.993,
+          "top1_nn_ecapa_cos": 0.5745,
+          "max_top3_nn_ecapa_cos": 0.6101,
+          "top3": [
+            {
+              "character_group": "eroge_v2:bb4598b5bede8b84:9b07cc9b817ee3a5",
+              "latent_dist": 1.5404,
+              "ecapa_cos": 0.5745
+            },
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:3ce4e47e61a306b5",
+              "latent_dist": 1.5512,
+              "ecapa_cos": 0.4446
+            },
+            {
+              "character_group": "eroge_v2:e359c757b0a24e75:865747003f699db0",
+              "latent_dist": 1.5693,
+              "ecapa_cos": 0.6101
+            }
+          ]
+        },
+        {
+          "seed": 6789,
+          "nn1_dist": 2.3049,
+          "nn2_dist": 2.3185,
+          "nn1_over_nn2": 0.9941,
+          "top1_nn_ecapa_cos": 0.1419,
+          "max_top3_nn_ecapa_cos": 0.729,
+          "top3": [
+            {
+              "character_group": "eroge_v2:812ee18f5982490a:a736be0d2b9c98ab",
+              "latent_dist": 2.3049,
+              "ecapa_cos": 0.1419
+            },
+            {
+              "character_group": "arknights:arknights:gravel",
+              "latent_dist": 2.3185,
+              "ecapa_cos": 0.1302
+            },
+            {
+              "character_group": "eroge_v2:91cda77e5e7fc52d:46a2e8b412615fed",
+              "latent_dist": 2.3331,
+              "ecapa_cos": 0.729
+            }
+          ]
+        },
+        {
+          "seed": 7777,
+          "nn1_dist": 2.2001,
+          "nn2_dist": 2.2193,
+          "nn1_over_nn2": 0.9914,
+          "top1_nn_ecapa_cos": 0.5366,
+          "max_top3_nn_ecapa_cos": 0.5366,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:シャルロット・コルデー",
+              "latent_dist": 2.2001,
+              "ecapa_cos": 0.5366
+            },
+            {
+              "character_group": "fgo:fgo:長尾景虎",
+              "latent_dist": 2.2193,
+              "ecapa_cos": 0.2636
+            },
+            {
+              "character_group": "eroge_v2:bd37d986b3cc90dd:47913d211cd09959",
+              "latent_dist": 2.2307,
+              "ecapa_cos": 0.3372
+            }
+          ]
+        },
+        {
+          "seed": 8192,
+          "nn1_dist": 1.8471,
+          "nn2_dist": 1.9096,
+          "nn1_over_nn2": 0.9673,
+          "top1_nn_ecapa_cos": 0.6931,
+          "max_top3_nn_ecapa_cos": 0.6931,
+          "top3": [
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:617454b651666f4c",
+              "latent_dist": 1.8471,
+              "ecapa_cos": 0.6931
+            },
+            {
+              "character_group": "genshin:genshin:Dori",
+              "latent_dist": 1.9096,
+              "ecapa_cos": 0.5373
+            },
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:8de6c1501c5a31d8",
+              "latent_dist": 1.9223,
+              "ecapa_cos": 0.408
+            }
+          ]
+        },
+        {
+          "seed": 9001,
+          "nn1_dist": 3.007,
+          "nn2_dist": 3.0688,
+          "nn1_over_nn2": 0.9799,
+          "top1_nn_ecapa_cos": 0.0907,
+          "max_top3_nn_ecapa_cos": 0.1809,
+          "top3": [
+            {
+              "character_group": "arknights:arknights:ardign",
+              "latent_dist": 3.007,
+              "ecapa_cos": 0.0907
+            },
+            {
+              "character_group": "eroge_v2:bb4598b5bede8b84:a80210711cf96cd6",
+              "latent_dist": 3.0688,
+              "ecapa_cos": 0.1286
+            },
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:965d3aa45b4cb8fe",
+              "latent_dist": 3.105,
+              "ecapa_cos": 0.1809
+            }
+          ]
+        },
+        {
+          "seed": 9999,
+          "nn1_dist": 2.9874,
+          "nn2_dist": 3.0154,
+          "nn1_over_nn2": 0.9907,
+          "top1_nn_ecapa_cos": 0.5617,
+          "max_top3_nn_ecapa_cos": 0.5617,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:チャールズ・バベッジ",
+              "latent_dist": 2.9874,
+              "ecapa_cos": 0.5617
+            },
+            {
+              "character_group": "fgo:fgo:蒼崎青子",
+              "latent_dist": 3.0154,
+              "ecapa_cos": 0.1724
+            },
+            {
+              "character_group": "arknights:arknights:ardign",
+              "latent_dist": 3.0158,
+              "ecapa_cos": 0.0407
+            }
+          ]
+        }
+      ]
+    },
+    "P3_f0_balanced_flow_t1.0": {
+      "prior": "P3_f0_balanced_flow_t1.0",
+      "train_to_train_nn1_dist_mean": 1.7391,
+      "seed_to_train_nn1_dist_mean": 0.6092,
+      "seed_to_train_nn1_dist_min": 0.3491,
+      "seed_to_train_nn1_over_nn2_mean": 0.3798,
+      "nearest_train_top1_ecapa_cos_mean": 0.5995,
+      "nearest_train_top1_ecapa_cos_max": 0.8158,
+      "nearest_train_top3_ecapa_cos_mean": 0.6332,
+      "nearest_train_top3_ecapa_cos_max": 0.8158,
+      "per_seed": [
+        {
+          "seed": 42,
+          "nn1_dist": 1.1714,
+          "nn2_dist": 1.227,
+          "nn1_over_nn2": 0.9547,
+          "top1_nn_ecapa_cos": 0.5835,
+          "max_top3_nn_ecapa_cos": 0.5835,
+          "top3": [
+            {
+              "character_group": "eroge_v2:ac6f1daa96b2871c:bdb19347dc195f8d",
+              "latent_dist": 1.1714,
+              "ecapa_cos": 0.5835
+            },
+            {
+              "character_group": "eroge_v2:fddac1cea440db46:8018769c0731153e",
+              "latent_dist": 1.227,
+              "ecapa_cos": 0.4606
+            },
+            {
+              "character_group": "eroge_v2:d0beff0f0b90ccba:c000f2096eefb7df",
+              "latent_dist": 1.2411,
+              "ecapa_cos": 0.5119
+            }
+          ]
+        },
+        {
+          "seed": 123,
+          "nn1_dist": 0.39,
+          "nn2_dist": 2.4369,
+          "nn1_over_nn2": 0.16,
+          "top1_nn_ecapa_cos": 0.7803,
+          "max_top3_nn_ecapa_cos": 0.7803,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:トラロック",
+              "latent_dist": 0.39,
+              "ecapa_cos": 0.7803
+            },
+            {
+              "character_group": "eroge_v2:057359be608f6058:b0f75d257f5d70eb",
+              "latent_dist": 2.4369,
+              "ecapa_cos": 0.451
+            },
+            {
+              "character_group": "fgo:fgo:鈴鹿御前〔サマバケ〕",
+              "latent_dist": 2.4737,
+              "ecapa_cos": 0.4124
+            }
+          ]
+        },
+        {
+          "seed": 256,
+          "nn1_dist": 0.4722,
+          "nn2_dist": 2.058,
+          "nn1_over_nn2": 0.2295,
+          "top1_nn_ecapa_cos": 0.631,
+          "max_top3_nn_ecapa_cos": 0.631,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:アスクレピオス",
+              "latent_dist": 0.4722,
+              "ecapa_cos": 0.631
+            },
+            {
+              "character_group": "fgo:fgo:卑弥呼",
+              "latent_dist": 2.058,
+              "ecapa_cos": 0.2376
+            },
+            {
+              "character_group": "fgo:fgo:織田信勝",
+              "latent_dist": 2.2281,
+              "ecapa_cos": 0.1118
+            }
+          ]
+        },
+        {
+          "seed": 512,
+          "nn1_dist": 0.4948,
+          "nn2_dist": 1.9017,
+          "nn1_over_nn2": 0.2602,
+          "top1_nn_ecapa_cos": 0.3804,
+          "max_top3_nn_ecapa_cos": 0.3804,
+          "top3": [
+            {
+              "character_group": "genshin:genshin:Yuandai",
+              "latent_dist": 0.4948,
+              "ecapa_cos": 0.3804
+            },
+            {
+              "character_group": "eroge_v2:bb4598b5bede8b84:48bfc7a0f023d564",
+              "latent_dist": 1.9017,
+              "ecapa_cos": -0.0051
+            },
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:09f0618b1116581d",
+              "latent_dist": 2.0187,
+              "ecapa_cos": 0.2455
+            }
+          ]
+        },
+        {
+          "seed": 777,
+          "nn1_dist": 0.4202,
+          "nn2_dist": 1.8158,
+          "nn1_over_nn2": 0.2314,
+          "top1_nn_ecapa_cos": 0.5301,
+          "max_top3_nn_ecapa_cos": 0.5301,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:セタンタ",
+              "latent_dist": 0.4202,
+              "ecapa_cos": 0.5301
+            },
+            {
+              "character_group": "fgo:fgo:鈴鹿御前〔サマバケ〕",
+              "latent_dist": 1.8158,
+              "ecapa_cos": 0.4933
+            },
+            {
+              "character_group": "fgo:fgo:ロクスタ",
+              "latent_dist": 2.0406,
+              "ecapa_cos": 0.2215
+            }
+          ]
+        },
+        {
+          "seed": 1024,
+          "nn1_dist": 0.6713,
+          "nn2_dist": 1.8309,
+          "nn1_over_nn2": 0.3667,
+          "top1_nn_ecapa_cos": 0.4797,
+          "max_top3_nn_ecapa_cos": 0.4797,
+          "top3": [
+            {
+              "character_group": "eroge_v2:fddac1cea440db46:14787658edabb04f",
+              "latent_dist": 0.6713,
+              "ecapa_cos": 0.4797
+            },
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:be2e657ef3251d50",
+              "latent_dist": 1.8309,
+              "ecapa_cos": 0.208
+            },
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:afbaa536aee33540",
+              "latent_dist": 2.2559,
+              "ecapa_cos": 0.2162
+            }
+          ]
+        },
+        {
+          "seed": 1337,
+          "nn1_dist": 1.0714,
+          "nn2_dist": 1.3541,
+          "nn1_over_nn2": 0.7913,
+          "top1_nn_ecapa_cos": 0.3165,
+          "max_top3_nn_ecapa_cos": 0.6873,
+          "top3": [
+            {
+              "character_group": "eroge_v2:bd37d986b3cc90dd:d97305be38449fe2",
+              "latent_dist": 1.0714,
+              "ecapa_cos": 0.3165
+            },
+            {
+              "character_group": "eroge_v2:bd37d986b3cc90dd:0caf7f235e23124f",
+              "latent_dist": 1.3541,
+              "ecapa_cos": 0.2065
+            },
+            {
+              "character_group": "fgo:fgo:ポール・バニヤン",
+              "latent_dist": 1.4369,
+              "ecapa_cos": 0.6873
+            }
+          ]
+        },
+        {
+          "seed": 2025,
+          "nn1_dist": 0.5185,
+          "nn2_dist": 1.7079,
+          "nn1_over_nn2": 0.3036,
+          "top1_nn_ecapa_cos": 0.7512,
+          "max_top3_nn_ecapa_cos": 0.7686,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:カルナ",
+              "latent_dist": 0.5185,
+              "ecapa_cos": 0.7512
+            },
+            {
+              "character_group": "fgo:fgo:カルナ〔サンタ〕",
+              "latent_dist": 1.7079,
+              "ecapa_cos": 0.7686
+            },
+            {
+              "character_group": "fgo:fgo:坂田金時",
+              "latent_dist": 1.784,
+              "ecapa_cos": 0.6482
+            }
+          ]
+        },
+        {
+          "seed": 3141,
+          "nn1_dist": 0.3794,
+          "nn2_dist": 2.4253,
+          "nn1_over_nn2": 0.1564,
+          "top1_nn_ecapa_cos": 0.644,
+          "max_top3_nn_ecapa_cos": 0.644,
+          "top3": [
+            {
+              "character_group": "genshin:genshin:Lyney",
+              "latent_dist": 0.3794,
+              "ecapa_cos": 0.644
+            },
+            {
+              "character_group": "genshin:genshin:Kaveh",
+              "latent_dist": 2.4253,
+              "ecapa_cos": 0.5033
+            },
+            {
+              "character_group": "eroge_v2:e359c757b0a24e75:bbbb74237c01da1c",
+              "latent_dist": 2.4427,
+              "ecapa_cos": 0.2146
+            }
+          ]
+        },
+        {
+          "seed": 4096,
+          "nn1_dist": 1.215,
+          "nn2_dist": 1.221,
+          "nn1_over_nn2": 0.9951,
+          "top1_nn_ecapa_cos": 0.5989,
+          "max_top3_nn_ecapa_cos": 0.7494,
+          "top3": [
+            {
+              "character_group": "eroge_v2:24e86b68849938bd:65260368cf6c1804",
+              "latent_dist": 1.215,
+              "ecapa_cos": 0.5989
+            },
+            {
+              "character_group": "eroge_v2:4876dfcda25470a4:654e4edb454cb485",
+              "latent_dist": 1.221,
+              "ecapa_cos": 0.6341
+            },
+            {
+              "character_group": "eroge_v2:e359c757b0a24e75:1ae7146655d12861",
+              "latent_dist": 1.2885,
+              "ecapa_cos": 0.7494
+            }
+          ]
+        },
+        {
+          "seed": 5555,
+          "nn1_dist": 0.3928,
+          "nn2_dist": 2.0737,
+          "nn1_over_nn2": 0.1894,
+          "top1_nn_ecapa_cos": 0.6559,
+          "max_top3_nn_ecapa_cos": 0.6559,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:フィン・マックール",
+              "latent_dist": 0.3928,
+              "ecapa_cos": 0.6559
+            },
+            {
+              "character_group": "fgo:fgo:マルタ",
+              "latent_dist": 2.0737,
+              "ecapa_cos": 0.3033
+            },
+            {
+              "character_group": "fgo:fgo:巴御前",
+              "latent_dist": 2.089,
+              "ecapa_cos": 0.1634
+            }
+          ]
+        },
+        {
+          "seed": 6789,
+          "nn1_dist": 0.4793,
+          "nn2_dist": 1.6579,
+          "nn1_over_nn2": 0.2891,
+          "top1_nn_ecapa_cos": 0.7223,
+          "max_top3_nn_ecapa_cos": 0.7223,
+          "top3": [
+            {
+              "character_group": "genshin:genshin:Lisa",
+              "latent_dist": 0.4793,
+              "ecapa_cos": 0.7223
+            },
+            {
+              "character_group": "genshin:genshin:Hu Tao",
+              "latent_dist": 1.6579,
+              "ecapa_cos": 0.5091
+            },
+            {
+              "character_group": "eroge_v2:894e2ffbefc25311:8de6c1501c5a31d8",
+              "latent_dist": 1.7387,
+              "ecapa_cos": 0.0942
+            }
+          ]
+        },
+        {
+          "seed": 7777,
+          "nn1_dist": 0.4488,
+          "nn2_dist": 1.9739,
+          "nn1_over_nn2": 0.2274,
+          "top1_nn_ecapa_cos": 0.7927,
+          "max_top3_nn_ecapa_cos": 0.7927,
+          "top3": [
+            {
+              "character_group": "eroge_v2:91cda77e5e7fc52d:bdc9e1bb012dc72e",
+              "latent_dist": 0.4488,
+              "ecapa_cos": 0.7927
+            },
+            {
+              "character_group": "genshin:genshin:Childe",
+              "latent_dist": 1.9739,
+              "ecapa_cos": 0.6204
+            },
+            {
+              "character_group": "fgo:fgo:シャルルマーニュ",
+              "latent_dist": 2.5058,
+              "ecapa_cos": 0.685
+            }
+          ]
+        },
+        {
+          "seed": 8192,
+          "nn1_dist": 0.3491,
+          "nn2_dist": 2.055,
+          "nn1_over_nn2": 0.1699,
+          "top1_nn_ecapa_cos": 0.8158,
+          "max_top3_nn_ecapa_cos": 0.8158,
+          "top3": [
+            {
+              "character_group": "fgo:fgo:カルナ〔サンタ〕",
+              "latent_dist": 0.3491,
+              "ecapa_cos": 0.8158
+            },
+            {
+              "character_group": "fgo:fgo:カルナ",
+              "latent_dist": 2.055,
+              "ecapa_cos": 0.7847
+            },
+            {
+              "character_group": "fgo:fgo:坂田金時",
+              "latent_dist": 2.4348,
+              "ecapa_cos": 0.6295
+            }
+          ]
+        },
+        {
+          "seed": 9001,
+          "nn1_dist": 0.7471,
+          "nn2_dist": 1.5071,
+          "nn1_over_nn2": 0.4957,
+          "top1_nn_ecapa_cos": 0.1482,
+          "max_top3_nn_ecapa_cos": 0.1482,
+          "top3": [
+            {
+              "character_group": "eroge_v2:fddac1cea440db46:3785926708e997a3",
+              "latent_dist": 0.7471,
+              "ecapa_cos": 0.1482
+            },
+            {
+              "character_group": "eroge_v2:fddac1cea440db46:162ec13de49c206d",
+              "latent_dist": 1.5071,
+              "ecapa_cos": 0.0807
+            },
+            {
+              "character_group": "eroge_v2:ac6f1daa96b2871c:bdb19347dc195f8d",
+              "latent_dist": 1.5115,
+              "ecapa_cos": 0.1098
+            }
+          ]
+        },
+        {
+          "seed": 9999,
+          "nn1_dist": 0.5255,
+          "nn2_dist": 2.0548,
+          "nn1_over_nn2": 0.2558,
+          "top1_nn_ecapa_cos": 0.7619,
+          "max_top3_nn_ecapa_cos": 0.7619,
+          "top3": [
+            {
+              "character_group": "eroge_v2:91cda77e5e7fc52d:46a2e8b412615fed",
+              "latent_dist": 0.5255,
+              "ecapa_cos": 0.7619
+            },
+            {
+              "character_group": "eroge_v2:1ea0487f532def0e:e465ad599a64dd52",
+              "latent_dist": 2.0548,
+              "ecapa_cos": 0.1011
+            },
+            {
+              "character_group": "eroge_v2:812ee18f5982490a:ea87bab9c123ed06",
+              "latent_dist": 2.1812,
+              "ecapa_cos": 0.1935
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "extension_smoke": {
+    "prior": "P3_f0_balanced_flow_t1.0",
+    "blend": [
+      {
+        "alpha": 0.0,
+        "seed_low": 256,
+        "seed_high": 1337,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/audio/smoke_P3_f0_balanced_flow_t1.0/blend_256_to_1337_a0.0.wav",
+        "f0_median_hz": 121.2,
+        "duration_sec": 4.8,
+        "healthy": true
+      },
+      {
+        "alpha": 0.5,
+        "seed_low": 256,
+        "seed_high": 1337,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/audio/smoke_P3_f0_balanced_flow_t1.0/blend_256_to_1337_a0.5.wav",
+        "f0_median_hz": 262.2,
+        "duration_sec": 5.36,
+        "healthy": true,
+        "cos_to_low": 0.136,
+        "cos_to_high": 0.3052
+      },
+      {
+        "alpha": 1.0,
+        "seed_low": 256,
+        "seed_high": 1337,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/audio/smoke_P3_f0_balanced_flow_t1.0/blend_256_to_1337_a1.0.wav",
+        "f0_median_hz": 446.5,
+        "duration_sec": 5.84,
+        "healthy": true
+      }
+    ],
+    "caption": [
+      {
+        "tag": "neutral_empty",
+        "seed": 512,
+        "caption": "",
+        "cfg_scale_caption": 0.0,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/audio/smoke_P3_f0_balanced_flow_t1.0/caption_seed_512_neutral_empty.wav",
+        "f0_median_hz": 189.4,
+        "duration_sec": 6.2,
+        "healthy": true,
+        "cos_to_empty_caption": 1.0
+      },
+      {
+        "tag": "calm_low_slow",
+        "seed": 512,
+        "caption": "落ち着いた低いトーンでゆっくり話す",
+        "cfg_scale_caption": 3.0,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/audio/smoke_P3_f0_balanced_flow_t1.0/caption_seed_512_calm_low_slow.wav",
+        "f0_median_hz": 186.7,
+        "duration_sec": 6.68,
+        "healthy": true,
+        "cos_to_empty_caption": 0.685
+      },
+      {
+        "tag": "bright_energetic",
+        "seed": 512,
+        "caption": "明るく元気いっぱいに楽しそうに話す",
+        "cfg_scale_caption": 3.0,
+        "wav_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/audio/smoke_P3_f0_balanced_flow_t1.0/caption_seed_512_bright_energetic.wav",
+        "f0_median_hz": 195.9,
+        "duration_sec": 6.2,
+        "healthy": true,
+        "cos_to_empty_caption": 0.7111
+      }
+    ]
+  },
+  "stage0": {
+    "num_characters": 928,
+    "elapsed_sec": 22.18,
+    "band_counts": {
+      "<160Hz": 82,
+      "160-220Hz": 90,
+      "220-280Hz": 174,
+      ">280Hz": 582
+    },
+    "band_ratios": {
+      "<160Hz": 0.0884,
+      "160-220Hz": 0.097,
+      "220-280Hz": 0.1875,
+      ">280Hz": 0.6272
+    },
+    "band_inverse_freq_weights": {
+      "<160Hz": 2.829268,
+      "160-220Hz": 2.577778,
+      "220-280Hz": 1.333333,
+      ">280Hz": 0.398625
+    },
+    "target_band_probs": {
+      "<160Hz": 0.25,
+      "160-220Hz": 0.25,
+      "220-280Hz": 0.25,
+      ">280Hz": 0.25
+    }
+  },
+  "stage1": {
+    "phase1": {
+      "steps": 1350,
+      "micro_batch_size": 24,
+      "grad_accum": 1,
+      "effective_batch_size": 24,
+      "lr_decoder": 0.0015,
+      "lr_codes": 0.005,
+      "warmup_steps": 150,
+      "noise_std": 0.05,
+      "dur_weight": 0.1,
+      "l2_weight": 0.001,
+      "elapsed_sec": 1346.98,
+      "peak_vram_gb": 9.54,
+      "best_val_rf": 0.77099,
+      "best_step": 1350,
+      "init_val": {
+        "total": 0.79374,
+        "rf": 0.79284,
+        "dur": 0.0089,
+        "l2": 0.01007,
+        "tok0_rms": 0.70636,
+        "body_rms_mean": 0.70733,
+        "body_rms_min": 0.68311,
+        "body_rms_max": 0.74116
+      },
+      "final_val": {
+        "step": 1350,
+        "split": "val",
+        "elapsed_sec": 1346.66,
+        "total": 0.77163,
+        "rf": 0.77099,
+        "dur": 0.00617,
+        "l2": 0.01907,
+        "tok0_rms": 0.65252,
+        "body_rms_mean": 0.73603,
+        "body_rms_min": 0.68978,
+        "body_rms_max": 0.8094
+      },
+      "sampled_band_ratios": {
+        "<160Hz": 0.25,
+        "160-220Hz": 0.2467,
+        "220-280Hz": 0.249,
+        ">280Hz": 0.2544
+      },
+      "val_curve": [
+        {
+          "step": 0,
+          "split": "val",
+          "total": 0.79374,
+          "rf": 0.79284,
+          "dur": 0.0089,
+          "l2": 0.01007,
+          "tok0_rms": 0.70636,
+          "body_rms_mean": 0.70733,
+          "body_rms_min": 0.68311,
+          "body_rms_max": 0.74116
+        },
+        {
+          "step": 250,
+          "split": "val",
+          "elapsed_sec": 289.06,
+          "total": 0.78219,
+          "rf": 0.78141,
+          "dur": 0.00764,
+          "l2": 0.01247,
+          "tok0_rms": 0.65886,
+          "body_rms_mean": 0.70905,
+          "body_rms_min": 0.67673,
+          "body_rms_max": 0.73685
+        },
+        {
+          "step": 500,
+          "split": "val",
+          "elapsed_sec": 562.68,
+          "total": 0.77786,
+          "rf": 0.77718,
+          "dur": 0.00668,
+          "l2": 0.0157,
+          "tok0_rms": 0.64055,
+          "body_rms_mean": 0.7116,
+          "body_rms_min": 0.67544,
+          "body_rms_max": 0.75599
+        },
+        {
+          "step": 750,
+          "split": "val",
+          "elapsed_sec": 807.75,
+          "total": 0.77589,
+          "rf": 0.7752,
+          "dur": 0.00678,
+          "l2": 0.01771,
+          "tok0_rms": 0.64113,
+          "body_rms_mean": 0.71969,
+          "body_rms_min": 0.67937,
+          "body_rms_max": 0.77949
+        },
+        {
+          "step": 1000,
+          "split": "val",
+          "elapsed_sec": 1040.06,
+          "total": 0.7729,
+          "rf": 0.77225,
+          "dur": 0.00627,
+          "l2": 0.01871,
+          "tok0_rms": 0.64489,
+          "body_rms_mean": 0.72842,
+          "body_rms_min": 0.68364,
+          "body_rms_max": 0.79753
+        },
+        {
+          "step": 1250,
+          "split": "val",
+          "elapsed_sec": 1258.28,
+          "total": 0.7719,
+          "rf": 0.77125,
+          "dur": 0.00631,
+          "l2": 0.019,
+          "tok0_rms": 0.65122,
+          "body_rms_mean": 0.73458,
+          "body_rms_min": 0.68861,
+          "body_rms_max": 0.8071
+        },
+        {
+          "step": 1350,
+          "split": "val",
+          "elapsed_sec": 1346.66,
+          "total": 0.77163,
+          "rf": 0.77099,
+          "dur": 0.00617,
+          "l2": 0.01907,
+          "tok0_rms": 0.65252,
+          "body_rms_mean": 0.73603,
+          "body_rms_min": 0.68978,
+          "body_rms_max": 0.8094
+        }
+      ]
+    },
+    "phase2": {
+      "steps": 1650,
+      "micro_batch_size": 24,
+      "grad_accum": 1,
+      "effective_batch_size": 24,
+      "lr_decoder": 0.0015,
+      "lr_codes": 0.012,
+      "warmup_steps": 100,
+      "noise_std": 0.05,
+      "dur_weight": 0.1,
+      "l2_weight": 0.001,
+      "elapsed_sec": 1574.07,
+      "peak_vram_gb": 9.54,
+      "best_val_rf": 0.75822,
+      "best_step": 1650,
+      "init_val": {
+        "total": 0.7687,
+        "rf": 0.76795,
+        "dur": 0.0073,
+        "l2": 0.01878,
+        "tok0_rms": 0.65252,
+        "body_rms_mean": 0.73603,
+        "body_rms_min": 0.68978,
+        "body_rms_max": 0.8094
+      },
+      "final_val": {
+        "step": 1650,
+        "split": "val",
+        "elapsed_sec": 1573.7,
+        "total": 0.75903,
+        "rf": 0.75822,
+        "dur": 0.00722,
+        "l2": 0.08061,
+        "tok0_rms": 0.72701,
+        "body_rms_mean": 0.81791,
+        "body_rms_min": 0.74244,
+        "body_rms_max": 0.96373
+      },
+      "sampled_band_ratios": {
+        "<160Hz": 0.2539,
+        "160-220Hz": 0.2457,
+        "220-280Hz": 0.2477,
+        ">280Hz": 0.2527
+      },
+      "val_curve": [
+        {
+          "step": 0,
+          "split": "val",
+          "total": 0.7687,
+          "rf": 0.76795,
+          "dur": 0.0073,
+          "l2": 0.01878,
+          "tok0_rms": 0.65252,
+          "body_rms_mean": 0.73603,
+          "body_rms_min": 0.68978,
+          "body_rms_max": 0.8094
+        },
+        {
+          "step": 250,
+          "split": "val",
+          "elapsed_sec": 292.18,
+          "total": 0.77236,
+          "rf": 0.77156,
+          "dur": 0.00758,
+          "l2": 0.03603,
+          "tok0_rms": 0.66334,
+          "body_rms_mean": 0.74812,
+          "body_rms_min": 0.70011,
+          "body_rms_max": 0.83562
+        },
+        {
+          "step": 500,
+          "split": "val",
+          "elapsed_sec": 557.24,
+          "total": 0.76828,
+          "rf": 0.76745,
+          "dur": 0.00779,
+          "l2": 0.05493,
+          "tok0_rms": 0.67462,
+          "body_rms_mean": 0.76454,
+          "body_rms_min": 0.70706,
+          "body_rms_max": 0.87137
+        },
+        {
+          "step": 750,
+          "split": "val",
+          "elapsed_sec": 795.68,
+          "total": 0.76563,
+          "rf": 0.76484,
+          "dur": 0.00725,
+          "l2": 0.06815,
+          "tok0_rms": 0.69323,
+          "body_rms_mean": 0.7819,
+          "body_rms_min": 0.71557,
+          "body_rms_max": 0.91081
+        },
+        {
+          "step": 1000,
+          "split": "val",
+          "elapsed_sec": 1026.71,
+          "total": 0.76375,
+          "rf": 0.76292,
+          "dur": 0.00759,
+          "l2": 0.07621,
+          "tok0_rms": 0.70421,
+          "body_rms_mean": 0.79716,
+          "body_rms_min": 0.7256,
+          "body_rms_max": 0.93255
+        },
+        {
+          "step": 1250,
+          "split": "val",
+          "elapsed_sec": 1240.79,
+          "total": 0.76097,
+          "rf": 0.76017,
+          "dur": 0.00721,
+          "l2": 0.07933,
+          "tok0_rms": 0.7146,
+          "body_rms_mean": 0.80832,
+          "body_rms_min": 0.73669,
+          "body_rms_max": 0.9497
+        },
+        {
+          "step": 1500,
+          "split": "val",
+          "elapsed_sec": 1445.02,
+          "total": 0.75987,
+          "rf": 0.75905,
+          "dur": 0.00737,
+          "l2": 0.08035,
+          "tok0_rms": 0.72382,
+          "body_rms_mean": 0.81529,
+          "body_rms_min": 0.74044,
+          "body_rms_max": 0.95962
+        },
+        {
+          "step": 1650,
+          "split": "val",
+          "elapsed_sec": 1573.7,
+          "total": 0.75903,
+          "rf": 0.75822,
+          "dur": 0.00722,
+          "l2": 0.08061,
+          "tok0_rms": 0.72701,
+          "body_rms_mean": 0.81791,
+          "body_rms_min": 0.74244,
+          "body_rms_max": 0.96373
+        }
+      ]
+    }
+  },
+  "stage2": {
+    "stage1_ckpt": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/stage1/decoder_and_codes.pt",
+    "num_train_codes": 928,
+    "latent_dim": 64,
+    "train_codes_nn_stats": {
+      "train_nn1_mean": 1.7391,
+      "train_nn1_min": 1.1423,
+      "train_nn1_max": 2.8628
+    },
+    "p1_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/priors/P1_f0_balanced_sphere.npz",
+    "p2_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/priors/P2_f0_balanced_gmm.npz",
+    "p3_path": "/media/plat/WDC20/Documents/python/Irodori-TTS-sref/outputs/002_aligned_bottleneck_and_flow_prior/priors/P3_f0_balanced_flow.pt",
+    "flow_training": {
+      "steps": 10000,
+      "batch_size": 256,
+      "lr": 0.001,
+      "nn_dist_mean_stdspace": 6.0363,
+      "smooth_nn_frac": 0.2,
+      "sigma_smooth": 0.15091,
+      "init_loss_mean": 1.73632,
+      "final_loss_mean": 0.75301,
+      "elapsed_sec": 22.21
+    },
+    "latent_nn_eval16": {
+      "P1_f0_balanced_sphere": {
+        "nn1_dist_mean": 2.154,
+        "nn1_dist_min": 1.7213,
+        "nn1_dist_max": 2.4033,
+        "nn2_dist_mean": 2.2396,
+        "nn1_over_nn2_mean": 0.9604
+      },
+      "P2_f0_balanced_gmm_t0.85": {
+        "nn1_dist_mean": 2.0302,
+        "nn1_dist_min": 1.4174,
+        "nn1_dist_max": 2.7024,
+        "nn2_dist_mean": 2.0755,
+        "nn1_over_nn2_mean": 0.9782
+      },
+      "P2_f0_balanced_gmm_t1.0": {
+        "nn1_dist_mean": 2.2554,
+        "nn1_dist_min": 1.5404,
+        "nn1_dist_max": 3.007,
+        "nn2_dist_mean": 2.3042,
+        "nn1_over_nn2_mean": 0.9783
+      },
+      "P3_f0_balanced_flow_t0.9": {
+        "nn1_dist_mean": 0.6039,
+        "nn1_dist_min": 0.316,
+        "nn1_dist_max": 1.1838,
+        "nn2_dist_mean": 1.7378,
+        "nn1_over_nn2_mean": 0.4053
+      },
+      "P3_f0_balanced_flow_t1.0": {
+        "nn1_dist_mean": 0.6092,
+        "nn1_dist_min": 0.3491,
+        "nn1_dist_max": 1.215,
+        "nn2_dist_mean": 1.8313,
+        "nn1_over_nn2_mean": 0.3798
+      }
+    }
+  }
+}

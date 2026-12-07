@@ -1,0 +1,1449 @@
+{
+  "eval_texts": [
+    "おはようございます。今日も一日、よろしくお願いいたします。",
+    "えっ、本当にそんなこと言ったの？信じられないよ！",
+    "このシステムは、指定された番号に応じて声の特徴を変化させ、自然な日本語を読み上げます。",
+    "明日の午後から雨が降る予報ですが、傘は持っていったほうがいいでしょうか？"
+  ],
+  "eval_sref_seeds": [
+    42,
+    123,
+    256,
+    512,
+    777,
+    1024,
+    1337,
+    2025,
+    3141,
+    4096,
+    5555,
+    6789,
+    7777,
+    8192,
+    9001,
+    9999
+  ],
+  "pca_meta": {
+    "num_train_chars": 928,
+    "num_val_chars": 16,
+    "num_components": 64,
+    "spaces": {
+      "L1_k1_d64": {
+        "K": 1,
+        "explained_variance_ratio": 0.8723,
+        "sd_top5": [
+          2.5312,
+          1.674,
+          1.4761,
+          1.3558,
+          1.0221
+        ],
+        "sd_last": 0.2405
+      },
+      "L2_k16_d64": {
+        "K": 16,
+        "explained_variance_ratio": 0.4724,
+        "sd_top5": [
+          10.3272,
+          6.906,
+          6.0391,
+          5.6794,
+          5.4302
+        ],
+        "sd_last": 2.0785
+      },
+      "L3_k32_d64": {
+        "K": 32,
+        "explained_variance_ratio": 0.369,
+        "sd_top5": [
+          14.6983,
+          9.8756,
+          8.6694,
+          8.2034,
+          7.8789
+        ],
+        "sd_last": 3.543
+      }
+    }
+  },
+  "validation_cohort": [
+    {
+      "seed_idx": 0,
+      "character_group": "arknights:arknights:excu",
+      "source": "arknights"
+    },
+    {
+      "seed_idx": 1,
+      "character_group": "arknights:arknights:phatom",
+      "source": "arknights"
+    },
+    {
+      "seed_idx": 2,
+      "character_group": "arknights:arknights:tiger",
+      "source": "arknights"
+    },
+    {
+      "seed_idx": 3,
+      "character_group": "arknights:arknights:whispr",
+      "source": "arknights"
+    },
+    {
+      "seed_idx": 4,
+      "character_group": "eroge_v2:4876dfcda25470a4:63d15e4dbb688a42",
+      "source": "eroge_v2"
+    },
+    {
+      "seed_idx": 5,
+      "character_group": "eroge_v2:9df947323460a648:5834229f6ecb61e8",
+      "source": "eroge_v2"
+    },
+    {
+      "seed_idx": 6,
+      "character_group": "eroge_v2:bd37d986b3cc90dd:45ba845a2e788604",
+      "source": "eroge_v2"
+    },
+    {
+      "seed_idx": 7,
+      "character_group": "eroge_v2:fddac1cea440db46:daf00eb97d9d61a0",
+      "source": "eroge_v2"
+    },
+    {
+      "seed_idx": 8,
+      "character_group": "fgo:fgo:アルトリア・ペンドラゴン",
+      "source": "fgo"
+    },
+    {
+      "seed_idx": 9,
+      "character_group": "fgo:fgo:ガウェイン",
+      "source": "fgo"
+    },
+    {
+      "seed_idx": 10,
+      "character_group": "fgo:fgo:伊吹童子",
+      "source": "fgo"
+    },
+    {
+      "seed_idx": 11,
+      "character_group": "fgo:fgo:茶々",
+      "source": "fgo"
+    },
+    {
+      "seed_idx": 12,
+      "character_group": "genshin:genshin:Cyrus",
+      "source": "genshin"
+    },
+    {
+      "seed_idx": 13,
+      "character_group": "genshin:genshin:Kirara",
+      "source": "genshin"
+    },
+    {
+      "seed_idx": 14,
+      "character_group": "genshin:genshin:Timaeus",
+      "source": "genshin"
+    },
+    {
+      "seed_idx": 15,
+      "character_group": "genshin:genshin:Venti",
+      "source": "genshin"
+    }
+  ],
+  "conditions": {
+    "real_audio": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 1,
+        "failure_rate": 0.0156,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 1,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.041,
+        "mean_sec_per_char": 0.2222,
+        "mean_voiced_fraction": 0.7157
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 237.7,
+        "f0_iqr_hz": 121.4,
+        "f0_min_hz": 118.0,
+        "f0_max_hz": 410.6,
+        "f0_band_ratios": {
+          "<160Hz": 0.25,
+          "160-220Hz": 0.0,
+          "220-280Hz": 0.4375,
+          ">280Hz": 0.3125
+        },
+        "per_seed_f0_hz": [
+          118.0,
+          121.7,
+          228.5,
+          235.4,
+          314.9,
+          362.5,
+          410.6,
+          274.5,
+          221.5,
+          157.0,
+          240.1,
+          388.8,
+          224.1,
+          365.8,
+          150.0,
+          240.1
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9368,
+        "same_seed_cos_std": 0.0389,
+        "same_seed_cos_min": 0.7525,
+        "cross_seed_cos_mean": 0.8791,
+        "cross_seed_cos_max": 0.9706,
+        "cross_seed_cos_p95": 0.9396,
+        "cross_seed_nn_cos_mean": 0.9395,
+        "consistency_diversity_gap": 0.0577,
+        "retrieval_seed_proto_top1": 0.9531,
+        "retrieval_seed_proto_top3": 0.9844,
+        "retrieval_utt_top1": 0.9219,
+        "retrieval_utt_top3": 0.9844
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5064,
+        "same_seed_cos_std": 0.1918,
+        "same_seed_cos_min": -0.0315,
+        "cross_seed_cos_mean": 0.2717,
+        "cross_seed_cos_max": 0.5737,
+        "cross_seed_cos_p95": 0.5118,
+        "cross_seed_nn_cos_mean": 0.5197,
+        "consistency_diversity_gap": 0.2347,
+        "retrieval_seed_proto_top1": 0.875,
+        "retrieval_seed_proto_top3": 0.9219,
+        "retrieval_utt_top1": 0.8281,
+        "retrieval_utt_top3": 0.9219
+      },
+      "ecapa_error": null
+    },
+    "full_ref": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.818,
+        "mean_sec_per_char": 0.1784,
+        "mean_voiced_fraction": 0.734
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 261.8,
+        "f0_iqr_hz": 86.8,
+        "f0_min_hz": 118.8,
+        "f0_max_hz": 403.9,
+        "f0_band_ratios": {
+          "<160Hz": 0.125,
+          "160-220Hz": 0.125,
+          "220-280Hz": 0.3125,
+          ">280Hz": 0.4375
+        },
+        "per_seed_f0_hz": [
+          136.4,
+          118.8,
+          268.1,
+          246.5,
+          243.1,
+          375.6,
+          314.8,
+          284.9,
+          255.5,
+          163.1,
+          299.2,
+          403.9,
+          225.6,
+          364.3,
+          188.6,
+          282.3
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9569,
+        "same_seed_cos_std": 0.02,
+        "same_seed_cos_min": 0.8758,
+        "cross_seed_cos_mean": 0.879,
+        "cross_seed_cos_max": 0.9544,
+        "cross_seed_cos_p95": 0.9338,
+        "cross_seed_nn_cos_mean": 0.9327,
+        "consistency_diversity_gap": 0.0779,
+        "retrieval_seed_proto_top1": 1.0,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 1.0,
+        "retrieval_utt_top3": 1.0
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.6018,
+        "same_seed_cos_std": 0.1679,
+        "same_seed_cos_min": 0.1925,
+        "cross_seed_cos_mean": 0.2934,
+        "cross_seed_cos_max": 0.6509,
+        "cross_seed_cos_p95": 0.5779,
+        "cross_seed_nn_cos_mean": 0.5531,
+        "consistency_diversity_gap": 0.3084,
+        "retrieval_seed_proto_top1": 0.9219,
+        "retrieval_seed_proto_top3": 0.9844,
+        "retrieval_utt_top1": 0.8281,
+        "retrieval_utt_top3": 0.8906
+      },
+      "ecapa_error": null
+    },
+    "no_ref": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.02,
+        "mean_sec_per_char": 0.1857,
+        "mean_voiced_fraction": 0.7641
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 214.3,
+        "f0_iqr_hz": 54.3,
+        "f0_min_hz": 159.9,
+        "f0_max_hz": 260.8,
+        "f0_band_ratios": {
+          "<160Hz": 0.0625,
+          "160-220Hz": 0.5625,
+          "220-280Hz": 0.375,
+          ">280Hz": 0.0
+        },
+        "per_seed_f0_hz": [
+          219.3,
+          238.9,
+          235.6,
+          213.6,
+          159.9,
+          189.1,
+          178.3,
+          260.8,
+          215.0,
+          251.9,
+          163.1,
+          209.8,
+          182.5,
+          247.7,
+          184.4,
+          238.0
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.8488,
+        "same_seed_cos_std": 0.0597,
+        "same_seed_cos_min": 0.7051,
+        "cross_seed_cos_mean": 0.9732,
+        "cross_seed_cos_max": 0.9857,
+        "cross_seed_cos_p95": 0.9836,
+        "cross_seed_nn_cos_mean": 0.9826,
+        "consistency_diversity_gap": -0.1245,
+        "retrieval_seed_proto_top1": 0.0781,
+        "retrieval_seed_proto_top3": 0.2031,
+        "retrieval_utt_top1": 0.0,
+        "retrieval_utt_top3": 0.0781
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.2333,
+        "same_seed_cos_std": 0.1507,
+        "same_seed_cos_min": -0.0255,
+        "cross_seed_cos_mean": 0.7079,
+        "cross_seed_cos_max": 0.8659,
+        "cross_seed_cos_p95": 0.7981,
+        "cross_seed_nn_cos_mean": 0.8003,
+        "consistency_diversity_gap": -0.4746,
+        "retrieval_seed_proto_top1": 0.0781,
+        "retrieval_seed_proto_top3": 0.2188,
+        "retrieval_utt_top1": 0.0156,
+        "retrieval_utt_top3": 0.0781
+      },
+      "ecapa_error": null
+    },
+    "L1_k1_gauss_s1.0": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.143,
+        "mean_sec_per_char": 0.1884,
+        "mean_voiced_fraction": 0.7488
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 202.7,
+        "f0_iqr_hz": 33.1,
+        "f0_min_hz": 163.2,
+        "f0_max_hz": 282.4,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.8125,
+          "220-280Hz": 0.125,
+          ">280Hz": 0.0625
+        },
+        "per_seed_f0_hz": [
+          221.4,
+          180.8,
+          218.9,
+          232.7,
+          202.6,
+          185.8,
+          173.8,
+          173.1,
+          212.0,
+          203.6,
+          163.2,
+          202.9,
+          187.2,
+          282.4,
+          194.6,
+          217.2
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.8477,
+        "same_seed_cos_std": 0.0577,
+        "same_seed_cos_min": 0.7002,
+        "cross_seed_cos_mean": 0.9702,
+        "cross_seed_cos_max": 0.9869,
+        "cross_seed_cos_p95": 0.9816,
+        "cross_seed_nn_cos_mean": 0.9819,
+        "consistency_diversity_gap": -0.1226,
+        "retrieval_seed_proto_top1": 0.0625,
+        "retrieval_seed_proto_top3": 0.25,
+        "retrieval_utt_top1": 0.0,
+        "retrieval_utt_top3": 0.0938
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.2163,
+        "same_seed_cos_std": 0.1492,
+        "same_seed_cos_min": -0.0504,
+        "cross_seed_cos_mean": 0.6946,
+        "cross_seed_cos_max": 0.8284,
+        "cross_seed_cos_p95": 0.7956,
+        "cross_seed_nn_cos_mean": 0.7935,
+        "consistency_diversity_gap": -0.4784,
+        "retrieval_seed_proto_top1": 0.0469,
+        "retrieval_seed_proto_top3": 0.2344,
+        "retrieval_utt_top1": 0.0,
+        "retrieval_utt_top3": 0.0625
+      },
+      "ecapa_error": null
+    },
+    "L2_k16_gauss_s0.8": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.084,
+        "mean_sec_per_char": 0.1866,
+        "mean_voiced_fraction": 0.724
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 296.4,
+        "f0_iqr_hz": 46.3,
+        "f0_min_hz": 204.2,
+        "f0_max_hz": 363.4,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.0625,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.6875
+        },
+        "per_seed_f0_hz": [
+          285.3,
+          251.0,
+          270.1,
+          360.4,
+          267.6,
+          222.4,
+          297.8,
+          204.2,
+          355.0,
+          331.2,
+          305.7,
+          290.5,
+          310.7,
+          309.1,
+          294.9,
+          363.4
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9095,
+        "same_seed_cos_std": 0.0287,
+        "same_seed_cos_min": 0.8164,
+        "cross_seed_cos_mean": 0.9615,
+        "cross_seed_cos_max": 0.9832,
+        "cross_seed_cos_p95": 0.9792,
+        "cross_seed_nn_cos_mean": 0.9785,
+        "consistency_diversity_gap": -0.052,
+        "retrieval_seed_proto_top1": 0.3438,
+        "retrieval_seed_proto_top3": 0.6719,
+        "retrieval_utt_top1": 0.1094,
+        "retrieval_utt_top3": 0.2812
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4485,
+        "same_seed_cos_std": 0.1521,
+        "same_seed_cos_min": 0.0725,
+        "cross_seed_cos_mean": 0.6482,
+        "cross_seed_cos_max": 0.9005,
+        "cross_seed_cos_p95": 0.8695,
+        "cross_seed_nn_cos_mean": 0.8166,
+        "consistency_diversity_gap": -0.1997,
+        "retrieval_seed_proto_top1": 0.2812,
+        "retrieval_seed_proto_top3": 0.625,
+        "retrieval_utt_top1": 0.0312,
+        "retrieval_utt_top3": 0.1719
+      },
+      "ecapa_error": null
+    },
+    "L2_k16_gauss_s1.0": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.097,
+        "mean_sec_per_char": 0.1869,
+        "mean_voiced_fraction": 0.7274
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 299.8,
+        "f0_iqr_hz": 53.1,
+        "f0_min_hz": 169.7,
+        "f0_max_hz": 370.6,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.625
+        },
+        "per_seed_f0_hz": [
+          298.8,
+          203.9,
+          261.0,
+          370.6,
+          272.6,
+          189.7,
+          301.1,
+          169.7,
+          343.9,
+          331.6,
+          300.8,
+          289.1,
+          276.6,
+          319.9,
+          306.7,
+          360.9
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.903,
+        "same_seed_cos_std": 0.0342,
+        "same_seed_cos_min": 0.7884,
+        "cross_seed_cos_mean": 0.9567,
+        "cross_seed_cos_max": 0.9833,
+        "cross_seed_cos_p95": 0.9775,
+        "cross_seed_nn_cos_mean": 0.9762,
+        "consistency_diversity_gap": -0.0537,
+        "retrieval_seed_proto_top1": 0.4219,
+        "retrieval_seed_proto_top3": 0.6719,
+        "retrieval_utt_top1": 0.2188,
+        "retrieval_utt_top3": 0.4219
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4187,
+        "same_seed_cos_std": 0.1544,
+        "same_seed_cos_min": 0.0469,
+        "cross_seed_cos_mean": 0.6288,
+        "cross_seed_cos_max": 0.903,
+        "cross_seed_cos_p95": 0.8621,
+        "cross_seed_nn_cos_mean": 0.8309,
+        "consistency_diversity_gap": -0.2102,
+        "retrieval_seed_proto_top1": 0.1562,
+        "retrieval_seed_proto_top3": 0.5156,
+        "retrieval_utt_top1": 0.0312,
+        "retrieval_utt_top3": 0.0938
+      },
+      "ecapa_error": null
+    },
+    "L2_k16_gauss_s1.3": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.107,
+        "mean_sec_per_char": 0.187,
+        "mean_voiced_fraction": 0.7366
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 295.9,
+        "f0_iqr_hz": 55.3,
+        "f0_min_hz": 166.1,
+        "f0_max_hz": 379.7,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.5625
+        },
+        "per_seed_f0_hz": [
+          277.8,
+          166.1,
+          260.9,
+          379.7,
+          267.9,
+          181.5,
+          303.4,
+          195.7,
+          346.9,
+          348.3,
+          307.8,
+          292.3,
+          277.3,
+          313.0,
+          299.6,
+          371.7
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.8999,
+        "same_seed_cos_std": 0.0351,
+        "same_seed_cos_min": 0.8066,
+        "cross_seed_cos_mean": 0.9507,
+        "cross_seed_cos_max": 0.9802,
+        "cross_seed_cos_p95": 0.9719,
+        "cross_seed_nn_cos_mean": 0.9732,
+        "consistency_diversity_gap": -0.0508,
+        "retrieval_seed_proto_top1": 0.5625,
+        "retrieval_seed_proto_top3": 0.7344,
+        "retrieval_utt_top1": 0.2656,
+        "retrieval_utt_top3": 0.4531
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4203,
+        "same_seed_cos_std": 0.1664,
+        "same_seed_cos_min": 0.0357,
+        "cross_seed_cos_mean": 0.5618,
+        "cross_seed_cos_max": 0.8663,
+        "cross_seed_cos_p95": 0.8347,
+        "cross_seed_nn_cos_mean": 0.7987,
+        "consistency_diversity_gap": -0.1416,
+        "retrieval_seed_proto_top1": 0.4062,
+        "retrieval_seed_proto_top3": 0.6562,
+        "retrieval_utt_top1": 0.0938,
+        "retrieval_utt_top3": 0.2969
+      },
+      "ecapa_error": null
+    },
+    "L2_k16_sphere_s0.8": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.069,
+        "mean_sec_per_char": 0.1862,
+        "mean_voiced_fraction": 0.726
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 301.3,
+        "f0_iqr_hz": 46.9,
+        "f0_min_hz": 210.4,
+        "f0_max_hz": 364.1,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.0625,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.6875
+        },
+        "per_seed_f0_hz": [
+          296.7,
+          228.3,
+          279.5,
+          356.6,
+          267.4,
+          223.8,
+          300.0,
+          210.4,
+          356.0,
+          332.1,
+          306.8,
+          286.2,
+          307.3,
+          320.5,
+          302.7,
+          364.1
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9062,
+        "same_seed_cos_std": 0.0299,
+        "same_seed_cos_min": 0.8178,
+        "cross_seed_cos_mean": 0.9603,
+        "cross_seed_cos_max": 0.9833,
+        "cross_seed_cos_p95": 0.9765,
+        "cross_seed_nn_cos_mean": 0.9771,
+        "consistency_diversity_gap": -0.0541,
+        "retrieval_seed_proto_top1": 0.4375,
+        "retrieval_seed_proto_top3": 0.6875,
+        "retrieval_utt_top1": 0.1406,
+        "retrieval_utt_top3": 0.3125
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4493,
+        "same_seed_cos_std": 0.1591,
+        "same_seed_cos_min": 0.0841,
+        "cross_seed_cos_mean": 0.6614,
+        "cross_seed_cos_max": 0.9003,
+        "cross_seed_cos_p95": 0.8643,
+        "cross_seed_nn_cos_mean": 0.8252,
+        "consistency_diversity_gap": -0.2121,
+        "retrieval_seed_proto_top1": 0.2812,
+        "retrieval_seed_proto_top3": 0.6094,
+        "retrieval_utt_top1": 0.0625,
+        "retrieval_utt_top3": 0.1406
+      },
+      "ecapa_error": null
+    },
+    "L2_k16_sphere_s1.0": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.085,
+        "mean_sec_per_char": 0.1866,
+        "mean_voiced_fraction": 0.726
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 292.7,
+        "f0_iqr_hz": 41.9,
+        "f0_min_hz": 192.1,
+        "f0_max_hz": 361.0,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.0625,
+          ">280Hz": 0.75
+        },
+        "per_seed_f0_hz": [
+          280.0,
+          204.0,
+          266.1,
+          352.8,
+          280.0,
+          192.1,
+          301.4,
+          195.8,
+          341.2,
+          332.0,
+          298.1,
+          283.2,
+          287.2,
+          313.9,
+          306.3,
+          361.0
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9052,
+        "same_seed_cos_std": 0.0337,
+        "same_seed_cos_min": 0.7979,
+        "cross_seed_cos_mean": 0.9569,
+        "cross_seed_cos_max": 0.9819,
+        "cross_seed_cos_p95": 0.9763,
+        "cross_seed_nn_cos_mean": 0.9764,
+        "consistency_diversity_gap": -0.0517,
+        "retrieval_seed_proto_top1": 0.4375,
+        "retrieval_seed_proto_top3": 0.7031,
+        "retrieval_utt_top1": 0.25,
+        "retrieval_utt_top3": 0.4531
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4372,
+        "same_seed_cos_std": 0.1547,
+        "same_seed_cos_min": 0.0708,
+        "cross_seed_cos_mean": 0.621,
+        "cross_seed_cos_max": 0.9036,
+        "cross_seed_cos_p95": 0.8679,
+        "cross_seed_nn_cos_mean": 0.8327,
+        "consistency_diversity_gap": -0.1837,
+        "retrieval_seed_proto_top1": 0.2656,
+        "retrieval_seed_proto_top3": 0.6094,
+        "retrieval_utt_top1": 0.0469,
+        "retrieval_utt_top3": 0.1562
+      },
+      "ecapa_error": null
+    },
+    "L2_k16_sphere_s1.3": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 6.096,
+        "mean_sec_per_char": 0.1867,
+        "mean_voiced_fraction": 0.7349
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 294.4,
+        "f0_iqr_hz": 64.2,
+        "f0_min_hz": 160.2,
+        "f0_max_hz": 370.4,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.5625
+        },
+        "per_seed_f0_hz": [
+          268.7,
+          160.2,
+          265.9,
+          370.4,
+          266.5,
+          175.7,
+          305.3,
+          179.3,
+          345.9,
+          347.7,
+          325.4,
+          290.2,
+          274.5,
+          308.8,
+          298.6,
+          363.1
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9017,
+        "same_seed_cos_std": 0.0371,
+        "same_seed_cos_min": 0.7829,
+        "cross_seed_cos_mean": 0.9499,
+        "cross_seed_cos_max": 0.9835,
+        "cross_seed_cos_p95": 0.973,
+        "cross_seed_nn_cos_mean": 0.9745,
+        "consistency_diversity_gap": -0.0482,
+        "retrieval_seed_proto_top1": 0.5156,
+        "retrieval_seed_proto_top3": 0.8125,
+        "retrieval_utt_top1": 0.25,
+        "retrieval_utt_top3": 0.4844
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4284,
+        "same_seed_cos_std": 0.1772,
+        "same_seed_cos_min": -0.027,
+        "cross_seed_cos_mean": 0.5644,
+        "cross_seed_cos_max": 0.8691,
+        "cross_seed_cos_p95": 0.8394,
+        "cross_seed_nn_cos_mean": 0.8108,
+        "consistency_diversity_gap": -0.1361,
+        "retrieval_seed_proto_top1": 0.375,
+        "retrieval_seed_proto_top3": 0.6094,
+        "retrieval_utt_top1": 0.0938,
+        "retrieval_utt_top3": 0.2031
+      },
+      "ecapa_error": null
+    },
+    "L3_k32_gauss_s1.0": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.992,
+        "mean_sec_per_char": 0.1841,
+        "mean_voiced_fraction": 0.7178
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 304.4,
+        "f0_iqr_hz": 63.5,
+        "f0_min_hz": 187.8,
+        "f0_max_hz": 398.1,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.125,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.6875
+        },
+        "per_seed_f0_hz": [
+          307.2,
+          214.9,
+          318.8,
+          329.7,
+          294.5,
+          187.8,
+          261.4,
+          238.9,
+          345.2,
+          336.4,
+          333.0,
+          298.9,
+          398.1,
+          318.0,
+          301.6,
+          268.9
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9182,
+        "same_seed_cos_std": 0.0312,
+        "same_seed_cos_min": 0.8254,
+        "cross_seed_cos_mean": 0.9525,
+        "cross_seed_cos_max": 0.9819,
+        "cross_seed_cos_p95": 0.9773,
+        "cross_seed_nn_cos_mean": 0.9748,
+        "consistency_diversity_gap": -0.0342,
+        "retrieval_seed_proto_top1": 0.5781,
+        "retrieval_seed_proto_top3": 0.7969,
+        "retrieval_utt_top1": 0.4062,
+        "retrieval_utt_top3": 0.6406
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5005,
+        "same_seed_cos_std": 0.139,
+        "same_seed_cos_min": 0.1293,
+        "cross_seed_cos_mean": 0.579,
+        "cross_seed_cos_max": 0.9091,
+        "cross_seed_cos_p95": 0.8663,
+        "cross_seed_nn_cos_mean": 0.8255,
+        "consistency_diversity_gap": -0.0785,
+        "retrieval_seed_proto_top1": 0.5625,
+        "retrieval_seed_proto_top3": 0.7656,
+        "retrieval_utt_top1": 0.1406,
+        "retrieval_utt_top3": 0.2812
+      },
+      "ecapa_error": null
+    },
+    "L3_k32_sphere_s1.0": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.992,
+        "mean_sec_per_char": 0.184,
+        "mean_voiced_fraction": 0.7192
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 309.2,
+        "f0_iqr_hz": 63.8,
+        "f0_min_hz": 187.9,
+        "f0_max_hz": 393.4,
+        "f0_band_ratios": {
+          "<160Hz": 0.0,
+          "160-220Hz": 0.125,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.6875
+        },
+        "per_seed_f0_hz": [
+          315.4,
+          202.4,
+          318.2,
+          328.4,
+          297.7,
+          187.9,
+          262.8,
+          241.9,
+          346.4,
+          336.6,
+          347.0,
+          298.6,
+          393.4,
+          319.2,
+          303.1,
+          267.9
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9182,
+        "same_seed_cos_std": 0.029,
+        "same_seed_cos_min": 0.8299,
+        "cross_seed_cos_mean": 0.9538,
+        "cross_seed_cos_max": 0.9843,
+        "cross_seed_cos_p95": 0.9793,
+        "cross_seed_nn_cos_mean": 0.976,
+        "consistency_diversity_gap": -0.0356,
+        "retrieval_seed_proto_top1": 0.5781,
+        "retrieval_seed_proto_top3": 0.7969,
+        "retrieval_utt_top1": 0.4219,
+        "retrieval_utt_top3": 0.5781
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5085,
+        "same_seed_cos_std": 0.1319,
+        "same_seed_cos_min": 0.1999,
+        "cross_seed_cos_mean": 0.5825,
+        "cross_seed_cos_max": 0.9101,
+        "cross_seed_cos_p95": 0.8674,
+        "cross_seed_nn_cos_mean": 0.8234,
+        "consistency_diversity_gap": -0.074,
+        "retrieval_seed_proto_top1": 0.5781,
+        "retrieval_seed_proto_top3": 0.7188,
+        "retrieval_utt_top1": 0.2031,
+        "retrieval_utt_top3": 0.3125
+      },
+      "ecapa_error": null
+    },
+    "diag_L2_k16_oracle": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.818,
+        "mean_sec_per_char": 0.1784,
+        "mean_voiced_fraction": 0.7307
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 271.3,
+        "f0_iqr_hz": 104.0,
+        "f0_min_hz": 120.8,
+        "f0_max_hz": 393.7,
+        "f0_band_ratios": {
+          "<160Hz": 0.1875,
+          "160-220Hz": 0.125,
+          "220-280Hz": 0.3125,
+          ">280Hz": 0.375
+        },
+        "per_seed_f0_hz": [
+          142.7,
+          120.8,
+          286.5,
+          294.7,
+          278.9,
+          330.0,
+          262.0,
+          265.0,
+          273.6,
+          153.4,
+          269.0,
+          362.2,
+          206.9,
+          393.7,
+          175.5,
+          328.0
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9224,
+        "same_seed_cos_std": 0.0339,
+        "same_seed_cos_min": 0.8139,
+        "cross_seed_cos_mean": 0.9233,
+        "cross_seed_cos_max": 0.9825,
+        "cross_seed_cos_p95": 0.9682,
+        "cross_seed_nn_cos_mean": 0.969,
+        "consistency_diversity_gap": -0.0009,
+        "retrieval_seed_proto_top1": 0.7812,
+        "retrieval_seed_proto_top3": 0.8906,
+        "retrieval_utt_top1": 0.5,
+        "retrieval_utt_top3": 0.7188
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4676,
+        "same_seed_cos_std": 0.1711,
+        "same_seed_cos_min": 0.0836,
+        "cross_seed_cos_mean": 0.4527,
+        "cross_seed_cos_max": 0.8638,
+        "cross_seed_cos_p95": 0.7607,
+        "cross_seed_nn_cos_mean": 0.7731,
+        "consistency_diversity_gap": 0.0149,
+        "retrieval_seed_proto_top1": 0.6094,
+        "retrieval_seed_proto_top3": 0.8125,
+        "retrieval_utt_top1": 0.25,
+        "retrieval_utt_top3": 0.4219
+      },
+      "ecapa_error": null
+    },
+    "diag_L2_k16_pca64": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.884,
+        "mean_sec_per_char": 0.1806,
+        "mean_voiced_fraction": 0.7409
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 267.6,
+        "f0_iqr_hz": 122.4,
+        "f0_min_hz": 111.4,
+        "f0_max_hz": 389.0,
+        "f0_band_ratios": {
+          "<160Hz": 0.125,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.3125,
+          ">280Hz": 0.375
+        },
+        "per_seed_f0_hz": [
+          151.0,
+          111.4,
+          267.8,
+          322.6,
+          267.4,
+          371.3,
+          259.3,
+          252.2,
+          275.8,
+          168.4,
+          315.8,
+          380.6,
+          203.5,
+          389.0,
+          200.0,
+          332.3
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9179,
+        "same_seed_cos_std": 0.034,
+        "same_seed_cos_min": 0.8465,
+        "cross_seed_cos_mean": 0.932,
+        "cross_seed_cos_max": 0.981,
+        "cross_seed_cos_p95": 0.9712,
+        "cross_seed_nn_cos_mean": 0.9733,
+        "consistency_diversity_gap": -0.0141,
+        "retrieval_seed_proto_top1": 0.6719,
+        "retrieval_seed_proto_top3": 0.7969,
+        "retrieval_utt_top1": 0.3906,
+        "retrieval_utt_top3": 0.6562
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.4654,
+        "same_seed_cos_std": 0.1474,
+        "same_seed_cos_min": 0.0741,
+        "cross_seed_cos_mean": 0.4665,
+        "cross_seed_cos_max": 0.9087,
+        "cross_seed_cos_p95": 0.8113,
+        "cross_seed_nn_cos_mean": 0.8206,
+        "consistency_diversity_gap": -0.0011,
+        "retrieval_seed_proto_top1": 0.4062,
+        "retrieval_seed_proto_top3": 0.8125,
+        "retrieval_utt_top1": 0.0938,
+        "retrieval_utt_top3": 0.3438
+      },
+      "ecapa_error": null
+    },
+    "diag_L3_k32_oracle": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.818,
+        "mean_sec_per_char": 0.1784,
+        "mean_voiced_fraction": 0.7328
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 279.7,
+        "f0_iqr_hz": 110.4,
+        "f0_min_hz": 119.0,
+        "f0_max_hz": 409.9,
+        "f0_band_ratios": {
+          "<160Hz": 0.125,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.1875,
+          ">280Hz": 0.5
+        },
+        "per_seed_f0_hz": [
+          135.9,
+          119.0,
+          290.4,
+          265.9,
+          272.1,
+          364.3,
+          304.7,
+          287.4,
+          250.6,
+          162.5,
+          317.4,
+          409.9,
+          212.8,
+          381.4,
+          179.2,
+          313.9
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9382,
+        "same_seed_cos_std": 0.0242,
+        "same_seed_cos_min": 0.8648,
+        "cross_seed_cos_mean": 0.9052,
+        "cross_seed_cos_max": 0.9763,
+        "cross_seed_cos_p95": 0.9583,
+        "cross_seed_nn_cos_mean": 0.9572,
+        "consistency_diversity_gap": 0.033,
+        "retrieval_seed_proto_top1": 0.9688,
+        "retrieval_seed_proto_top3": 1.0,
+        "retrieval_utt_top1": 0.8438,
+        "retrieval_utt_top3": 0.9688
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5228,
+        "same_seed_cos_std": 0.1737,
+        "same_seed_cos_min": 0.0794,
+        "cross_seed_cos_mean": 0.3959,
+        "cross_seed_cos_max": 0.8019,
+        "cross_seed_cos_p95": 0.7704,
+        "cross_seed_nn_cos_mean": 0.721,
+        "consistency_diversity_gap": 0.127,
+        "retrieval_seed_proto_top1": 0.7344,
+        "retrieval_seed_proto_top3": 0.8594,
+        "retrieval_utt_top1": 0.4844,
+        "retrieval_utt_top3": 0.7188
+      },
+      "ecapa_error": null
+    },
+    "diag_L3_k32_pca64": {
+      "health": {
+        "total_utterances": 64,
+        "unhealthy_count": 0,
+        "failure_rate": 0.0,
+        "failure_counts": {
+          "non_finite": 0,
+          "silent": 0,
+          "clipped": 0,
+          "bad_duration": 0,
+          "low_voiced": 0
+        },
+        "mean_duration_sec": 5.889,
+        "mean_sec_per_char": 0.1808,
+        "mean_voiced_fraction": 0.741
+      },
+      "f0": {
+        "valid_f0_seeds": 16,
+        "f0_median_hz": 274.1,
+        "f0_iqr_hz": 126.0,
+        "f0_min_hz": 126.0,
+        "f0_max_hz": 403.6,
+        "f0_band_ratios": {
+          "<160Hz": 0.125,
+          "160-220Hz": 0.1875,
+          "220-280Hz": 0.25,
+          ">280Hz": 0.4375
+        },
+        "per_seed_f0_hz": [
+          153.9,
+          126.0,
+          251.7,
+          297.7,
+          259.7,
+          370.0,
+          293.7,
+          273.5,
+          274.6,
+          172.9,
+          339.9,
+          403.6,
+          207.6,
+          375.9,
+          190.3,
+          325.7
+        ]
+      },
+      "refiner": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.9409,
+        "same_seed_cos_std": 0.0243,
+        "same_seed_cos_min": 0.8643,
+        "cross_seed_cos_mean": 0.9292,
+        "cross_seed_cos_max": 0.9834,
+        "cross_seed_cos_p95": 0.9749,
+        "cross_seed_nn_cos_mean": 0.9745,
+        "consistency_diversity_gap": 0.0118,
+        "retrieval_seed_proto_top1": 0.8594,
+        "retrieval_seed_proto_top3": 0.9688,
+        "retrieval_utt_top1": 0.7188,
+        "retrieval_utt_top3": 0.875
+      },
+      "ecapa": {
+        "valid_utterances": 64,
+        "total_utterances": 64,
+        "same_seed_cos_mean": 0.5469,
+        "same_seed_cos_std": 0.1314,
+        "same_seed_cos_min": 0.2305,
+        "cross_seed_cos_mean": 0.4452,
+        "cross_seed_cos_max": 0.8874,
+        "cross_seed_cos_p95": 0.8122,
+        "cross_seed_nn_cos_mean": 0.822,
+        "consistency_diversity_gap": 0.1017,
+        "retrieval_seed_proto_top1": 0.7188,
+        "retrieval_seed_proto_top3": 0.9062,
+        "retrieval_utt_top1": 0.2656,
+        "retrieval_utt_top3": 0.625
+      },
+      "ecapa_error": null
+    }
+  }
+}
